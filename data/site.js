@@ -181,7 +181,8 @@ window.RESEARCH.pics = {
     { src: "img/r-mosaique.webp", cap: { fr: "Mosaïque", en: "Mosaïque" } },
     { src: "img/r-interferences.webp", cap: { fr: "Interférences", en: "Interférences" } },
     { src: "img/r-nuages.webp", cap: { fr: "Nuages", en: "Nuages" } },
-    { src: "img/r-espaces-connectes.webp", cap: { fr: "Espaces connectés, SAT", en: "Connected spaces, SAT" } },
+    { src: "img/r-espaces-connectes.webp", cap: { fr: "Espaces connectés #1, SAT", en: "Connected spaces #1, SAT" } },
+    { src: "img/r-espaces-connectes-2.webp", cap: { fr: "Espaces connectés #2, MMR", en: "Connected spaces #2, MMR" } },
     { src: "img/r-polytope.webp", cap: { fr: "Polytope XXI", en: "Polytope XXI" } },
     { src: "img/r-film-concert.webp", cap: { fr: "Film-concert", en: "Film-concert" } }
   ],
