@@ -129,7 +129,7 @@ window.RESEARCH = {
   affiliations: [
     { fr: "Directrice, Laboratoire formes·ondes (LFO), Faculté de musique, Université de Montréal", en: "Director, Laboratoire formes·ondes (LFO), Faculty of Music, Université de Montréal", url: "https://lfo-lab.ca/" },
     { fr: "Membre régulière, CIRMMT", en: "Regular member, CIRMMT", url: "https://www.cirmmt.org/fr" },
-    { fr: "Membre régulière, OICRM", en: "Regular member, OICRM", url: "https://oicrm.org/" },
+    { fr: "Membre régulière, RCMS", en: "Regular member, RCMS", url: "https://regroupement-rcms.org/" },
     { fr: "Collaboratrice, Hexagram", en: "Collaborator, Hexagram", url: "https://hexagram.ca/fr/" },
     { fr: "Co-chercheuse, Chaire CREAT", en: "Co-researcher, CREAT Chair", url: "https://chairecreat.ca/" },
     { fr: "Comité artistique, Akousma", en: "Artistic committee, Akousma", url: "https://akousma.ca/" },
