@@ -261,7 +261,7 @@
       '<div style="height:56px"></div></div></section>';
   }
   function vBio() {
-    return '<section class="phead wrap"><div class="inner"><span class="label">FR · EN</span><h1 style="margin-top:12px">' + t("bioTitle") + "</h1><p>" + L(BIO.short) + "</p></div></section>" +
+    return '<section class="phead wrap"><div class="inner"><span class="label">FR · EN</span><h1 style="margin-top:12px">' + t("bioTitle") + "</h1></div></section>" +
       '<section class="wrap"><div class="inner bio"><div style="display:grid;gap:12px;align-content:start">' + media(BIO.portrait, "portrait", "perf", "Myriam Boucher") + (BIO.portraitBy ? '<span class="photo-by">' + t("photo") + " : " + esc(BIO.portraitBy) + "</span>" : "") + '</div><div style="display:grid;gap:40px"><div class="prose">' + BIO[state.lang].map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") + '</div></div></div></section>';
   }
   function vContact() {
