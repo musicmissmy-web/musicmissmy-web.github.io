@@ -7,29 +7,29 @@
   /* ---------- Langue ---------- */
   var T = {
     fr: {
-      works: "Œuvres", vj: "VJ", research: "Recherche-création", dates: "Dates", bio: "Bio", press: "Presse", read: "Lire l’article", clip: "Coupure", pressIntro: "Articles, critiques et entrevues, du plus récent au plus ancien.", reviews: "Critiques", contact: "Contact",
+      works: "Créations", vj: "VJ", research: "Recherche-création", dates: "Dates", bio: "Bio", press: "Presse", read: "Lire l’article", clip: "Coupure", pressIntro: "Articles, critiques et entrevues, du plus récent au plus ancien.", reviews: "Critiques", contact: "Contact",
       role: "Compositrice sonore et visuelle<br>Professeure en musiques numériques",
       next: "Prochaine date", noNext: "Aucune date annoncée pour l’instant.", allDates: "Toutes les dates",
-      selection: "Sélection", seeAll: "Voir toutes les œuvres", index: "Œuvres", gAv: "Musique, vidéo et performance audiovisuelle", gEns: "Musique et vidéo pour ensemble/interprète", gAll: "Toutes, en liste", gMfm: "Music for Money", mfmIntro: "Groupe montréalais de post-rock instrumental et de musique électronique, actif de 2007 à 2014.<br>Myriam Boucher (claviers, électronique), Pierre-Luc Lecours (guitare, électronique), Jérémie Jones (basse), Dominique Laguë (beatbox, 2007–2009) et François Girouard (batterie, 2010–2014).", tabs: "Types de projets",
+      selection: "Sélection", seeAll: "Voir toutes les créations", index: "Créations", gAv: "Musique, vidéo et performance audiovisuelle", gEns: "Musique et vidéo pour ensemble/interprète", gAll: "Toutes, en liste", gMfm: "Music for Money", mfmIntro: "Groupe montréalais de post-rock instrumental et de musique électronique, actif de 2007 à 2014.<br>Myriam Boucher (claviers, électronique), Pierre-Luc Lecours (guitare, électronique), Jérémie Jones (basse), Dominique Laguë (beatbox, 2007–2009) et François Girouard (batterie, 2010–2014).", tabs: "Types de projets",
       all: "Tout", perf: "Performance A/V", video: "Vidéomusique", install: "Installation", ensemble: "Ensemble & scène",
       other: "Autres pratiques", vjBlurb: "Visuels en direct pour la musique électronique, de la SAT à MUTEK Tokyo.",
       researchBlurb: "Professeure en musiques numériques à l’Université de Montréal, directrice du Laboratoire formes·ondes.",
       albumsBlurb: "Trois parutions sur Bandcamp, dont Marées et The Tuning of the Fields.",
       albums: "Albums", year: "Année", duration: "Durée", credits: "Crédits", presentations: "Présentations",
-      listen: "Écouter l’album", back: "Index des œuvres", prev: "Précédente", nextW: "Suivante",
+      listen: "Écouter l’album", back: "Index des créations", prev: "Précédente", nextW: "Suivante",
       worksIntro: "Ma pratique de composition musicale et visuelle se déploie dans la performance audiovisuelle, la musique électronique et contemporaine, le VJing et la création in situ. J’explore les relations entre le son, l’image et l’espace, en traitant les lieux comme des composantes actives de l’œuvre. La lumière, la matière des surfaces, l’écoute et la spatialisation sont au centre de l’expérience. Chaque performance s’adapte à son contexte et interroge comment le lieu, le corps et notre vécu façonnent notre façon de vivre la musique.",
       vjWith: "A notamment joué avec", photo: "Photo",
       rProjects: "Projets", rTeaching: "Enseignement", rPubs: "Publications", rTalks: "Conférences", rAff: "Affiliations", rForget: "Stage en écologie sonore",
       forthcoming: "À PARAÎTRE",
       datesIntro: "Présentations, performances, conférences et soirées VJ depuis 2015.",
-      upcoming: "À venir", kWork: "Œuvre", kVj: "VJ", kTalk: "Conférence", kMfm: "Groupe", fWork: "Œuvres", fTalk: "Conférences & ateliers",
+      upcoming: "À venir", kWork: "Création", kVj: "VJ", kTalk: "Conférence", kMfm: "Groupe", fWork: "Créations", fTalk: "Conférences & ateliers",
       events: "dates",
       bioTitle: "Bio", awards: "Prix", contactTitle: "Contact",
       contactIntro: "Hello world.",
       copy: "Copier l’adresse", show: "Afficher le courriel", copied: "Adresse copiée", based: "Basée à Montréal (Tiohtià:ke), Québec, Canada.",
       elsewhere: "Ailleurs", quoteBy: "à propos de son travail", minutes: "min", loop: "en boucle",
       rights: "Photos : © les photographes cités et Myriam Boucher.", noImg: "Image à venir", photos: "Photos",
-      watch: "Regarder la vidéo", video: "vidéo", on: "sur", view: "Visionner", stills: "Images des œuvres"
+      watch: "Regarder la vidéo", video: "vidéo", on: "sur", view: "Visionner", stills: "Images des créations"
     },
     en: {
       works: "Works", vj: "VJ", research: "Research-creation", dates: "Dates", bio: "Bio", press: "Press", read: "Read the article", clip: "Clipping", pressIntro: "Articles, reviews and interviews, newest first.", reviews: "Reviews", contact: "Contact",
