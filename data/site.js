@@ -152,6 +152,7 @@ window.RESEARCH = {
   ],
   talks: [
     { d: "2026-12-04", t: "Des voix composées", w: "Atelier et table ronde, La Cenne, Montréal" },
+    { d: "2026-11-06", t: "Composition sonore et visuelle immersive – Une pensée écologique du sensible", w: "FORUM de composition, Faculté de musique, Université de Montréal" },
     { d: "2026-10-21", t: "Séminaire Son, écologie, environnement", w: "Journée d’étude Écologies sonores, Université de Montréal" },
     { d: "2026-08-28", t: "Écologies de l’écoute", w: "Table ronde, MUTEK Forum, Montréal" },
     { d: "2026-06-04", t: "Vers un protocole de prévention auditive adapté aux musiciens", w: "16e colloque de l’AFREPA (avec M. Yeung, P. Patie Pelicaut et al.)" },
