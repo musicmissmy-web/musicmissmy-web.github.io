@@ -25,8 +25,8 @@
       upcoming: "À venir", kWork: "Œuvre", kVj: "VJ", kTalk: "Conférence", kMfm: "Groupe", fWork: "Œuvres", fTalk: "Conférences & ateliers",
       events: "dates",
       bioTitle: "Bio", awards: "Prix", contactTitle: "Contact",
-      contactIntro: "Pour une diffusion, une commande, une soirée VJ, une conférence ou une collaboration de recherche.",
-      copy: "Copier l’adresse", copied: "Adresse copiée", based: "Basée à Montréal (Tiohtià:ke), Québec, Canada.",
+      contactIntro: "Hello world.",
+      copy: "Copier l’adresse", show: "Afficher le courriel", copied: "Adresse copiée", based: "Basée à Montréal (Tiohtià:ke), Québec, Canada.",
       elsewhere: "Ailleurs", quoteBy: "à propos de son travail", minutes: "min", loop: "en boucle",
       rights: "Photos : © les photographes cités et Myriam Boucher.", noImg: "Image à venir", photos: "Photos",
       watch: "Regarder la vidéo", video: "vidéo", on: "sur", view: "Visionner", stills: "Images des œuvres"
@@ -50,8 +50,8 @@
       upcoming: "Upcoming", kWork: "Work", kVj: "VJ", kTalk: "Talk", kMfm: "Band", fWork: "Works", fTalk: "Talks & workshops",
       events: "dates",
       bioTitle: "Bio", awards: "Awards", contactTitle: "Contact",
-      contactIntro: "For presentations, commissions, VJ bookings, talks or research collaborations.",
-      copy: "Copy address", copied: "Address copied", based: "Based in Montréal (Tiohtià:ke), Quebec, Canada.",
+      contactIntro: "Hello world.",
+      copy: "Copy address", show: "Show email", copied: "Address copied", based: "Based in Montréal (Tiohtià:ke), Quebec, Canada.",
       elsewhere: "Elsewhere", quoteBy: "on her work", minutes: "min", loop: "loop",
       rights: "Photos: © the credited photographers and Myriam Boucher.", noImg: "Image coming", photos: "Photos",
       watch: "Watch the video", video: "video", on: "on", view: "Watch", stills: "Images of the works"
@@ -264,9 +264,10 @@
     return '<section class="phead wrap"><div class="inner"><span class="label">FR · EN</span><h1 style="margin-top:12px">' + t("bioTitle") + "</h1></div></section>" +
       '<section class="wrap"><div class="inner bio"><div style="display:grid;gap:12px;align-content:start">' + media(BIO.portrait, "portrait", "perf", "Myriam Boucher") + (BIO.portraitBy ? '<span class="photo-by">' + t("photo") + " : " + esc(BIO.portraitBy) + "</span>" : "") + '</div><div style="display:grid;gap:40px"><div class="prose">' + BIO[state.lang].map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") + '</div></div></div></section>';
   }
+  function mail() { return (C.em || "").split("").reverse().join(""); }
   function vContact() {
     return '<section class="phead wrap"><div class="inner"><span class="label">Montréal</span><h1 style="margin-top:12px">' + t("contactTitle") + "</h1><p>" + t("contactIntro") + "</p></div></section>" +
-      '<section class="wrap"><div class="inner contact"><div><span class="label">Courriel · Email</span><p class="mail" id="mail" style="margin-top:12px">' + esc(C.email) + '</p><div class="mailrow"><button type="button" class="btn" id="copy">' + t("copy") + '</button><span class="copied" id="copied" aria-live="polite"></span></div><p style="margin-top:32px;color:var(--mute)">' + t("based") + "</p></div>" +
+      '<section class="wrap"><div class="inner contact"><div><span class="label">Courriel · Email</span><p class="mail" id="mail" style="margin-top:12px" hidden></p><div class="mailrow"><button type="button" class="btn" id="show">' + t("show") + '</button><button type="button" class="btn" id="copy" hidden>' + t("copy") + '</button><span class="copied" id="copied" aria-live="polite"></span></div><p style="margin-top:32px;color:var(--mute)">' + t("based") + "</p></div>" +
       '<div><div class="label" style="margin-bottom:12px">' + t("elsewhere") + '</div><ul class="list">' + C.links.map(function (l) { return '<li><span class="t" style="font-weight:400"><a href="' + l.url + '" target="_blank" rel="noopener">' + esc(l.label) + ' ↗</a></span></li>'; }).join("") + "</ul>" +
       '<div style="margin-top:28px">' + media("1608223916548-JG7P7Z7CTJ1AF4XP8AWB/Scotland.jpg", "scotland", "install", "Cove Park, Écosse") + "</div></div></div></section>";
   }
@@ -283,7 +284,7 @@
     document.title = (w ? w.title + " · " : (r === "vj" ? "VJ · " : ROUTES[r] && r ? t(NAV.filter(function (n) { return n[0] === r; })[0][1]) + " · " : "")) + "Myriam Boucher";
     document.getElementById("nav").innerHTML = NAV.map(function (n) { var on = r === n[0] || (n[0] === "oeuvres" && (w || r === "vj")); return '<a href="#' + n[0] + '"' + (on ? ' aria-current="page"' : "") + ">" + t(n[1]) + "</a>"; }).join("");
     ["fr", "en"].forEach(function (l) { document.getElementById("lang-" + l).setAttribute("aria-pressed", state.lang === l); });
-    document.getElementById("foot").innerHTML = '<span>© ' + new Date().getFullYear() + " Myriam Boucher · " + esc(C.email) + "</span><nav>" + NAV.map(function (n) { return '<a href="#' + n[0] + '">' + t(n[1]) + "</a>"; }).join("") + '</nav><span style="width:100%;font-size:var(--s1)">' + t("rights") + "</span>";
+    document.getElementById("foot").innerHTML = '<span>© ' + new Date().getFullYear() + " Myriam Boucher</span><nav>" + NAV.map(function (n) { return '<a href="#' + n[0] + '">' + t(n[1]) + "</a>"; }).join("") + '</nav><span style="width:100%;font-size:var(--s1)">' + t("rights") + "</span>";
     if (!keepScroll) { if (location.hash === "#vj-albums") { var el = document.getElementById("vj-albums"); if (el) el.scrollIntoView(); } else window.scrollTo(0, 0); }
   }
   window.addEventListener("hashchange", function () { render(false); });
@@ -299,10 +300,11 @@
     if (d) { state.dk = d.dataset.dk; var y2 = window.scrollY; render(true); window.scrollTo(0, y2); return; }
     var vp = e.target.closest(".vposter[data-embed]");
     if (vp) { e.preventDefault(); var f = document.createElement("iframe"); f.src = vp.dataset.embed; f.allow = "autoplay; fullscreen; picture-in-picture"; f.allowFullscreen = true; f.title = document.title; vp.replaceWith(f); return; }
+    if (e.target.closest("#show")) { var m = document.getElementById("mail"); m.textContent = mail(); m.hidden = false; e.target.closest("#show").hidden = true; document.getElementById("copy").hidden = false; return; }
     if (e.target.closest("#copy")) {
       var out = document.getElementById("copied");
       function sel() { var rg = document.createRange(); rg.selectNodeContents(document.getElementById("mail")); var s = getSelection(); s.removeAllRanges(); s.addRange(rg); }
-      try { navigator.clipboard.writeText(C.email).then(function () { out.textContent = t("copied"); }, function () { sel(); }); } catch (x) { sel(); }
+      try { navigator.clipboard.writeText(mail()).then(function () { out.textContent = t("copied"); }, function () { sel(); }); } catch (x) { sel(); }
     }
   });
 

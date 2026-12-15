@@ -1,7 +1,7 @@
 // Réglages et contenus généraux du site.
 window.CONFIG = {
   // Adresse affichée sur la page Contact et en pied de page.
-  email: "myriam.boucher@umontreal.ca",
+  em: "ac.laertnomu@rehcuob.mairym",
   // Images : "cdn" = chargées depuis Squarespace (tant que le compte existe)
   //          "local" = dossier images/ (après avoir lancé recuperer-images.sh)
   images: "none",
