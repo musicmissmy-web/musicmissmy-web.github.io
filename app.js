@@ -216,12 +216,12 @@
   }
   function vResearch() {
     function li(x) { return "<li><span class=\"t\">" + (x.url ? '<a href="' + x.url + '" target="_blank" rel="noopener">' + esc(x.t) + "</a>" : esc(x.t)) + '</span><span class="r">' + L(x.r || x.w) + '</span><span class="y">' + (x.y || "") + "</span></li>"; }
-    return '<section class="phead wrap"><div class="inner"><span class="label">Université de Montréal · Laboratoire formes·ondes</span><h1 style="margin-top:12px">' + t("research") + "</h1><p>" + L(R.intro) + "</p></div></section>" +
+    return '<section class="phead wrap"><div class="inner"><span class="label">Université de Montréal · Laboratoire formes·ondes</span><h1 style="margin-top:12px">' + t("research") + "</h1><p>" + L(R.intro) + '</p><nav class="jump" aria-label="' + t("research") + '">' + RC.map(function (x) { return '<a href="#' + x[0] + '">' + t(x[1]) + "</a>"; }).join("") + "</nav></div></section>" +
       '<section class="wrap"><div class="inner">' +
-      '<div class="cols"><h2>' + t("rProjects") + '</h2><ul class="list">' + R.projects.map(li).join("") + "</ul></div>" + strip(R.pics.projects) +
-      '<div class="cols"><h2>' + t("rTeaching") + '</h2><div><ul class="list">' + R.teaching.map(li).join("") + '</ul>' + strip(R.pics.teaching, 2) + '<div style="margin-top:28px;display:grid;gap:14px"><span class="label">' + t("rForget") + " · Domaine Forget</span>" + strip(R.pics.forget, 3) + '<p style="color:var(--mute);font-size:var(--s2);max-width:62ch">' + L(R.forget) + "</p></div></div></div>" +
-      '<div class="cols"><h2>' + t("rPubs") + '</h2><ul class="list pubs">' + R.publications.map(function (p) { return '<li><span class="y">' + p.y + '</span><span class="c">' + p.c + (p.s ? '<span class="soon">' + t("forthcoming") + "</span>" : "") + "</span></li>"; }).join("") + "</ul></div>" + strip(R.pics.pubs, 4) +
-      '<div class="cols"><h2>' + t("rTalks") + '</h2><ul class="list pubs">' + R.talks.map(function (x) { return '<li><span class="y">' + x.d.slice(0, 4) + '</span><span class="c"><span class="t">' + esc(x.t) + '</span><br><span style="color:var(--mute)">' + esc(x.w) + "</span></span></li>"; }).join("") + "</ul></div>" + strip(R.pics.talks, 3) +
+      '<div class="cols" id="rc-projets"><h2>' + t("rProjects") + '</h2><ul class="list">' + R.projects.map(li).join("") + "</ul></div>" + strip(R.pics.projects) +
+      '<div class="cols" id="rc-enseignement"><h2>' + t("rTeaching") + '</h2><div><ul class="list">' + R.teaching.map(li).join("") + '</ul>' + strip(R.pics.teaching, 2) + '<div style="margin-top:28px;display:grid;gap:14px"><span class="label">' + t("rForget") + " · Domaine Forget</span>" + strip(R.pics.forget, 3) + '<p style="color:var(--mute);font-size:var(--s2);max-width:62ch">' + L(R.forget) + "</p></div></div></div>" +
+      '<div class="cols" id="rc-publications"><h2>' + t("rPubs") + '</h2><ul class="list pubs">' + R.publications.map(function (p) { return '<li><span class="y">' + p.y + '</span><span class="c">' + p.c + (p.s ? '<span class="soon">' + t("forthcoming") + "</span>" : "") + "</span></li>"; }).join("") + "</ul></div>" + strip(R.pics.pubs, 4) +
+      '<div class="cols" id="rc-conferences"><h2>' + t("rTalks") + '</h2><ul class="list pubs">' + R.talks.map(function (x) { return '<li><span class="y">' + x.d.slice(0, 4) + '</span><span class="c"><span class="t">' + esc(x.t) + '</span><br><span style="color:var(--mute)">' + esc(x.w) + "</span></span></li>"; }).join("") + "</ul></div>" + strip(R.pics.talks, 3) +
       '<div class="cols" style="border-bottom:0"><h2>' + t("rAff") + '</h2><ul class="list">' + R.affiliations.map(function (a) { return '<li><span class="t" style="font-weight:400"><a href="' + a.url + '" target="_blank" rel="noopener">' + L(a) + "</a></span></li>"; }).join("") + "</ul></div>" +
       "</div></section>";
   }
@@ -274,18 +274,19 @@
 
   /* ---------- Routeur ---------- */
   var ROUTES = { "": vHome, oeuvres: vWorks, vj: vVJ, "recherche-creation": vResearch, dates: vDates, bio: vBio, presse: vPresse, contact: vContact };
+  var RC = [["rc-projets", "rProjects"], ["rc-enseignement", "rTeaching"], ["rc-publications", "rPubs"], ["rc-conferences", "rTalks"]];
   var NAV = [["oeuvres", "works"], ["recherche-creation", "research"], ["dates", "dates"], ["bio", "bio"], ["presse", "press"], ["contact", "contact"]];
-  function current() { var h = (location.hash || "").replace(/^#/, ""); if (h === "vj-albums") return "vj"; if (h === "recherche") return "recherche-creation"; if (OLD[h]) return OLD[h]; return h; }
+  function current() { var h = (location.hash || "").replace(/^#/, ""); if (h === "vj-albums") return "vj"; if (h === "recherche" || /^rc-/.test(h)) return "recherche-creation"; if (OLD[h]) return OLD[h]; return h; }
   function render(keepScroll) {
     var r = current(), app = document.getElementById("app"), w = BY[r];
     var view = w ? function () { return vWork(w); } : (ROUTES[r] || vHome);
     app.innerHTML = view();
     document.documentElement.lang = state.lang;
     document.title = (w ? w.title + " · " : (r === "vj" ? "VJ · " : ROUTES[r] && r ? t(NAV.filter(function (n) { return n[0] === r; })[0][1]) + " · " : "")) + "Myriam Boucher";
-    document.getElementById("nav").innerHTML = NAV.map(function (n) { var on = r === n[0] || (n[0] === "oeuvres" && (w || r === "vj")); return '<a href="#' + n[0] + '"' + (on ? ' aria-current="page"' : "") + ">" + t(n[1]) + "</a>"; }).join("");
+    document.getElementById("nav").innerHTML = NAV.map(function (n) { var on = r === n[0] || (n[0] === "oeuvres" && (w || r === "vj")); var a = '<a href="#' + n[0] + '"' + (on ? ' aria-current="page"' : "") + ">" + t(n[1]) + "</a>"; return n[0] === "recherche-creation" ? '<span class="dd">' + a + '<span class="sub">' + RC.map(function (x) { return '<a href="#' + x[0] + '">' + t(x[1]) + "</a>"; }).join("") + "</span></span>" : a; }).join("");
     ["fr", "en"].forEach(function (l) { document.getElementById("lang-" + l).setAttribute("aria-pressed", state.lang === l); });
     document.getElementById("foot").innerHTML = '<span>© ' + new Date().getFullYear() + " Myriam Boucher</span><nav>" + NAV.map(function (n) { return '<a href="#' + n[0] + '">' + t(n[1]) + "</a>"; }).join("") + '</nav><span style="width:100%;font-size:var(--s1)">' + t("rights") + "</span>";
-    if (!keepScroll) { if (location.hash === "#vj-albums") { var el = document.getElementById("vj-albums"); if (el) el.scrollIntoView(); } else window.scrollTo(0, 0); }
+    if (!keepScroll) { var hid = location.hash.slice(1); if (hid === "vj-albums" || /^rc-/.test(hid)) { var el = document.getElementById(hid); if (el) el.scrollIntoView(); else window.scrollTo(0, 0); } else window.scrollTo(0, 0); var ae = document.activeElement; if (ae && ae.closest && ae.closest(".dd")) ae.blur(); }
   }
   window.addEventListener("hashchange", function () { render(false); });
 
