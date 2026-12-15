@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>Myriam Boucher</title>
+<script>
+// Anciennes adresses (ex. /dates, /bio) : on renvoie vers la page correspondante du nouveau site.
+(function () {
+  var p = location.pathname.replace(/^\/+|\/+$/g, "").split("/").pop() || "";
+  location.replace("/" + (p ? "#" + p : ""));
+})();
+</script></head><body></body></html>

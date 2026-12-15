@@ -1,0 +1,204 @@
+// Réglages et contenus généraux du site.
+window.CONFIG = {
+  // Adresse affichée sur la page Contact et en pied de page.
+  email: "myriam.boucher@umontreal.ca",
+  // Images : "cdn" = chargées depuis Squarespace (tant que le compte existe)
+  //          "local" = dossier images/ (après avoir lancé recuperer-images.sh)
+  images: "none",
+  // Vidéos : false = l’affiche ouvre la vidéo sur Vimeo ou YouTube (aperçu privé)
+  //          true  = la vidéo joue dans la page au clic (site en ligne)
+  embed: false,
+  cdn: "https://images.squarespace-cdn.com/content/v1/5fd8d0953da4173829b50f8b/",
+  links: [
+    { label: "Bandcamp", url: "https://myriamboucher.bandcamp.com" },
+    { label: "laboratoire formes·ondes", url: "https://lfo-lab.ca" },
+    { label: "MUTEK", url: "https://montreal.mutek.org/en/artists/myriam-boucher/" }
+  ]
+};
+
+window.QUOTE = {
+  text: "Her work, evocative in its dynamism, brings its audience close to something akin to feeling multiple emotions all at once. Forms within her pieces will shift from solid to liquid, fragment to wave, their digital origins easily forgotten.",
+  source: "Taliesin Herb, The Link",
+  url: "https://thelinknewspaper.ca/blogs/entry/matter-and-emotion-myriam-bouchers-waves-of-sound-and-light"
+};
+
+window.BIO = {
+  portrait: "img/portrait.webp", portraitBy: "Sarah Seene",
+  short: {
+    fr: "Compositrice musicale et visuelle. Performance audiovisuelle, musique électronique et contemporaine, VJing, création in situ. Professeure en musiques numériques à l’Université de Montréal.",
+    en: "Musical and visual composer. Audiovisual performance, electronic and contemporary music, VJing, site-specific creation. Professor of Digital Music at the Université de Montréal."
+  },
+  fr: [
+    "Myriam Boucher est compositrice musicale et visuelle, dont la pratique se déploie principalement dans la performance audiovisuelle, la musique électronique et contemporaine, le VJing et la création in situ. Son travail explore les dynamiques relationnelles entre son, image et espace, en investissant les lieux comme agents actifs de la composition. À travers des dispositifs immersifs et divers environnements audiovisuels, elle développe une approche écologique et sensible de la perception, où l’écoute, la lumière, la matérialité des surfaces et la spatialisation deviennent des composantes essentielles de l’expérience. Ses performances se construisent selon les contextes (clubs, salles de concert, musées, espaces publics) et interrogent la manière dont l’architecture, les volumes et les flux influencent la réception multi et intersensorielle. Elle conçoit l’art audiovisuel comme une pratique transformatrice, capable de reconfigurer temporairement notre relation à l’espace et au collectif.",
+    "Parmi ses commandes figurent l’Orchestre symphonique de Montréal (OSM), l’Ensemble contemporain de Montréal (ECM+), Ars Nova, le Nouvel Ensemble Moderne (NEM), Totem Électrique, le Duo D’Entre-Deux, Magnitude6, collectif9, New Music Concerts, 5ilience et Architek Percussion. En tant que VJ, elle a performé avec plusieurs artistes et DJ internationaux comme Shackleton (GB), Mind Against (IT), POLE (DE), Ayesha (US), Automatisme (CA), Equiknoxx (JM) et DJ Lag (ZA). Son travail a été présenté dans plus d’une centaine d’évènements et de festivals internationaux, dont MUTEK (CA, AE, ES, JP, MX), Kontakte (DE), Igloofest (CA), les Rendez-vous du cinéma québécois (CA), Sonica Glasgow (UK), le Musée d’art moderne et contemporain de Strasbourg (FR) et Akousma (CA).",
+    "Cette pratique se prolonge dans son travail de professeure en musiques numériques à l’Université de Montréal, où ses projets de recherche-création portent sur la perception et les pratiques audiovisuelles. Son travail est notamment publié chez Routledge et Palgrave Macmillan."
+  ],
+  en: [
+    "Myriam Boucher is a musical and visual composer whose practice unfolds primarily through audiovisual performance, electronic and contemporary music, VJing, and site-specific creation. Her work explores the relational dynamics between sound, image, and space, engaging sites as active agents in the compositional process. Through immersive setups and diverse audiovisual environments, she develops an ecological and perceptual approach in which listening, light, the materiality of surfaces and spatialization become essential components of the experience. Her performances are shaped by their contexts (clubs, concert halls, museums, public spaces) and examine how architecture, volume, and flows influence multisensory and intersensory reception. She conceives audiovisual art as a transformative practice capable of temporarily reconfiguring our relationship to space and to the collective.",
+    "Her commissions include the Orchestre symphonique de Montréal (OSM), the Ensemble contemporain de Montréal (ECM+), Ars Nova, the Nouvel Ensemble Moderne (NEM), Totem Électrique, Duo D’Entre-Deux, Magnitude6, collectif9, New Music Concerts, 5ilience, and Architek Percussion. As a VJ, she has performed with international artists and DJs such as Shackleton (GB), Mind Against (IT), POLE (DE), Ayesha (US), Automatisme (CA), Equiknoxx (JM), and DJ Lag (ZA). Her work has been presented at over one hundred international events and festivals, including MUTEK (CA, AE, ES, JP, MX), Kontakte (DE), Igloofest (CA), the Rendez-vous du cinéma québécois (CA), Sonica Glasgow (UK), the Musée d’art moderne et contemporain de Strasbourg (FR), and Akousma (CA).",
+    "This practice extends into her role as Professor of Digital Music at the Université de Montréal, where her research-creation projects focus on audiovisual perception and practices. Her work is published by Routledge and Palgrave Macmillan."
+  ],
+  awards: [
+    { fr: "1er prix, JTTP Competition, CMMAS (2017) · Nuées", en: "First Prize, JTTP Competition, CMMAS (2017) · Nuées" },
+    { fr: "Meilleur court métrage expérimental, LUFF Lausanne (2017) · Nuées", en: "Best Experimental Short, LUFF Lausanne (2017) · Nuées" },
+    { fr: "Mention spéciale du jury, Vidéoformes (2017) · Nuées", en: "Special Jury Mention, Vidéoformes (2017) · Nuées" },
+    { fr: "3e prix, Sounds of Silences, RomaEuropa (2017) · Paleface", en: "Third Prize, Sounds of Silences, RomaEuropa (2017) · Paleface" },
+    { fr: "3e prix, concours JIM (2015) · Cités", en: "Third Prize, JIM competition (2015) · Cités" },
+    { fr: "4e prix, JTTP Competition, Kontakte (2015) · Cités", en: "Fourth Prize, JTTP Competition, Kontakte (2015) · Cités" }
+  ]
+};
+
+window.VJ = {
+  intro: {
+    fr: "Visuels en direct pour la musique électronique, dans les clubs, les dômes et les festivals. Une centaine de soirées depuis 2015, de la Satosphère de la SAT à MUTEK Tokyo.",
+    en: "Live visuals for electronic music in clubs, domes and festivals. Around a hundred nights since 2015, from the SAT’s Satosphère to MUTEK Tokyo."
+  },
+  with: "Shackleton · Mind Against · POLE · Ayesha · Bana Haffar · Automatisme · Equiknoxx · DJ Lag · Kyle Hall · Yu Su · Sakura Tsuruta · Gene Tellem · Desert Bloom · Salamanda · Sapphire Slows · Medasin",
+  photos: [{"src": "img/vj-1.webp", "cap": "MUTEK Japan 2024", "by": ""},
+    {"src": "img/vj-2.webp", "cap": "Salamanda · MUTEK Montréal 2023", "by": "Frédérique Ménard-Aubin"},
+    {"src": "img/vj-3.webp", "cap": "Desert Bloom · MUTEK 2020", "by": "Catherine Turp"},
+    {"src": "img/vj-4.webp", "cap": "MUTEK Mexico 2024", "by": ""},
+    {"src": "img/vj-5.webp", "cap": "Gene Tellem · HELLERAU / MUTEK 2021", "by": "Bruno Destombes"},
+    {"src": "img/vj-6.webp", "cap": "Sakura Tsuruta · MUTEK Tokyo 2022", "by": ""},
+    {"src": "img/vj-7.webp", "cap": "Sapphire Slows · MUTEK Montréal 2023", "by": "Frédérique Ménard-Aubin"},
+    {"src": "img/vj-8.webp", "cap": "Equiknoxx · MUTEK 2018", "by": "Bruno Destombes"},
+    {"src": "img/vj-9.webp", "cap": "Igloofest 2016", "by": "April Yablonovitch"},
+    {"src": "img/vj-10.webp", "cap": "Medasin · Igloofest 2018", "by": "Djalma Vuong-De Ramos"},
+    {"src": "img/vj-11.webp", "cap": "Igloofest", "by": "Charles Prot"},
+    {"src": "img/vj-12.webp", "cap": "Le Vent du Nord · 2020", "by": ""},
+    {"src": "img/vj-13.webp", "cap": "20 ans de la SAT", "by": ""},
+    {"src": "img/vj-14.webp", "cap": "DJ Lag · MUTEK 2018", "by": "Bruno Destombes"},
+    {"src": "img/vj-15.webp", "cap": "Igloofest 2017", "by": "Asgutosh Gupta"},
+    {"src": "img/vj-16.webp", "cap": "MUTEK 2020", "by": "Bruno Destombes"},
+    {"src": "img/vj-17.webp", "cap": "Salamanda · MUTEK Montréal 2023", "by": "Frédérique Ménard-Aubin"},
+    {"src": "img/vj-18.webp", "cap": "MUTEK Mexico 2024", "by": ""},
+    {"src": "img/vj-19.webp", "cap": "Igloofest", "by": "Ulysse Lemerise"},
+    {"src": "img/vj-20.webp", "cap": "Gene Tellem · HELLERAU / MUTEK 2021", "by": "Bruno Destombes"},
+    {"src": "img/vj-21.webp", "cap": "VJ", "by": "Julien Champagne"},
+    {"src": "img/vj-29.webp", "cap": "VJ", "by": "Julien Compagne"},
+    {"src": "img/vj-22.webp", "cap": "20 ans de la SAT", "by": ""},
+    {"src": "img/vj-23.webp", "cap": "Igloofest", "by": "Charles Prot"},
+    {"src": "img/vj-24.webp", "cap": "Le Vent du Nord · 2020", "by": ""},
+    {"src": "img/vj-25.webp", "cap": "VJ", "by": ""},
+    {"src": "img/vj-26.webp", "cap": "Equiknoxx · MUTEK 2018", "by": "Bruno Destombes"},
+    {"src": "img/vj-27.webp", "cap": "Salamanda · MUTEK Montréal 2023", "by": "Frédérique Ménard-Aubin"},
+    {"src": "img/vj-28.webp", "cap": "Igloofest 2016", "by": ""}]
+};
+
+window.ALBUMS = [
+  { title: "The Tuning of the Fields", year: "", cover: "img/album-tuning.webp", url: "https://myriamboucher.bandcamp.com/album/the-tuning-of-the-fields", label: "Bandcamp" },
+  { title: "Marées", year: "", cover: "img/album-marees.webp", url: "https://myriamboucher.bandcamp.com/album/mar-es", label: "Bandcamp" },
+  { title: "Montréal rivières", year: "2025", cover: "img/album-montreal-rivieres.webp", url: "https://lfo-lab.bandcamp.com/album/montr-al-rivi-res", label: "LFO · Bandcamp" }
+];
+
+// Music for Money : albums sur Bandcamp (crédits vérifiés sur Bandcamp et Discogs)
+window.MFM = [
+  { title: "Toro", year: "2014", cover: "img/album-mfm-toro.webp", url: "https://musicformoney.bandcamp.com/album/toro" },
+  { title: "Flying Birds", year: "2011", cover: "img/album-mfm-flying-birds.webp", url: "https://musicformoney.bandcamp.com/album/flying-birds" },
+  { title: "X", year: "2009", cover: "img/album-mfm-x.webp", url: "https://musicformoney.bandcamp.com/album/x" },
+  { title: "EP", year: "2007", cover: "", url: "" }
+];
+
+window.RESEARCH = {
+  intro: {
+    fr: "Mes projets de recherche-création intègrent la composition musicale et audiovisuelle, l’improvisation, le deep listening, les technologies immersives, l’écologie du son, la création collaborative et in situ, ainsi que les arts croisés au sein de groupes interdisciplinaires. Ils visent à comprendre les mécanismes de perception et de représentation d’œuvres audiovisuelles et de concerts multidisciplinaires, dans la perspective que l’art puisse transformer notre rapport au monde et engendrer de nouvelles formes de représentations sensibles.",
+    en: "My research-creation projects bring together musical and audiovisual composition, improvisation, deep listening, immersive technologies, sound ecology, collaborative and site-specific creation, and interdisciplinary work. They seek to understand how audiovisual works and multidisciplinary concerts are perceived and represented, from the perspective that art can transform our relationship to the world and generate new forms of sensory representation."
+  },
+  projects: [
+    { t: "Son, écologie et environnement : explorer la création sonore par la participation", r: { fr: "Chercheuse principale · FRQSC", en: "Principal investigator · FRQSC" }, y: "2025–2028" },
+    { t: "Explorer le futur des performances connectées à travers l’hybridation des espaces", r: { fr: "Co-chercheuse · Metalab de la SAT et Moment Factory", en: "Co-researcher · SAT Metalab and Moment Factory" }, y: "2024", url: "https://forum.mutek.org/fr/performances/2024/atelier-espaces-connectes-explorer-le-futur-des-performances-collaboratives-demo" },
+    { t: "Mosaïque : synthèse concaténative par corpus", r: { fr: "Chercheuse associée · FRQSC, chercheur principal Dominic Thibault", en: "Associate researcher · FRQSC, PI Dominic Thibault" }, y: "2022–2026", url: "https://lfo-lab.ca/mosaique" },
+    { t: "Interférences : murmures d’une supernova", r: { fr: "Chercheuse associée · PRISME (FRQNT, FRQSC), avec l’astrophysique de l’Université Laval", en: "Associate researcher · PRISME (FRQNT, FRQSC), with Université Laval astrophysics" }, y: "2021–2023", url: "https://lfo-lab.ca/interferences" },
+    { t: "Nuages", r: { fr: "Chercheuse associée · ÉTS, CRSH, UQAC, avec Yan Breuleux, Marie-Ève Bilodeau et Ghyslain Gagnon", en: "Associate researcher · ÉTS, SSHRC, UQAC, with Yan Breuleux, Marie-Ève Bilodeau and Ghyslain Gagnon" }, y: "" },
+    { t: "Le son du futur / Le futur du son", r: { fr: "Collaboratrice · conférence CIRMMT, subvention Connexion (CRSH)", en: "Collaborator · CIRMMT conference, SSHRC Connection grant" }, y: "2022", url: "https://www.cirmmt.org/fr/events/special/futur-du-son" },
+    { t: "Du concert virtuel au film-concert : aperçu d’un changement de paradigme", r: { fr: "Chercheuse principale · OICRM", en: "Principal investigator · OICRM" }, y: "2021–2024" },
+    { t: "Préserver la santé auditive des étudiant·es en musique", r: { fr: "Co-chercheuse · Université de Montréal", en: "Co-researcher · Université de Montréal" }, y: "2021–2022" },
+    { t: "Polytope XXI", r: { fr: "Co-chercheuse · CIRMMT Agile Seed Funding, avec Sixtrum et Dominic Thibault", en: "Co-researcher · CIRMMT Agile Seed Funding, with Sixtrum and Dominic Thibault" }, y: "2021–2022", url: "https://sixtrum.com/saison-2021-2022/polytope-xxi/" },
+    { t: "eMusicorps : immersion numérique dans le corps du musicien", r: { fr: "Collaboratrice · PLAN, Collège Montmorency et Université de Montréal", en: "Collaborator · PLAN, Collège Montmorency and Université de Montréal" }, y: "2020–2021", url: "https://polelavalartnumerique.com/projets/emusicorps/" }
+  ],
+  teaching: [
+    { t: "Son, écologie et environnement", w: { fr: "Faculté de musique, UdeM · depuis 2024", en: "Faculty of Music, UdeM · since 2024" }, url: "https://lfo-lab.ca/son-ecologie-environnement" },
+    { t: "Création de musique visuelle immersive", w: { fr: "UdeM × SAT, avec David Ledoux · depuis 2024", en: "UdeM × SAT, with David Ledoux · since 2024" }, url: "https://lfo-lab.ca/musique-visuelle-immersive" },
+    { t: "Collectif pop expérimental", w: { fr: "Avec Nicolas Bernier et Dominic Thibault · hiver 2024", en: "With Nicolas Bernier and Dominic Thibault · winter 2024" }, url: "https://lfo-lab.ca/collectif-pop-experimental" },
+    { t: "Stage en écologie sonore", w: { fr: "Domaine Forget de Charlevoix · 2023–2025", en: "Domaine Forget de Charlevoix · 2023–2025" } },
+    { t: "Musique visuelle 1 et 2", w: { fr: "Faculté de musique, UdeM · depuis 2021", en: "Faculty of Music, UdeM · since 2021" } }
+  ],
+  forget: {
+    fr: "À mi-chemin entre le stage de formation et la résidence de création, ce stage intensif de deux semaines (2023–2025) s’adressait aux artistes intéressé·es par la création sonore, la composition collaborative, la vidéo et les pratiques in situ liées à l’environnement et à l’écologie du son : création multisensorielle, écoute, attention, performances, marches et explorations sonores.",
+    en: "Halfway between a training workshop and a creative residency, this intensive two-week program (2023–2025) was aimed at artists interested in sound creation, collaborative composition, video and site-specific practices linked to sound ecology: multisensory creation, listening, attention, performance, soundwalks and sonic explorations."
+  },
+  affiliations: [
+    { fr: "Directrice, laboratoire formes·ondes (LFO), Faculté de musique, Université de Montréal", en: "Director, laboratoire formes·ondes (LFO), Faculty of Music, Université de Montréal", url: "https://lfo-lab.ca/" },
+    { fr: "Membre régulière, CIRMMT", en: "Regular member, CIRMMT", url: "https://www.cirmmt.org/fr" },
+    { fr: "Membre régulière, OICRM", en: "Regular member, OICRM", url: "https://oicrm.org/" },
+    { fr: "Collaboratrice, Hexagram", en: "Collaborator, Hexagram", url: "https://hexagram.ca/fr/" },
+    { fr: "Co-chercheuse, Chaire CREAT", en: "Co-researcher, CREAT Chair", url: "https://chairecreat.ca/" },
+    { fr: "Comité artistique, Akousma", en: "Artistic committee, Akousma", url: "https://akousma.ca/" },
+    { fr: "Conseil d’administration, Totem", en: "Board of directors, Totem", url: "https://totemcontemporain.com/fr" },
+    { fr: "Membre invitée, Perte de Signal", en: "Guest member, Perte de Signal", url: "https://perte-de-signal.org/" },
+    { fr: "Réseau canadien pour les musiques nouvelles · Réseau Keychange", en: "Canadian New Music Network · Keychange network", url: "https://www.reseaumusiquesnouvelles.ca/" }
+  ],
+  publications: [
+    { y: "2027", c: "« Discourse and Meta-Narration in Videomusic: Towards an Ecology of Audiovisual Composition », in J. Weinel (ed.), <em>The Palgrave Handbook of Sound and Music Visualisation</em>, Palgrave Macmillan.", s: true },
+    { y: "2027", c: "« Listening as an Act of Relation in an Ecology of Music », in A. Couture & Z. Cochran (eds.), <em>Posthuman Perspectives on Music and Spirituality</em>, Routledge.", s: true },
+    { y: "2027", c: "M. Boucher (dir.), <em>Pratiques musicales pour lieux spécifiques</em>, Revue musicale OICRM.", s: true },
+    { y: "2026", c: "« <a href='https://www.cambridge.org/core/journals/organised-sound/article/touching-audiovisuality-through-texture-embodiment-and-immersion/66EBAB6DBDCA89DF68444247ABA74ABD' target='_blank' rel='noopener'>Touching Audiovisuality through Texture: Embodiment and Immersion</a> », <em>Organised Sound</em>. doi:10.1017/S1355771826101381" },
+    { y: "2025", c: "S. Chioini, M. Boucher, « <a href='https://ijmm.world/ijmm/article/view/21/81' target='_blank' rel='noopener'>Exploration-collection-assemblage: proposal for a mediation of place through sound creation</a> », <em>International Journal of Music Mediation</em>, 2(1)." },
+    { y: "2024", c: "F. Marandola, M. Boucher, D. Thibault, « Polytope XXI: A Tribute to Iannis Xenakis », in S. Kanach & P. Nelson (eds.), <a href='https://www.openbookpublishers.com/books/10.11647/obp.0390' target='_blank' rel='noopener'><em>Meta-Xenakis</em></a>, Open Book Publishers, p. 729–732." },
+    { y: "2023", c: "J. Martineau, M. Boucher, J. Leblanc, « Weekly Meditations : redéfinir la performance musicale à travers l’immersion », <em>Musique en acte</em>, no 4, p. 31–44." },
+    { y: "2023", c: "D. Arsenault, J. Aidyn, M. Boucher, « Partitions virtuelles ludomusicales (PVL) : recherche-création vers une fusion entre musique et jeu », <em>Musique en acte</em>, no 4, p. 17–29." },
+    { y: "2021", c: "Entretien avec Vanessa Massera, in <a href='https://www.on-curating.org/book/taking-the-temperature-crisis-curating-and-musical-diversity.html' target='_blank' rel='noopener'><em>Taking the Temperature: Crisis, Curating, and Musical Diversity</em></a> (2e éd.), OnCurating.org." },
+    { y: "2020", c: "« Capturing Movement: A Videomusical Approach Sourced in the Natural Environment », in A. Knight-Hill (ed.), <a href='https://www.routledge.com/Sound-and-Image-Aesthetics-and-Practices/Knight-Hill/p/book/9780367271466' target='_blank' rel='noopener'><em>Sound and Image: Aesthetics and Practices</em></a>, Routledge, p. 226–239." },
+    { y: "2020", c: "M. Boucher, J. Piché, « Sound/Image Relations in Videomusic: A Typological Proposition », in A. Knight-Hill (ed.), <em>Sound and Image: Aesthetics and Practices</em>, Routledge, p. 13–29." }
+  ],
+  talks: [
+    { d: "2026-12-04", t: "Des voix composées", w: "Atelier et table ronde, La Cenne, Montréal" },
+    { d: "2026-10-21", t: "Séminaire Son, écologie, environnement", w: "Journée d’étude Écologies sonores, Université de Montréal" },
+    { d: "2026-08-28", t: "Écologies de l’écoute", w: "Table ronde, MUTEK Forum, Montréal" },
+    { d: "2026-06-04", t: "Vers un protocole de prévention auditive adapté aux musiciens", w: "16e colloque de l’AFREPA (avec M. Yeung, P. Patie Pelicaut et al.)" },
+    { d: "2025-12-06", t: "Immersive audiovisual creation: A multisensory and ecological approach", w: "Punto y Raya, Sofia (BG)" },
+    { d: "2025-11-05", t: "Immersive Sound/Image Creation: A Multi-Sensory and Non-Representational Approach", w: "Conservatoire de Florence (IT)" },
+    { d: "2025-11-04", t: "Sound, Ecology, Environment: Exploring Sound Creation through Participation", w: "Conservatoire de Bologne (IT)" },
+    { d: "2025-09-25", t: "Écoute.s au pluriel-singulier", w: "Forum de composition, Université de Montréal" },
+    { d: "2025-08-26", t: "Tasiujaq 93 : interpréter la distance et le changement", w: "École d’été ACSS, CRIUGM, Montréal (avec A. Gougeon-Moisan)" },
+    { d: "2025-05-27", t: "Reducing technical requirements for remote collaboration of audiences and performers", w: "ISEA, Séoul (KR)" },
+    { d: "2025-03-19", t: "Immersive sound/image creation", w: "Labos immersifs de la SAT, Montréal" },
+    { d: "2023-10-06", t: "Journée d’étude sur la musique concrète (co-organisation)", w: "Avec Akousma, Montréal" },
+    { d: "2023-03-30", t: "Performance audiovisuelle : de l’écran à la scène", w: "Vivier Inter-Universitaire, Montréal" },
+    { d: "2023-03-08", t: "Presentation of an environment-oriented audiovisual approach", w: "Visiones Sonoras 19, Morelia (MX)" },
+    { d: "2022-11-28", t: "Seeing Sound: Toward a Unified Sensory Expression", w: "University of Winnipeg (CA)" },
+    { d: "2022-09-30", t: "Polytope XXI", w: "Symposium Xenakis, New York (USA)" },
+    { d: "2022-03-12", t: "Guest speaker", w: "Women in Music, Liverpool (UK)" },
+    { d: "2021-05-04", t: "La vidéomusique comme matière en mouvement", w: "Interact@CIRMMT" },
+    { d: "2019-09-28", t: "Capturing Movement to Create Musical Gesture and Meaning", w: "Visiones Sonoras, Morelia (MX)" },
+    { d: "2018-03-23", t: "Keynote · Sound/Image Relationships in the Context of Abstraction", w: "Seeing Sound, Bath Spa University (UK)" },
+    { d: "2017-11-10", t: "Sound/Image Relationships in the Context of Abstraction", w: "Sound/Image, University of Greenwich, Londres (UK)" }
+  ]
+};
+
+window.RESEARCH.pics = {
+  projects: [
+    { src: "img/r-mosaique.webp", cap: { fr: "Mosaïque", en: "Mosaïque" } },
+    { src: "img/r-interferences.webp", cap: { fr: "Interférences", en: "Interférences" } },
+    { src: "img/r-nuages.webp", cap: { fr: "Nuages", en: "Nuages" } },
+    { src: "img/r-espaces-connectes.webp", cap: { fr: "Espaces connectés, SAT", en: "Connected spaces, SAT" } },
+    { src: "img/r-polytope.webp", cap: { fr: "Polytope XXI", en: "Polytope XXI" } },
+    { src: "img/r-film-concert.webp", cap: { fr: "Film-concert", en: "Film-concert" } },
+    { src: "img/r-audiologie.webp", cap: { fr: "Santé auditive (photo Kaitlin Walsh)", en: "Hearing health (photo Kaitlin Walsh)" } }
+  ],
+  teaching: [
+    { src: "img/r-son-ecologie-1.webp", cap: { fr: "Son, écologie et environnement", en: "Sound, ecology and environment" } },
+    { src: "img/r-musique-visuelle-1.webp", cap: { fr: "Musique visuelle 1", en: "Visual music 1" } },
+    { src: "img/r-musique-visuelle-2.webp", cap: { fr: "Musique visuelle 2", en: "Visual music 2" } },
+    { src: "img/r-collectif-pop.webp", cap: { fr: "Collectif pop expérimental", en: "Experimental pop collective" } }
+  ],
+  forget: [{"src": "img/forget-2023-2.webp", "cap": {"fr": "Domaine Forget, 2023", "en": "Domaine Forget, 2023"}}, {"src": "img/forget-2023-13.webp", "cap": {"fr": "Domaine Forget, 2023", "en": "Domaine Forget, 2023"}}, {"src": "img/forget-2023-24.webp", "cap": {"fr": "Domaine Forget, 2023", "en": "Domaine Forget, 2023"}}, {"src": "img/forget-2024-2.webp", "cap": {"fr": "Domaine Forget, 2024", "en": "Domaine Forget, 2024"}}, {"src": "img/forget-2024-14.webp", "cap": {"fr": "Domaine Forget, 2024", "en": "Domaine Forget, 2024"}}, {"src": "img/forget-2024-26.webp", "cap": {"fr": "Domaine Forget, 2024", "en": "Domaine Forget, 2024"}}, {"src": "img/forget-2025-2.webp", "cap": {"fr": "Domaine Forget, 2025", "en": "Domaine Forget, 2025"}}, {"src": "img/forget-2025-12.webp", "cap": {"fr": "Domaine Forget, 2025", "en": "Domaine Forget, 2025"}}, {"src": "img/forget-2025-21.webp", "cap": {"fr": "Domaine Forget, 2025", "en": "Domaine Forget, 2025"}}],
+  talks: [
+    { src: "img/r-mutek-forum-2019.webp", cap: { fr: "MUTEK Forum, 2019", en: "MUTEK Forum, 2019" } },
+    { src: "img/r-visiones-sonoras.webp", cap: { fr: "Visiones Sonoras, Morelia", en: "Visiones Sonoras, Morelia" } },
+    { src: "img/r-table-ronde.webp", cap: { fr: "Table ronde", en: "Round table" } }
+  ],
+  pubs: [
+    { src: "img/r-routledge.webp", cap: { fr: "Routledge", en: "Routledge" } }
+  ]
+};
