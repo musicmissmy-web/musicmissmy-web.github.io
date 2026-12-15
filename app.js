@@ -184,7 +184,7 @@
     }).join("") + "</ul>";
   }
   function vWorks() {
-    return '<section class="phead wrap"><div class="inner"><span class="label">' + t("works") + '</span><h1 style="margin-top:12px">' + t("index") + "</h1></div></section><section class="section wrap" style="padding-top:36px"><div class="inner" id="index">' + worksTabs() + "</div></section>";
+    return '<section class="phead wrap"><div class="inner"><span class="label">' + t("works") + '</span><h1 style="margin-top:12px">' + t("index") + "</h1></div></section>" + '<section class="section wrap" style="padding-top:36px"><div class="inner" id="index">' + worksTabs() + "</div></section>";
   }
   function vWork(w) {
     var list = sorted(), i = list.indexOf(w), prev = list[(i - 1 + list.length) % list.length], next = list[(i + 1) % list.length];
