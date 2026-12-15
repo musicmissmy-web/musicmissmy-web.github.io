@@ -17,7 +17,7 @@
       albumsBlurb: "Trois parutions sur Bandcamp, dont Marées et The Tuning of the Fields.",
       albums: "Albums", year: "Année", duration: "Durée", credits: "Crédits", presentations: "Présentations",
       listen: "Écouter l’album", back: "Index des œuvres", prev: "Précédente", nextW: "Suivante",
-      worksIntro: "Performances audiovisuelles, vidéomusiques, installations et projets avec ensembles, orchestres et compagnies.",
+      worksIntro: "Ma pratique de composition musicale et visuelle se déploie dans la performance audiovisuelle, la musique électronique et contemporaine, le VJing et la création in situ. J’explore les relations entre le son, l’image et l’espace, en traitant les lieux comme des composantes actives de l’œuvre. Je travaille avec la non-représentation : la lumière, la matière des surfaces, l’écoute et la spatialisation sont au centre de l’expérience. Chaque performance s’adapte à son contexte (club, salle de concert, musée, espace public) et interroge la façon dont l’architecture influence notre perception.",
       vjWith: "A notamment joué avec", photo: "Photo",
       rProjects: "Projets", rTeaching: "Enseignement", rPubs: "Publications", rTalks: "Conférences", rAff: "Affiliations", rForget: "Stage en écologie sonore",
       forthcoming: "À PARAÎTRE",
@@ -42,7 +42,7 @@
       albumsBlurb: "Three releases on Bandcamp, including Marées and The Tuning of the Fields.",
       albums: "Albums", year: "Year", duration: "Duration", credits: "Credits", presentations: "Presentations",
       listen: "Listen to the album", back: "Index of works", prev: "Previous", nextW: "Next",
-      worksIntro: "Audiovisual performances, videomusic, installations and projects with ensembles, orchestras and companies.",
+      worksIntro: "My practice as a musical and visual composer spans audiovisual performance, electronic and contemporary music, VJing and site-specific creation. I explore the relationships between sound, image and space, treating places as active components of the work. I work with non-representation: light, the materiality of surfaces, listening and spatialization are central to the experience. Each performance adapts to its context (club, concert hall, museum, public space) and questions how architecture shapes our perception.",
       vjWith: "Has performed with, among others", photo: "Photo",
       rProjects: "Projects", rTeaching: "Teaching", rPubs: "Publications", rTalks: "Talks", rAff: "Affiliations", rForget: "Sound ecology workshop",
       forthcoming: "FORTHCOMING",
@@ -184,7 +184,7 @@
     }).join("") + "</ul>";
   }
   function vWorks() {
-    return '<section class="phead wrap"><div class="inner"><span class="label">' + t("works") + '</span><h1 style="margin-top:12px">' + t("index") + "</h1></div></section>" + '<section class="section wrap" style="padding-top:36px"><div class="inner" id="index">' + worksTabs() + "</div></section>";
+    return '<section class="phead wrap"><div class="inner"><span class="label">' + t("works") + '</span><h1 style="margin-top:12px">' + t("index") + "</h1><p>" + t("worksIntro") + "</p></div></section>" + '<section class="section wrap" style="padding-top:36px"><div class="inner" id="index">' + worksTabs() + "</div></section>";
   }
   function vWork(w) {
     var list = sorted(), i = list.indexOf(w), prev = list[(i - 1 + list.length) % list.length], next = list[(i + 1) % list.length];
