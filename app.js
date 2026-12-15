@@ -7,7 +7,7 @@
   /* ---------- Langue ---------- */
   var T = {
     fr: {
-      works: "Création", vj: "VJ", research: "Recherche-création", dates: "Dates", bio: "Bio", press: "Presse", read: "Lire l’article", clip: "Coupure", pressIntro: "Articles, critiques et entrevues, du plus récent au plus ancien.", reviews: "Critiques", contact: "Contact",
+      works: "Œuvres", vj: "VJ", research: "Recherche-création", dates: "Dates", bio: "Bio", press: "Presse", read: "Lire l’article", clip: "Coupure", pressIntro: "Articles, critiques et entrevues, du plus récent au plus ancien.", reviews: "Critiques", contact: "Contact",
       role: "Compositrice sonore et visuelle<br>Professeure en musiques numériques",
       next: "Prochaine date", noNext: "Aucune date annoncée pour l’instant.", allDates: "Toutes les dates",
       selection: "Œuvres choisies", seeAll: "Voir toutes les œuvres", index: "Œuvres", gAv: "Musique, vidéo et performance audiovisuelle", gEns: "Musique et vidéo pour ensemble/interprète", gAll: "Toutes, en liste", gMfm: "Music for Money", mfmIntro: "Groupe montréalais de post-rock instrumental et de musique électronique, actif de 2007 à 2014.<br>Myriam Boucher (claviers, électronique), Pierre-Luc Lecours (guitare, électronique), Jérémie Jones (basse), Dominique Laguë (beatbox, 2007–2009) et François Girouard (batterie, 2010–2014).", tabs: "Types de projets",
@@ -32,7 +32,7 @@
       watch: "Regarder la vidéo", video: "vidéo", on: "sur", view: "Visionner", stills: "Images des œuvres"
     },
     en: {
-      works: "Creation", vj: "VJ", research: "Research-creation", dates: "Dates", bio: "Bio", press: "Press", read: "Read the article", clip: "Clipping", pressIntro: "Articles, reviews and interviews, newest first.", reviews: "Reviews", contact: "Contact",
+      works: "Works", vj: "VJ", research: "Research-creation", dates: "Dates", bio: "Bio", press: "Press", read: "Read the article", clip: "Clipping", pressIntro: "Articles, reviews and interviews, newest first.", reviews: "Reviews", contact: "Contact",
       role: "Sound and visual composer<br>Professor of Digital Music",
       next: "Next date", noNext: "No upcoming dates announced yet.", allDates: "All dates",
       selection: "Selected works", seeAll: "See all works", index: "Works", gAv: "Music, video and audiovisual performance", gEns: "Music and video for ensemble/performer", gAll: "All, as a list", gMfm: "Music for Money", mfmIntro: "Montréal band playing instrumental post-rock and electronic music, active from 2007 to 2014.<br>Myriam Boucher (keyboards, electronics), Pierre-Luc Lecours (guitar, electronics), Jérémie Jones (bass), Dominique Laguë (beatbox, 2007–2009) and François Girouard (drums, 2010–2014).", tabs: "Project types",
@@ -184,7 +184,7 @@
     }).join("") + "</ul>";
   }
   function vWorks() {
-    return '<section class="phead wrap"><div class="inner"><span class="label">' + t("works") + '</span><h1 style="margin-top:12px">' + t("index") + "</h1><p>" + t("worksIntro") + "</p></div></section>" + '<section class="section wrap" style="padding-top:36px"><div class="inner" id="index">' + worksTabs() + "</div></section>";
+    return '<section class="phead wrap"><div class="inner"><h1>' + t("index") + "</h1><p>" + t("worksIntro") + "</p></div></section>" + '<section class="section wrap" style="padding-top:36px"><div class="inner" id="index">' + worksTabs() + "</div></section>";
   }
   function vWork(w) {
     var list = sorted(), i = list.indexOf(w), prev = list[(i - 1 + list.length) % list.length], next = list[(i + 1) % list.length];
