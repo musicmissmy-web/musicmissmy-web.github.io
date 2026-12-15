@@ -183,8 +183,7 @@ window.RESEARCH.pics = {
     { src: "img/r-nuages.webp", cap: { fr: "Nuages", en: "Nuages" } },
     { src: "img/r-espaces-connectes.webp", cap: { fr: "Espaces connectés, SAT", en: "Connected spaces, SAT" } },
     { src: "img/r-polytope.webp", cap: { fr: "Polytope XXI", en: "Polytope XXI" } },
-    { src: "img/r-film-concert.webp", cap: { fr: "Film-concert", en: "Film-concert" } },
-    { src: "img/r-audiologie.webp", cap: { fr: "Santé auditive (photo Kaitlin Walsh)", en: "Hearing health (photo Kaitlin Walsh)" } }
+    { src: "img/r-film-concert.webp", cap: { fr: "Film-concert", en: "Film-concert" } }
   ],
   teaching: [
     { src: "img/r-son-ecologie-1.webp", cap: { fr: "Son, écologie et environnement", en: "Sound, ecology and environment" } },
