@@ -269,7 +269,7 @@
     return '<section class="phead wrap"><div class="inner"><span class="label">Montréal</span><h1 style="margin-top:12px">' + t("contactTitle") + "</h1><p>" + t("contactIntro") + "</p></div></section>" +
       '<section class="wrap"><div class="inner contact"><div><span class="label">Courriel · Email</span><p class="mail" id="mail" style="margin-top:12px" hidden></p><div class="mailrow"><button type="button" class="btn" id="show">' + t("show") + '</button><button type="button" class="btn" id="copy" hidden>' + t("copy") + '</button><span class="copied" id="copied" aria-live="polite"></span></div><p style="margin-top:32px;color:var(--mute)">' + t("based") + "</p></div>" +
       '<div><div class="label" style="margin-bottom:12px">' + t("elsewhere") + '</div><ul class="list">' + C.links.map(function (l) { return '<li><span class="t" style="font-weight:400"><a href="' + l.url + '" target="_blank" rel="noopener">' + esc(l.label) + ' ↗</a></span></li>'; }).join("") + "</ul>" +
-      '<div style="margin-top:28px">' + media("1608223916548-JG7P7Z7CTJ1AF4XP8AWB/Scotland.jpg", "scotland", "install", "Cove Park, Écosse") + "</div></div></div></section>";
+      '<div style="margin-top:28px">' + nat("img/contact.webp", "Myriam Boucher") + '<span class="photo-by">' + t("photo") + " : Pierre-Luc Lecours</span>" + "</div></div></div></section>";
   }
 
   /* ---------- Routeur ---------- */
