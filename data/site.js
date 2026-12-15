@@ -12,7 +12,6 @@ window.CONFIG = {
   links: [
     { label: "Bandcamp", url: "https://myriamboucher.bandcamp.com" },
     { label: "laboratoire formes·ondes", url: "https://lfo-lab.ca" },
-    { label: "MUTEK", url: "https://montreal.mutek.org/en/artists/myriam-boucher/" }
   ]
 };
 
