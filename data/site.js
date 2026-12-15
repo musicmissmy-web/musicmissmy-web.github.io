@@ -177,6 +177,7 @@ window.RESEARCH = {
 
 window.RESEARCH.pics = {
   projects: [
+    { src: "img/r-son-ecologie-echo.webp", cap: { fr: "Son, écologie et environnement", en: "Sound, ecology and environment" } },
     { src: "img/r-mosaique.webp", cap: { fr: "Mosaïque", en: "Mosaïque" } },
     { src: "img/r-interferences.webp", cap: { fr: "Interférences", en: "Interférences" } },
     { src: "img/r-nuages.webp", cap: { fr: "Nuages", en: "Nuages" } },

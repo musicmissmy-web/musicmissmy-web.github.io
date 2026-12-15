@@ -138,7 +138,7 @@
       '<section class="section wrap" id="index"><div class="inner"><div class="shead"><h2>' + t("index") + "</h2></div>" + indexBlock() + "</div></section>" +
       '<section class="section wrap" style="padding-top:0"><div class="inner"><div class="trio">' +
       '<a class="card" href="#vj">' + media("img/vj-1.webp", "", "", "VJ") + '<div class="cap"><h3>VJ</h3><span class="tc">2015—</span></div></a>' +
-      '<a class="card" href="#recherche-creation">' + media(R.pics.projects[0].src, "", "", t("research")) + '<div class="cap"><h3>' + t("research") + '</h3><span class="tc">UdeM · LFO</span></div></a>' +
+      '<a class="card" href="#recherche-creation">' + media("img/r-mosaique.webp", "", "", t("research")) + '<div class="cap"><h3>' + t("research") + '</h3><span class="tc">UdeM · LFO</span></div></a>' +
       '<a class="card" href="#vj-albums">' + media("img/album-marees.webp", "", "", t("albums")) + '<div class="cap"><h3>' + t("albums") + '</h3><span class="tc">Bandcamp</span></div></a>' +
       "</div></div></section>";
   }
