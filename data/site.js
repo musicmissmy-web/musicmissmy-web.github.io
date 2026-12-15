@@ -195,6 +195,7 @@ window.RESEARCH.pics = {
   ],
   forget: ["img/forget-2025-2.webp", "img/forget-2025-11.webp", "img/forget-2025-12.webp", "img/forget-2025-13.webp", "img/forget-2025-14.webp", "img/forget-2025-21.webp", "img/forget-2024-2.webp", "img/forget-2024-7.webp", "img/forget-2024-14.webp", "img/forget-2024-18.webp", "img/forget-2024-21.webp", "img/forget-2024-26.webp", "img/forget-2023-2.webp", "img/forget-2023-5.webp", "img/forget-2023-13.webp", "img/forget-2023-14.webp", "img/forget-2023-24.webp", "img/forget-2023-27.webp"],
   talks: [
+    { src: "img/r-mutek-forum-2026.webp", cap: { fr: "MUTEK Forum, 2026 (photo Katya Kounioukhova)", en: "MUTEK Forum, 2026 (photo Katya Kounioukhova)" } },
     { src: "img/r-mutek-forum-2019.webp", cap: { fr: "MUTEK Forum, 2019", en: "MUTEK Forum, 2019" } },
     { src: "img/r-visiones-sonoras.webp", cap: { fr: "Visiones Sonoras, Morelia", en: "Visiones Sonoras, Morelia" } },
     { src: "img/r-table-ronde.webp", cap: { fr: "Table ronde", en: "Round table" } }
