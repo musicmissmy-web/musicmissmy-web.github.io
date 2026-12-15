@@ -11,7 +11,7 @@ window.CONFIG = {
   cdn: "https://images.squarespace-cdn.com/content/v1/5fd8d0953da4173829b50f8b/",
   links: [
     { label: "Bandcamp", url: "https://myriamboucher.bandcamp.com" },
-    { label: "laboratoire formes·ondes", url: "https://lfo-lab.ca" },
+    { label: "Laboratoire formes·ondes", url: "https://lfo-lab.ca" },
   ]
 };
 
@@ -127,7 +127,7 @@ window.RESEARCH = {
     en: "Halfway between a training workshop and a creative residency, this intensive two-week program (2023–2025) was aimed at artists interested in sound creation, collaborative composition, video and site-specific practices linked to sound ecology: multisensory creation, listening, attention, performance, soundwalks and sonic explorations."
   },
   affiliations: [
-    { fr: "Directrice, laboratoire formes·ondes (LFO), Faculté de musique, Université de Montréal", en: "Director, laboratoire formes·ondes (LFO), Faculty of Music, Université de Montréal", url: "https://lfo-lab.ca/" },
+    { fr: "Directrice, Laboratoire formes·ondes (LFO), Faculté de musique, Université de Montréal", en: "Director, Laboratoire formes·ondes (LFO), Faculty of Music, Université de Montréal", url: "https://lfo-lab.ca/" },
     { fr: "Membre régulière, CIRMMT", en: "Regular member, CIRMMT", url: "https://www.cirmmt.org/fr" },
     { fr: "Membre régulière, OICRM", en: "Regular member, OICRM", url: "https://oicrm.org/" },
     { fr: "Collaboratrice, Hexagram", en: "Collaborator, Hexagram", url: "https://hexagram.ca/fr/" },

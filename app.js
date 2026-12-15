@@ -13,7 +13,7 @@
       selection: "Œuvres choisies", seeAll: "Voir toutes les œuvres", index: "Index des œuvres", gAv: "Musique, vidéo et performance audiovisuelle", gEns: "Musique et vidéo pour ensemble/interprète", gAll: "Toutes, en liste", gMfm: "Music for Money", mfmIntro: "Groupe montréalais de post-rock instrumental et de musique électronique, actif de 2007 à 2014.<br>Myriam Boucher (claviers, électronique), Pierre-Luc Lecours (guitare, électronique), Jérémie Jones (basse), Dominique Laguë (beatbox, 2007–2009) et François Girouard (batterie, 2010–2014).", tabs: "Types de projets",
       all: "Tout", perf: "Performance A/V", video: "Vidéomusique", install: "Installation", ensemble: "Ensemble & scène",
       other: "Autres pratiques", vjBlurb: "Visuels en direct pour la musique électronique, de la SAT à MUTEK Tokyo.",
-      researchBlurb: "Professeure en musiques numériques à l’Université de Montréal, directrice du laboratoire formes·ondes.",
+      researchBlurb: "Professeure en musiques numériques à l’Université de Montréal, directrice du Laboratoire formes·ondes.",
       albumsBlurb: "Trois parutions sur Bandcamp, dont Marées et The Tuning of the Fields.",
       albums: "Albums", year: "Année", duration: "Durée", credits: "Crédits", presentations: "Présentations",
       listen: "Écouter l’album", back: "Index des œuvres", prev: "Précédente", nextW: "Suivante",
@@ -38,7 +38,7 @@
       selection: "Selected works", seeAll: "See all works", index: "Index of works", gAv: "Music, video and audiovisual performance", gEns: "Music and video for ensemble/performer", gAll: "All, as a list", gMfm: "Music for Money", mfmIntro: "Montréal band playing instrumental post-rock and electronic music, active from 2007 to 2014.<br>Myriam Boucher (keyboards, electronics), Pierre-Luc Lecours (guitar, electronics), Jérémie Jones (bass), Dominique Laguë (beatbox, 2007–2009) and François Girouard (drums, 2010–2014).", tabs: "Project types",
       all: "All", perf: "A/V performance", video: "Videomusic", install: "Installation", ensemble: "Ensemble & stage",
       other: "Other practices", vjBlurb: "Live visuals for electronic music, from the SAT to MUTEK Tokyo.",
-      researchBlurb: "Professor of Digital Music at the Université de Montréal, director of the laboratoire formes·ondes.",
+      researchBlurb: "Professor of Digital Music at the Université de Montréal, director of the Laboratoire formes·ondes.",
       albumsBlurb: "Three releases on Bandcamp, including Marées and The Tuning of the Fields.",
       albums: "Albums", year: "Year", duration: "Duration", credits: "Credits", presentations: "Presentations",
       listen: "Listen to the album", back: "Index of works", prev: "Previous", nextW: "Next",
@@ -216,7 +216,7 @@
   }
   function vResearch() {
     function li(x) { return "<li><span class=\"t\">" + (x.url ? '<a href="' + x.url + '" target="_blank" rel="noopener">' + esc(x.t) + "</a>" : esc(x.t)) + '</span><span class="r">' + L(x.r || x.w) + '</span><span class="y">' + (x.y || "") + "</span></li>"; }
-    return '<section class="phead wrap"><div class="inner"><span class="label">Université de Montréal · laboratoire formes·ondes</span><h1 style="margin-top:12px">' + t("research") + "</h1><p>" + L(R.intro) + "</p></div></section>" +
+    return '<section class="phead wrap"><div class="inner"><span class="label">Université de Montréal · Laboratoire formes·ondes</span><h1 style="margin-top:12px">' + t("research") + "</h1><p>" + L(R.intro) + "</p></div></section>" +
       '<section class="wrap"><div class="inner">' +
       '<div class="cols"><h2>' + t("rProjects") + '</h2><ul class="list">' + R.projects.map(li).join("") + "</ul></div>" + strip(R.pics.projects) +
       '<div class="cols"><h2>' + t("rTeaching") + '</h2><div><ul class="list">' + R.teaching.map(li).join("") + '</ul>' + strip(R.pics.teaching, 2) + '<div style="margin-top:28px;display:grid;gap:14px"><span class="label">' + t("rForget") + " · Domaine Forget</span>" + strip(R.pics.forget, 3) + '<p style="color:var(--mute);font-size:var(--s2);max-width:62ch">' + L(R.forget) + "</p></div></div></div>" +
