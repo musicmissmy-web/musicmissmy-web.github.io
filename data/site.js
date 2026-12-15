@@ -117,7 +117,7 @@ window.RESEARCH = {
   ],
   teaching: [
     { t: "Son, écologie et environnement", w: { fr: "Faculté de musique, UdeM · depuis 2024", en: "Faculty of Music, UdeM · since 2024" }, url: "https://lfo-lab.ca/son-ecologie-environnement", img: ["img/r-son-ecologie-1.webp"] },
-    { t: "Création de musique visuelle immersive", w: { fr: "UdeM × SAT, avec David Ledoux · depuis 2024", en: "UdeM × SAT, with David Ledoux · since 2024" }, url: "https://lfo-lab.ca/musique-visuelle-immersive" },
+    { t: "Séminaire de musique visuelle immersive", w: { fr: "UdeM × SAT, avec David Ledoux · depuis 2024", en: "UdeM × SAT, with David Ledoux · since 2024" }, url: "https://lfo-lab.ca/musique-visuelle-immersive", img: ["img/r-seminaire-mvi.webp"] },
     { t: "Collectif pop expérimental", w: { fr: "Avec Nicolas Bernier et Dominic Thibault · hiver 2024", en: "With Nicolas Bernier and Dominic Thibault · winter 2024" }, url: "https://lfo-lab.ca/collectif-pop-experimental", img: ["img/r-collectif-pop.webp"] },
     { t: "Musique visuelle 1 et 2", w: { fr: "Faculté de musique, UdeM · depuis 2021", en: "Faculty of Music, UdeM · since 2021" }, img: ["img/r-musique-visuelle-1.webp", "img/r-musique-visuelle-2.webp"] },
     { t: "Stage en écologie sonore", w: { fr: "Domaine Forget de Charlevoix · 2023–2025", en: "Domaine Forget de Charlevoix · 2023–2025" }, forget: true }
