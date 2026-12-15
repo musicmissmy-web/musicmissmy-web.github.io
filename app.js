@@ -128,7 +128,7 @@
     var up = upcoming()[0], feat = sorted().filter(function (w) { return w.featured; });
     var nx = up ? '<div class="next"><span class="label">' + t("next") + '</span><span class="when">' + dateLabel(up) + " " + up.y + '</span><span class="what">' + trEN(up.title) + '</span><span class="where">' + trEN(up.detail) + '</span>' + link("dates", t("allDates") + " →", "mono") + "</div>"
       : '<div class="next"><span class="label">' + t("next") + "</span><span class=\"where\">" + t("noNext") + "</span>" + link("dates", t("allDates") + " →", "mono") + "</div>";
-    return '<section class="hero wrap"><div class="inner"><h1>Myriam Boucher</h1><p class="role">' + t("role") + "</p></div></section>" +
+    return '<section class="hero wrap"><div class="inner"><h1 class="sr">Myriam Boucher</h1><p class="role">' + t("role") + "</p></div></section>" +
       '<section class="wrap"><div class="inner"><div class="planche">' +
       PLANCHE.map(function (p) { var w = BY[p.s]; return '<a class="pl ' + p.cls + '" href="#' + p.s + '" title="' + esc(w.title) + " · " + w.year + '">' + media(p.img, "", "", w.title + ", " + w.year) + "</a>"; }).join("") +
       '</div><p class="plc">' + t("stills") + " : " + PLANCHE.filter(function (p, i, a) { return a.map(function (x) { return x.s; }).indexOf(p.s) === i; }).map(function (p) { return '<a href="#' + p.s + '">' + esc(BY[p.s].title) + "</a> (" + BY[p.s].year + ")"; }).join(", ") + "</p>" +
@@ -184,7 +184,7 @@
     }).join("") + "</ul>";
   }
   function vWorks() {
-    return '<section class="phead wrap"><div class="inner"><span class="label">' + t("works") + '</span><h1 style="margin-top:12px">' + t("index") + "</h1><p>" + t("worksIntro") + '</p></div></section><section class="section wrap" style="padding-top:36px"><div class="inner" id="index">' + worksTabs() + "</div></section>";
+    return '<section class="phead wrap"><div class="inner"><span class="label">' + t("works") + '</span><h1 style="margin-top:12px">' + t("index") + "</h1></div></section><section class="section wrap" style="padding-top:36px"><div class="inner" id="index">' + worksTabs() + "</div></section>";
   }
   function vWork(w) {
     var list = sorted(), i = list.indexOf(w), prev = list[(i - 1 + list.length) % list.length], next = list[(i + 1) % list.length];
