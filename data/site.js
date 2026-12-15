@@ -200,7 +200,5 @@ window.RESEARCH.pics = {
     { src: "img/r-visiones-sonoras.webp", cap: { fr: "Visiones Sonoras, Morelia", en: "Visiones Sonoras, Morelia" } },
     { src: "img/r-table-ronde.webp", cap: { fr: "Table ronde", en: "Round table" } }
   ],
-  pubs: [
-    { src: "img/r-routledge.webp", cap: { fr: "Routledge", en: "Routledge" } }
-  ]
+  pubs: []
 };
