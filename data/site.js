@@ -116,11 +116,11 @@ window.RESEARCH = {
     { t: "eMusicorps : immersion numérique dans le corps du musicien", r: { fr: "Collaboratrice · PLAN, Collège Montmorency et Université de Montréal", en: "Collaborator · PLAN, Collège Montmorency and Université de Montréal" }, y: "2020–2021", url: "https://polelavalartnumerique.com/projets/emusicorps/" }
   ],
   teaching: [
-    { t: "Son, écologie et environnement", w: { fr: "Faculté de musique, UdeM · depuis 2024", en: "Faculty of Music, UdeM · since 2024" }, url: "https://lfo-lab.ca/son-ecologie-environnement" },
+    { t: "Son, écologie et environnement", w: { fr: "Faculté de musique, UdeM · depuis 2024", en: "Faculty of Music, UdeM · since 2024" }, url: "https://lfo-lab.ca/son-ecologie-environnement", img: ["img/r-son-ecologie-1.webp"] },
     { t: "Création de musique visuelle immersive", w: { fr: "UdeM × SAT, avec David Ledoux · depuis 2024", en: "UdeM × SAT, with David Ledoux · since 2024" }, url: "https://lfo-lab.ca/musique-visuelle-immersive" },
-    { t: "Collectif pop expérimental", w: { fr: "Avec Nicolas Bernier et Dominic Thibault · hiver 2024", en: "With Nicolas Bernier and Dominic Thibault · winter 2024" }, url: "https://lfo-lab.ca/collectif-pop-experimental" },
-    { t: "Stage en écologie sonore", w: { fr: "Domaine Forget de Charlevoix · 2023–2025", en: "Domaine Forget de Charlevoix · 2023–2025" } },
-    { t: "Musique visuelle 1 et 2", w: { fr: "Faculté de musique, UdeM · depuis 2021", en: "Faculty of Music, UdeM · since 2021" } }
+    { t: "Collectif pop expérimental", w: { fr: "Avec Nicolas Bernier et Dominic Thibault · hiver 2024", en: "With Nicolas Bernier and Dominic Thibault · winter 2024" }, url: "https://lfo-lab.ca/collectif-pop-experimental", img: ["img/r-collectif-pop.webp"] },
+    { t: "Stage en écologie sonore", w: { fr: "Domaine Forget de Charlevoix · 2023–2025", en: "Domaine Forget de Charlevoix · 2023–2025" }, forget: true },
+    { t: "Musique visuelle 1 et 2", w: { fr: "Faculté de musique, UdeM · depuis 2021", en: "Faculty of Music, UdeM · since 2021" }, img: ["img/r-musique-visuelle-1.webp", "img/r-musique-visuelle-2.webp"] }
   ],
   forget: {
     fr: "À mi-chemin entre le stage de formation et la résidence de création, ce stage intensif de deux semaines (2023–2025) s’adressait aux artistes intéressé·es par la création sonore, la composition collaborative, la vidéo et les pratiques in situ liées à l’environnement et à l’écologie du son : création multisensorielle, écoute, attention, performances, marches et explorations sonores.",
@@ -192,7 +192,7 @@ window.RESEARCH.pics = {
     { src: "img/r-musique-visuelle-2.webp", cap: { fr: "Musique visuelle 2", en: "Visual music 2" } },
     { src: "img/r-collectif-pop.webp", cap: { fr: "Collectif pop expérimental", en: "Experimental pop collective" } }
   ],
-  forget: [{"src": "img/forget-2023-2.webp", "cap": {"fr": "Domaine Forget, 2023", "en": "Domaine Forget, 2023"}}, {"src": "img/forget-2023-13.webp", "cap": {"fr": "Domaine Forget, 2023", "en": "Domaine Forget, 2023"}}, {"src": "img/forget-2023-24.webp", "cap": {"fr": "Domaine Forget, 2023", "en": "Domaine Forget, 2023"}}, {"src": "img/forget-2024-2.webp", "cap": {"fr": "Domaine Forget, 2024", "en": "Domaine Forget, 2024"}}, {"src": "img/forget-2024-14.webp", "cap": {"fr": "Domaine Forget, 2024", "en": "Domaine Forget, 2024"}}, {"src": "img/forget-2024-26.webp", "cap": {"fr": "Domaine Forget, 2024", "en": "Domaine Forget, 2024"}}, {"src": "img/forget-2025-2.webp", "cap": {"fr": "Domaine Forget, 2025", "en": "Domaine Forget, 2025"}}, {"src": "img/forget-2025-12.webp", "cap": {"fr": "Domaine Forget, 2025", "en": "Domaine Forget, 2025"}}, {"src": "img/forget-2025-21.webp", "cap": {"fr": "Domaine Forget, 2025", "en": "Domaine Forget, 2025"}}],
+  forget: ["img/forget-2025-2.webp", "img/forget-2025-11.webp", "img/forget-2025-12.webp", "img/forget-2025-13.webp", "img/forget-2025-14.webp", "img/forget-2025-21.webp", "img/forget-2024-2.webp", "img/forget-2024-7.webp", "img/forget-2024-14.webp", "img/forget-2024-18.webp", "img/forget-2024-21.webp", "img/forget-2024-26.webp", "img/forget-2023-2.webp", "img/forget-2023-5.webp", "img/forget-2023-13.webp", "img/forget-2023-14.webp", "img/forget-2023-24.webp", "img/forget-2023-27.webp"],
   talks: [
     { src: "img/r-mutek-forum-2019.webp", cap: { fr: "MUTEK Forum, 2019", en: "MUTEK Forum, 2019" } },
     { src: "img/r-visiones-sonoras.webp", cap: { fr: "Visiones Sonoras, Morelia", en: "Visiones Sonoras, Morelia" } },

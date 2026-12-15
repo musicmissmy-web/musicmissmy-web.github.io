@@ -214,12 +214,17 @@
   function strip(list, cols) {
     return '<div class="strip" style="--cols:' + (cols || 4) + '">' + list.map(function (x) { return "<figure>" + media(x.src, "", "", L(x.cap)) + '<figcaption>' + L(x.cap) + "</figcaption></figure>"; }).join("") + "</div>";
   }
+  function tli(x) {
+    var th = (x.img || []).map(function (p) { return media(p, "", "", x.t); }).join("");
+    var g = x.forget ? '<div class="tgal"><p>' + L(R.forget) + '</p><div class="tgrid">' + R.pics.forget.map(function (p) { return media(p, "", "", x.t); }).join("") + "</div></div>" : "";
+    return '<li class="tli"><div class="tx"><span class="t">' + (x.url ? '<a href="' + x.url + '" target="_blank" rel="noopener">' + esc(x.t) + "</a>" : esc(x.t)) + '</span><span class="r">' + L(x.w) + "</span></div>" + (th ? '<div class="th">' + th + "</div>" : "") + g + "</li>";
+  }
   function vResearch() {
     function li(x) { return "<li><span class=\"t\">" + (x.url ? '<a href="' + x.url + '" target="_blank" rel="noopener">' + esc(x.t) + "</a>" : esc(x.t)) + '</span><span class="r">' + L(x.r || x.w) + '</span><span class="y">' + (x.y || "") + "</span></li>"; }
     return '<section class="phead wrap"><div class="inner"><span class="label">Université de Montréal · Laboratoire formes·ondes</span><h1 style="margin-top:12px">' + t("research") + "</h1><p>" + L(R.intro) + '</p><nav class="jump" aria-label="' + t("research") + '">' + RC.map(function (x) { return '<a href="#' + x[0] + '">' + t(x[1]) + "</a>"; }).join("") + "</nav></div></section>" +
       '<section class="wrap"><div class="inner">' +
       '<div class="cols" id="rc-projets"><h2>' + t("rProjects") + '</h2><ul class="list">' + R.projects.map(li).join("") + "</ul></div>" + strip(R.pics.projects) +
-      '<div class="cols" id="rc-enseignement"><h2>' + t("rTeaching") + '</h2><div><ul class="list">' + R.teaching.map(li).join("") + '</ul>' + strip(R.pics.teaching, 2) + '<div style="margin-top:28px;display:grid;gap:14px"><span class="label">' + t("rForget") + " · Domaine Forget</span>" + strip(R.pics.forget, 3) + '<p style="color:var(--mute);font-size:var(--s2);max-width:62ch">' + L(R.forget) + "</p></div></div></div>" +
+      '<div class="cols" id="rc-enseignement"><h2>' + t("rTeaching") + '</h2><div><ul class="list">' + R.teaching.map(tli).join("") + '</ul></div></div>' +
       '<div class="cols" id="rc-publications"><h2>' + t("rPubs") + '</h2><ul class="list pubs">' + R.publications.map(function (p) { return '<li><span class="y">' + p.y + '</span><span class="c">' + p.c + (p.s ? '<span class="soon">' + t("forthcoming") + "</span>" : "") + "</span></li>"; }).join("") + "</ul></div>" + strip(R.pics.pubs, 4) +
       '<div class="cols" id="rc-conferences"><h2>' + t("rTalks") + '</h2><ul class="list pubs">' + R.talks.map(function (x) { return '<li><span class="y">' + x.d.slice(0, 4) + '</span><span class="c"><span class="t">' + esc(x.t) + '</span><br><span style="color:var(--mute)">' + esc(x.w) + "</span></span></li>"; }).join("") + "</ul></div>" + strip(R.pics.talks, 3) +
       '<div class="cols" style="border-bottom:0"><h2>' + t("rAff") + '</h2><ul class="list">' + R.affiliations.map(function (a) { return '<li><span class="t" style="font-weight:400"><a href="' + a.url + '" target="_blank" rel="noopener">' + L(a) + "</a></span></li>"; }).join("") + "</ul></div>" +

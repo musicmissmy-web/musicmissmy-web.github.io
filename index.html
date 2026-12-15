@@ -199,6 +199,15 @@ figure{margin:0}
 .list li:first-child{padding-top:0}
 .list .t{font-weight:400}
 .list .r{color:var(--mute);font-size:var(--s2);grid-column:1}
+.list li.tli{grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:14px 24px}
+.tli .tx{display:grid;gap:4px}
+.tli .th{display:flex;gap:10px;grid-row:1;grid-column:2}
+.tli .th .media{width:clamp(72px,9vw,120px);aspect-ratio:1}
+.tli .tgal{grid-column:1/-1;display:grid;gap:16px}
+.tli .tgal p{color:var(--mute);font-size:var(--s2);max-width:62ch;margin:0}
+.tgrid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+.tgrid .media{aspect-ratio:1}
+@media (max-width:820px){ .tgrid{grid-template-columns:repeat(3,minmax(0,1fr))} }
 .list .y{font-size:var(--s2);color:var(--mute);grid-row:1;grid-column:2;white-space:nowrap}
 .pubs li{grid-template-columns:56px minmax(0,1fr)}
 .pubs .y{grid-column:1;grid-row:1}
@@ -283,11 +292,11 @@ footer a:hover{color:var(--fg)}
 <main id="app" tabindex="-1"></main>
 <footer class="wrap"><div class="inner" id="foot"></div></footer>
 
-<script src="data/site.js?v=202612152232"></script>
-<script src="data/works.js?v=202612152232"></script>
-<script src="data/dates.js?v=202612152232"></script>
-<script src="data/videos.js?v=202612152232"></script>
-<script src="data/press.js?v=202612152232"></script>
-<script src="app.js?v=202612152232"></script>
+<script src="data/site.js?v=202612152245"></script>
+<script src="data/works.js?v=202612152245"></script>
+<script src="data/dates.js?v=202612152245"></script>
+<script src="data/videos.js?v=202612152245"></script>
+<script src="data/press.js?v=202612152245"></script>
+<script src="app.js?v=202612152245"></script>
 </body>
 </html>

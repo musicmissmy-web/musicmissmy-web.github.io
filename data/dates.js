@@ -646,7 +646,7 @@ window.DATES = [
 "d": 29,
 "label": "Mai 29 - Juin 9",
 "title": "FORMATRICE - STAGE EN MUSIQUE NUMÉRIQUE/VIDÉOMUSIQUE",
-"detail": "<a href=\"https://www.domaineforget.com/les-stages/musique-numerique/\" target=\"_blank\" rel=\"noopener\">Domaine Forget</a> (CA)",
+"detail": "<a href=\"https://www.domaineforget.com/les-stages/musique-numerique/\" target=\"_blank\" rel=\"noopener\">Domaine Forget de Charlevoix</a> (CA)",
 "kind": "talk",
 "slug": null
 },
