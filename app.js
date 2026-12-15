@@ -237,7 +237,7 @@
       var title = r.slug ? '<a href="#' + r.slug + '">' + trEN(r.title) + "</a>" : trEN(r.title);
       return '<div class="drow' + (when(r) >= now ? " up" : "") + '"><span class="dl">' + dateLabel(r) + '</span><span class="k ' + r.kind + '">' + k + '</span><span class="tx"><span class="tt">' + title + '</span>' + (r.detail ? ' <span class="dd">· ' + trEN(r.detail) + "</span>" : "") + "</span></div>";
     }
-    return '<section class="phead wrap"><div class="inner"><span class="label">2007 — ' + new Date().getFullYear() + '</span><h1 style="margin-top:12px">' + t("dates") + "</h1><p>" + t("datesIntro") + "</p></div></section>" +
+    return '<section class="phead wrap"><div class="inner"><span class="label">2007 — ' + new Date().getFullYear() + '</span><h1 style="margin-top:12px">' + t("dates") + "</h1></div></section>" +
       '<section class="wrap"><div class="inner"><div class="chips" style="margin-top:28px" role="group" aria-label="' + t("dates") + '">' + ks.map(function (k) { return '<button type="button" class="chip" data-dk="' + k[0] + '" aria-pressed="' + (state.dk === k[0]) + '">' + k[1] + "</button>"; }).join("") + "</div>" +
       (up.length ? '<div class="upcoming"><span class="label"><span class="pulse"></span>' + t("upcoming") + "</span>" + up.map(row).join("") + "</div>" : "") +
       ys.map(function (y, i) { return '<details class="yr"' + (i < 2 ? " open" : "") + '><summary><h2>' + y + '</h2><span class="pm" aria-hidden="true">+</span></summary>' + years[y].map(row).join("") + "</details>"; }).join("") +
@@ -256,7 +256,7 @@
       var note = state.lang === "en" ? p.en : p.fr;
       return '<div class="prow"><span class="dl">' + lab(p) + '</span><span class="tx"><span class="tt">' + esc(p.out) + "</span>" + (p.by ? ' <span class="by">· ' + esc(p.by) + "</span>" : "") + (note ? '<span class="nt">' + esc(note) + "</span>" : "") + (links.length ? '<span class="lk">' + links.join("") + "</span>" : "") + "</span></div>";
     }
-    return '<section class="phead wrap"><div class="inner"><span class="label">' + P[P.length - 1].d.slice(0, 4) + " — " + P[0].d.slice(0, 4) + '</span><h1 style="margin-top:12px">' + t("press") + "</h1><p>" + t("pressIntro") + "</p></div></section>" +
+    return '<section class="phead wrap"><div class="inner"><span class="label">' + P[P.length - 1].d.slice(0, 4) + " — " + P[0].d.slice(0, 4) + '</span><h1 style="margin-top:12px">' + t("press") + "</h1></div></section>" +
       '<section class="wrap"><div class="inner">' + quotes(window.PRESS_QUOTES) + '<div class="plist">' + P.map(row).join("") + "</div>" +
       '<div style="height:56px"></div></div></section>';
   }
