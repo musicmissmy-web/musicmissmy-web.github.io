@@ -219,12 +219,14 @@
     var g = x.forget ? '<div class="tgal"><p>' + L(R.forget) + '</p><div class="tgrid">' + R.pics.forget.map(function (p) { return media(p, "", "", x.t); }).join("") + "</div></div>" : "";
     return '<li class="tli"><div class="tx"><span class="t">' + (x.url ? '<a href="' + x.url + '" target="_blank" rel="noopener">' + esc(x.t) + "</a>" : esc(x.t)) + '</span><span class="r">' + L(x.w) + "</span></div>" + (th ? '<div class="th">' + th + "</div>" : "") + g + "</li>";
   }
+  function pics(list, c) { return '<div class="strip ' + c + '">' + list.map(function (p) { return media(p, "", "", ""); }).join("") + "</div>"; }
   function vResearch() {
     function li(x) { return "<li><span class=\"t\">" + (x.url ? '<a href="' + x.url + '" target="_blank" rel="noopener">' + esc(x.t) + "</a>" : esc(x.t)) + '</span><span class="r">' + L(x.r || x.w) + '</span><span class="y">' + (x.y || "") + "</span></li>"; }
     return '<section class="phead wrap"><div class="inner"><span class="label">Université de Montréal · Laboratoire formes·ondes</span><h1 style="margin-top:12px">' + t("research") + "</h1><p>" + L(R.intro) + '</p><nav class="jump" aria-label="' + t("research") + '">' + RC.map(function (x) { return '<a href="#' + x[0] + '">' + t(x[1]) + "</a>"; }).join("") + "</nav></div></section>" +
       '<section class="wrap"><div class="inner">' +
       '<div class="cols" id="rc-projets"><h2>' + t("rProjects") + '</h2><ul class="list">' + R.projects.map(li).join("") + "</ul></div>" + strip(R.pics.projects) +
-      '<div class="cols" id="rc-enseignement"><h2>' + t("rTeaching") + '</h2><div><ul class="list">' + R.teaching.map(tli).join("") + '</ul></div></div>' +
+      '<div class="cols" id="rc-enseignement"><h2>' + t("rTeaching") + '</h2><ul class="list">' + R.teaching.filter(function (x) { return !x.forget; }).map(li).join("") + "</ul></div>" + pics(R.teaching.reduce(function (o, x) { return o.concat(x.img || []); }, []), "c5") +
+      R.teaching.filter(function (x) { return x.forget; }).map(function (x) { return '<div class="cols" id="rc-stage"><h2>' + t("rForget") + '</h2><div style="display:grid;gap:14px"><span class="r" style="color:var(--mute);font-size:var(--s2)">' + L(x.w) + '</span><p style="margin:0;max-width:62ch">' + L(R.forget) + "</p></div></div>" + pics(R.pics.forget, "c6"); }).join("") +
       '<div class="cols" id="rc-publications"><h2>' + t("rPubs") + '</h2><ul class="list pubs">' + R.publications.map(function (p) { return '<li><span class="y">' + p.y + '</span><span class="c">' + p.c + (p.s ? '<span class="soon">' + t("forthcoming") + "</span>" : "") + "</span></li>"; }).join("") + "</ul></div>" + strip(R.pics.pubs, 4) +
       '<div class="cols" id="rc-conferences"><h2>' + t("rTalks") + '</h2><ul class="list pubs">' + R.talks.map(function (x) { return '<li><span class="y">' + x.d.slice(0, 4) + '</span><span class="c"><span class="t">' + esc(x.t) + '</span><br><span style="color:var(--mute)">' + esc(x.w) + "</span></span></li>"; }).join("") + "</ul></div>" + strip(R.pics.talks, 3) +
       '<div class="cols" style="border-bottom:0"><h2>' + t("rAff") + '</h2><ul class="list">' + R.affiliations.map(function (a) { return '<li><span class="t" style="font-weight:400"><a href="' + a.url + '" target="_blank" rel="noopener">' + L(a) + "</a></span></li>"; }).join("") + "</ul></div>" +
@@ -279,7 +281,7 @@
 
   /* ---------- Routeur ---------- */
   var ROUTES = { "": vHome, oeuvres: vWorks, vj: vVJ, "recherche-creation": vResearch, dates: vDates, bio: vBio, presse: vPresse, contact: vContact };
-  var RC = [["rc-projets", "rProjects"], ["rc-enseignement", "rTeaching"], ["rc-publications", "rPubs"], ["rc-conferences", "rTalks"]];
+  var RC = [["rc-projets", "rProjects"], ["rc-enseignement", "rTeaching"], ["rc-stage", "rForget"], ["rc-publications", "rPubs"], ["rc-conferences", "rTalks"]];
   var NAV = [["oeuvres", "works"], ["recherche-creation", "research"], ["dates", "dates"], ["bio", "bio"], ["presse", "press"], ["contact", "contact"]];
   function current() { var h = (location.hash || "").replace(/^#/, ""); if (h === "vj-albums") return "vj"; if (h === "recherche" || /^rc-/.test(h)) return "recherche-creation"; if (OLD[h]) return OLD[h]; return h; }
   function render(keepScroll) {
