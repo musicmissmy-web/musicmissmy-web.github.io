@@ -207,7 +207,7 @@
   }
   function vjBody() {
     var ars = ["4/3", "3/4", "16/10", "4/5", "3/2", "1/1"];
-    return '<p class="mfm">' + L(VJ.intro) + '</p><div class="withlist"><span class="label" style="display:block;margin-bottom:12px">' + t("vjWith") + "</span>" + esc(VJ.with) + "</div>" +
+    return '<div class="withlist"><span class="label" style="display:block;margin-bottom:12px">' + t("vjWith") + "</span>" + esc(VJ.with) + "</div>" +
       '<div class="masonry">' + VJ.photos.map(function (p, i) { return "<figure>" + media(p.src, "vj" + i, "", p.cap) + "<figcaption><span>" + esc(p.cap) + "</span>" + (p.by ? "<span>© " + esc(p.by) + "</span>" : "") + "</figcaption></figure>"; }).join("") + "</div>" +
       '<div class="section" id="vj-albums" style="border-top:1px solid var(--line);margin-top:48px"><div class="shead"><h2>' + t("albums") + '</h2></div><div class="albums">' +
       ALBUMS.concat(window.MFM.map(function (a) { return { title: a.title, cover: a.cover, url: a.url, label: "Music for Money · " + a.year }; })).map(albumCard).join("") + "</div></div>";
