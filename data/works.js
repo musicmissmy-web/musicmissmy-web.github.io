@@ -509,8 +509,8 @@ window.WORKS = [
   cover: "img/album-mfm-toro.webp", mfm: true,
   imgs: ["img/album-mfm-flying-birds.webp", "img/album-mfm-x.webp"],
   text: {
-    fr: "<p>Groupe montréalais de post-rock instrumental, actif de 2007 à 2014.</p>",
-    en: "<p>Montréal instrumental post-rock band, active from 2007 to 2014.</p>"
+    fr: "",
+    en: ""
   },
   credits: { fr: "Myriam Boucher (piano, synthétiseurs, électronique)<br>Pierre-Luc Lecours (guitare, électronique)<br>Jérémie Jones (basse, contrebasse)<br>Dominique Laguë (beatbox, 2007–2009)<br>François Girouard (batterie, 2010–2014)", en: "Myriam Boucher (piano, synthesizers, electronics)<br>Pierre-Luc Lecours (guitar, electronics)<br>Jérémie Jones (bass, double bass)<br>Dominique Laguë (beatbox, 2007–2009)<br>François Girouard (drums, 2010–2014)" },
   album: "https://musicformoney.bandcamp.com"

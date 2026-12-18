@@ -10,7 +10,7 @@
       hArtist: "Artiste", hScholar: "Professeure-chercheuse", works: "Projets artistiques", vj: "VJ", research: "Recherche", dates: "Dates", bio: "Bio", press: "Presse", read: "Lire l’article", clip: "Coupure", pressIntro: "Articles, critiques et entrevues, du plus récent au plus ancien.", reviews: "Critiques", contact: "Contact",
       role: "Compositrice sonore et visuelle<br>Professeure en musiques numériques",
       next: "Prochaine date", noNext: "Aucune date annoncée pour l’instant.", allDates: "Toutes les dates",
-      selection: "Sélection", seeAll: "Voir tous les projets artistiques", index: "Projets artistiques", gAv: "Musique, vidéo et performance audiovisuelle", gEns: "Musique et vidéo pour ensemble/interprète", gAll: "Toutes, en liste", gMfm: "Music for Money", mfmIntro: "Groupe montréalais de post-rock instrumental, actif de 2007 à 2014.<br>Myriam Boucher (piano, synthétiseurs, électronique), Pierre-Luc Lecours (guitare, électronique), Jérémie Jones (basse, contrebasse), Dominique Laguë (beatbox, 2007–2009) et François Girouard (batterie, 2010–2014).", tabs: "Types de projets",
+      selection: "Sélection", seeAll: "Voir tous les projets artistiques", index: "Projets artistiques", gAv: "Musique, vidéo et performance audiovisuelle", gEns: "Musique et vidéo pour ensemble/interprète", gAll: "Toutes, en liste", gMfm: "Music for Money", mfmIntro: "Myriam Boucher (piano, synthétiseurs, électronique), Pierre-Luc Lecours (guitare, électronique), Jérémie Jones (basse, contrebasse), Dominique Laguë (beatbox, 2007–2009) et François Girouard (batterie, 2010–2014).", tabs: "Types de projets",
       all: "Tout", perf: "Performance A/V", video: "Vidéomusique", install: "Installation", ensemble: "Ensemble & scène",
       other: "Autres pratiques", vjBlurb: "Visuels en direct pour la musique électronique, de la SAT à MUTEK Tokyo.",
       researchBlurb: "Professeure en musiques numériques à l’Université de Montréal, directrice du Laboratoire formes·ondes.",
@@ -35,7 +35,7 @@
       hArtist: "Artist", hScholar: "Professor-researcher", works: "Artistic projects", vj: "VJ", research: "Research", dates: "Dates", bio: "Bio", press: "Press", read: "Read the article", clip: "Clipping", pressIntro: "Articles, reviews and interviews, newest first.", reviews: "Reviews", contact: "Contact",
       role: "Sound and visual composer<br>Professor of Digital Music",
       next: "Next date", noNext: "No upcoming dates announced yet.", allDates: "All dates",
-      selection: "Selection", seeAll: "See all artistic projects", index: "Artistic projects", gAv: "Music, video and audiovisual performance", gEns: "Music and video for ensemble/performer", gAll: "All, as a list", gMfm: "Music for Money", mfmIntro: "Montréal instrumental post-rock band, active from 2007 to 2014.<br>Myriam Boucher (piano, synthesizers, electronics), Pierre-Luc Lecours (guitar, electronics), Jérémie Jones (bass, double bass), Dominique Laguë (beatbox, 2007–2009) and François Girouard (drums, 2010–2014).", tabs: "Project types",
+      selection: "Selection", seeAll: "See all artistic projects", index: "Artistic projects", gAv: "Music, video and audiovisual performance", gEns: "Music and video for ensemble/performer", gAll: "All, as a list", gMfm: "Music for Money", mfmIntro: "Myriam Boucher (piano, synthesizers, electronics), Pierre-Luc Lecours (guitar, electronics), Jérémie Jones (bass, double bass), Dominique Laguë (beatbox, 2007–2009) and François Girouard (drums, 2010–2014).", tabs: "Project types",
       all: "All", perf: "A/V performance", video: "Videomusic", install: "Installation", ensemble: "Ensemble & stage",
       other: "Other practices", vjBlurb: "Live visuals for electronic music, from the SAT to MUTEK Tokyo.",
       researchBlurb: "Professor of Digital Music at the Université de Montréal, director of the Laboratoire formes·ondes.",
@@ -229,7 +229,7 @@
   function pics(list, c) { return '<div class="strip ' + c + '">' + list.map(function (p) { return media(p, "", "", ""); }).join("") + "</div>"; }
   function vResearch() {
     function li(x) { return "<li><span class=\"t\">" + (x.url ? '<a href="' + x.url + '" target="_blank" rel="noopener">' + esc(x.t) + "</a>" : esc(x.t)) + '</span><span class="r">' + L(x.r || x.w) + '</span><span class="y">' + (x.y || "") + "</span>" + (x.sub ? '<ul class="subl">' + x.sub.map(function (u) { return '<li><span class="sh">' + L(u.h) + '</span><span class="sc">' + L(u.c) + "</span></li>"; }).join("") + "</ul>" : "") + (x.pics ? '<div class="subpics">' + x.pics.map(function (p) { return media(p, "", "", x.t); }).join("") + "</div>" : "") + "</li>"; }
-    return '<section class="phead wrap"><div class="inner"><span class="label">Université de Montréal · Laboratoire formes·ondes</span><h1 style="margin-top:12px">' + t("research") + "</h1><p>" + L(R.intro) + '</p><nav class="jump" aria-label="' + t("research") + '">' + RC.map(function (x) { return '<a href="#' + x[0] + '">' + t(x[1]) + "</a>"; }).join("") + "</nav></div></section>" +
+    return '<section class="phead wrap"><div class="inner"><h1>' + t("research") + "</h1><p>" + L(R.intro) + '</p><nav class="jump" aria-label="' + t("research") + '">' + RC.map(function (x) { return '<a href="#' + x[0] + '">' + t(x[1]) + "</a>"; }).join("") + "</nav></div></section>" +
       '<section class="wrap"><div class="inner">' +
       '<div class="cols" id="rc-projets"><h2>' + t("rProjects") + '</h2><ul class="list">' + R.projects.map(li).join("") + "</ul></div>" + strip(R.pics.projects) +
       '<div class="cols" id="rc-enseignement"><h2>' + t("rTeaching") + '</h2><ul class="list">' + R.teaching.filter(function (x) { return !x.forget; }).map(li).join("") + "</ul></div>" + pics(R.teaching.reduce(function (o, x) { return o.concat(x.img || []); }, []), "c6") +
@@ -249,11 +249,12 @@
     function row(r) {
       var k = { work: t("kWork"), vj: t("kVj"), talk: t("kTalk"), mfm: t("kMfm") }[r.kind];
       var title = r.slug ? '<a href="#' + r.slug + '">' + trEN(r.title) + "</a>" : trEN(r.title);
-      return '<div class="drow ' + r.kind + (when(r) >= now ? " up" : "") + '"><span class="dl">' + dateLabel(r) + '</span><span class="k ' + r.kind + '">' + k + '</span><span class="tx"><span class="tt">' + title + '</span>' + (r.detail ? ' <span class="dd">· ' + trEN(r.detail) + "</span>" : "") + "</span></div>";
+      var same = !r.slug && String(trEN(r.title)).replace(/<[^>]*>/g, "").trim().toLowerCase() === String(k).toLowerCase();
+      return '<div class="drow ' + r.kind + (when(r) >= now ? " up" : "") + '"><span class="dl">' + dateLabel(r) + '</span><span class="k ' + r.kind + '">' + k + '</span><span class="tx">' + (same ? "" : '<span class="tt">' + title + '</span>') + (r.detail ? ' <span class="dd">' + (same ? "" : "· ") + trEN(r.detail) + "</span>" : "") + "</span></div>";
     }
-    return '<section class="phead wrap"><div class="inner"><span class="label">2007 — ' + new Date().getFullYear() + '</span><h1 style="margin-top:12px">' + t("dates") + "</h1></div></section>" +
+    return '<section class="phead wrap"><div class="inner"><h1>' + t("dates") + "</h1></div></section>" +
       '<section class="wrap"><div class="inner"><div class="chips" style="margin-top:28px" role="group" aria-label="' + t("dates") + '">' + ks.map(function (k) { return '<button type="button" class="chip" data-dk="' + k[0] + '" aria-pressed="' + (state.dk === k[0]) + '">' + k[1] + "</button>"; }).join("") + "</div>" +
-      (up.length ? '<div class="upcoming"><span class="label"><span class="pulse"></span>' + t("upcoming") + "</span>" + up.map(row).join("") + "</div>" : "") +
+
       ys.map(function (y, i) { return '<details class="yr"' + (i < 2 ? " open" : "") + '><summary><h2>' + y + '</h2><span class="pm" aria-hidden="true">+</span></summary>' + years[y].map(row).join("") + "</details>"; }).join("") +
       '<div style="height:56px"></div></div></section>';
   }
@@ -275,7 +276,7 @@
       '<div style="height:56px"></div></div></section>';
   }
   function vBio() {
-    return '<section class="phead wrap"><div class="inner"><span class="label">FR · EN</span><h1 style="margin-top:12px">' + t("bioTitle") + "</h1></div></section>" +
+    return '<section class="phead wrap"><div class="inner"><h1>' + t("bioTitle") + "</h1></div></section>" +
       '<section class="wrap"><div class="inner bio"><div style="display:grid;gap:12px;align-content:start">' + media(BIO.portrait, "portrait", "perf", "Myriam Boucher") + (BIO.portraitBy ? '<span class="photo-by">' + t("photo") + " : " + esc(BIO.portraitBy) + "</span>" : "") + '</div><div style="display:grid;gap:40px"><div class="prose">' + BIO[state.lang].map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") + '</div></div></div></section>';
   }
   function mail() { return (C.em || "").split("").reverse().join(""); }
