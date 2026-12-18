@@ -187,7 +187,7 @@
     }).join("") + "</ul>";
   }
   function vWorks() {
-    return '<section class="phead wrap"><div class="inner"><h1>' + t("index") + "</h1><p>" + t("worksIntro") + "</p></div></section>" + '<section class="section wrap" style="padding-top:36px"><div class="inner" id="index">' + worksTabs() + "</div></section>";
+    return '<section class="phead wrap"><div class="inner"><h1>' + t("index") + "</h1></div></section>" + '<section class="section wrap" style="padding-top:36px"><div class="inner" id="index">' + worksTabs() + "</div></section>";
   }
   function vWork(w) {
     var list = sorted(), i = list.indexOf(w), prev = list[(i - 1 + list.length) % list.length], next = list[(i + 1) % list.length];
@@ -229,7 +229,7 @@
   function pics(list, c) { return '<div class="strip ' + c + '">' + list.map(function (p) { return media(p, "", "", ""); }).join("") + "</div>"; }
   function vResearch() {
     function li(x) { return "<li><span class=\"t\">" + (x.url ? '<a href="' + x.url + '" target="_blank" rel="noopener">' + esc(x.t) + "</a>" : esc(x.t)) + '</span><span class="r">' + L(x.r || x.w) + '</span><span class="y">' + (x.y || "") + "</span>" + (x.sub ? '<ul class="subl">' + x.sub.map(function (u) { return '<li><span class="sh">' + L(u.h) + '</span><span class="sc">' + L(u.c) + "</span></li>"; }).join("") + "</ul>" : "") + (x.pics ? '<div class="subpics">' + x.pics.map(function (p) { return media(p, "", "", x.t); }).join("") + "</div>" : "") + "</li>"; }
-    return '<section class="phead wrap"><div class="inner"><h1>' + t("research") + "</h1><p>" + L(R.intro) + '</p><nav class="jump" aria-label="' + t("research") + '">' + RC.map(function (x) { return '<a href="#' + x[0] + '">' + t(x[1]) + "</a>"; }).join("") + "</nav></div></section>" +
+    return '<section class="phead wrap"><div class="inner"><h1>' + t("research") + '</h1><nav class="jump" aria-label="' + t("research") + '">' + RC.map(function (x) { return '<a href="#' + x[0] + '">' + t(x[1]) + "</a>"; }).join("") + "</nav></div></section>" +
       '<section class="wrap"><div class="inner">' +
       '<div class="cols" id="rc-projets"><h2>' + t("rProjects") + '</h2><ul class="list">' + R.projects.map(li).join("") + "</ul></div>" + strip(R.pics.projects) +
       '<div class="cols" id="rc-enseignement"><h2>' + t("rTeaching") + '</h2><ul class="list">' + R.teaching.filter(function (x) { return !x.forget; }).map(li).join("") + "</ul></div>" + pics(R.teaching.reduce(function (o, x) { return o.concat(x.img || []); }, []), "c6") +
