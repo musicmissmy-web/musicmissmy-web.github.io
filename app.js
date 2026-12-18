@@ -324,7 +324,7 @@
       '<div class="roles">' +
       col("01", "hArtist", "r-art", { fr: "Performances audiovisuelles, vidéomusiques, œuvres in situ et VJing.", en: "Audiovisual performance, videomusic, site-specific works and VJing." },
         [["oeuvres", t("works")], ["albums", t("albums")], ["vj", "VJ"], ["dates", t("dates")]]) +
-      col("02", "hScholar", "r-prof", { fr: "Recherche-création sur l’écoute, l’immersion et l’écologie sonore, à la Faculté de musique de l’Université de Montréal.", en: "Research-creation on listening, immersion and sound ecology, at the Université de Montréal Faculty of Music." },
+      col("02", "hScholar", "r-prof", { fr: "Recherche-création en composition musicale, sur les relations son/image, l’écoute, l’immersion et l’écologie sonore, à la Faculté de musique de l’Université de Montréal.", en: "Research-creation in musical composition, on sound/image relations, listening, immersion and sound ecology, at the Université de Montréal Faculty of Music." },
         [["rc-projets", L({ fr: "Projets de recherche-création", en: "Research-creation projects" })], ["rc-enseignement", t("rTeaching")], ["rc-publications", t("rPubs")], ["https://lfo-lab.ca/", "Laboratoire formes·ondes"]]) +
       "</div>" + nx + "</div></div>";
   }
