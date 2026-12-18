@@ -7,7 +7,7 @@
   /* ---------- Langue ---------- */
   var T = {
     fr: {
-      works: "Projets artistiques", vj: "VJ", research: "Recherche-création", dates: "Dates", bio: "Bio", press: "Presse", read: "Lire l’article", clip: "Coupure", pressIntro: "Articles, critiques et entrevues, du plus récent au plus ancien.", reviews: "Critiques", contact: "Contact",
+      hArtist: "Artiste", hScholar: "Universitaire", works: "Projets artistiques", vj: "VJ", research: "Recherche", dates: "Dates", bio: "Bio", press: "Presse", read: "Lire l’article", clip: "Coupure", pressIntro: "Articles, critiques et entrevues, du plus récent au plus ancien.", reviews: "Critiques", contact: "Contact",
       role: "Compositrice sonore et visuelle<br>Professeure en musiques numériques",
       next: "Prochaine date", noNext: "Aucune date annoncée pour l’instant.", allDates: "Toutes les dates",
       selection: "Sélection", seeAll: "Voir tous les projets artistiques", index: "Projets artistiques", gAv: "Musique, vidéo et performance audiovisuelle", gEns: "Musique et vidéo pour ensemble/interprète", gAll: "Toutes, en liste", gMfm: "Music for Money", mfmIntro: "Groupe montréalais de post-rock instrumental, actif de 2007 à 2014.<br>Myriam Boucher (claviers, électronique), Pierre-Luc Lecours (guitare, électronique), Jérémie Jones (basse), Dominique Laguë (beatbox, 2007–2009) et François Girouard (batterie, 2010–2014).", tabs: "Types de projets",
@@ -32,7 +32,7 @@
       watch: "Regarder la vidéo", video: "vidéo", on: "sur", view: "Visionner", stills: "Images des créations", motionOn: "Mouvement : oui", motionOff: "Mouvement : non", menu: "Menu", close: "Fermer"
     },
     en: {
-      works: "Artistic projects", vj: "VJ", research: "Research-creation", dates: "Dates", bio: "Bio", press: "Press", read: "Read the article", clip: "Clipping", pressIntro: "Articles, reviews and interviews, newest first.", reviews: "Reviews", contact: "Contact",
+      hArtist: "Artist", hScholar: "Scholar", works: "Artistic projects", vj: "VJ", research: "Research", dates: "Dates", bio: "Bio", press: "Press", read: "Read the article", clip: "Clipping", pressIntro: "Articles, reviews and interviews, newest first.", reviews: "Reviews", contact: "Contact",
       role: "Sound and visual composer<br>Professor of Digital Music",
       next: "Next date", noNext: "No upcoming dates announced yet.", allDates: "All dates",
       selection: "Selection", seeAll: "See all artistic projects", index: "Artistic projects", gAv: "Music, video and audiovisual performance", gEns: "Music and video for ensemble/performer", gAll: "All, as a list", gMfm: "Music for Money", mfmIntro: "Montréal instrumental post-rock band, active from 2007 to 2014.<br>Myriam Boucher (keyboards, electronics), Pierre-Luc Lecours (guitar, electronics), Jérémie Jones (bass), Dominique Laguë (beatbox, 2007–2009) and François Girouard (drums, 2010–2014).", tabs: "Project types",
@@ -306,12 +306,21 @@
     return '<a class="frow" href="#' + (href || w.slug) + '" style="--g:' + mins(w.dur).toFixed(1) + '"><span class="fl"><span class="ti">' + esc(w.title) + '</span><span class="mt">' + esc(meta) + "</span></span>" + b + "</a>";
   }
   function vHome() {
-    var list = sorted(), R = window.RESEARCH, out = list.map(function (w, i) { return frow(w, null, i, String(w.yl || w.year)); }), n = list.length;
-    ["img/vj-1.webp", "img/vj-9.webp", "img/vj-17.webp"].forEach(function (p) { out.push(frow({ slug: "vj", title: "VJ", cover: p, dur: "10:00" }, p, n++, L({ fr: "depuis 2015", en: "since 2015" }))); });
-    R.pics.projects.forEach(function (x) { out.push(frow({ slug: "rc-projets", title: L(x.cap), cover: x.src, dur: "10:00" }, x.src, n++, t("research"))); });
-    var tl = [[R.teaching[0].t, "img/r-son-ecologie-1.webp"], [R.teaching[1].t, "img/r-seminaire-mvi.webp"], [R.teaching[2].t, "img/r-collectif-pop.webp"], [R.teaching[3].t, "img/r-musique-visuelle-1.webp"], [R.teaching[4].t, "img/forget-2025-2.webp"]];
-    tl.forEach(function (x) { var st = x[1].indexOf("forget") > -1; out.push(frow({ slug: st ? "rc-stage" : "rc-enseignement", title: x[0], cover: x[1], dur: "10:00" }, x[1], n++, t("rTeaching"))); });
-    return '<h1 class="sr">Myriam Boucher</h1><section class="field" aria-label="' + t("works") + '">' + out.join("") + "</section>";
+    var up = upcoming()[0];
+    function col(n, key, img, txt, links) {
+      return '<article class="role-col"><a class="role-img" href="#' + links[0][0] + '" tabindex="-1" aria-hidden="true"><img src="' + esc(img) + '" alt="" decoding="async"></a>' +
+        '<h2 class="role-h"><span class="n">' + n + '</span>' + t(key) + '</h2><p class="role-p">' + L(txt) + '</p><ul class="role-l">' +
+        links.map(function (l) { var ext = /^https?:/.test(l[0]); return '<li><a href="' + (ext ? l[0] + '" target="_blank" rel="noopener' : "#" + l[0]) + '"><span>' + l[1] + '</span><span class="ar">' + (ext ? "↗" : "→") + "</span></a></li>"; }).join("") + "</ul></article>";
+    }
+    var nx = up ? '<a class="home-next" href="#dates"><span class="label">' + t("upcoming") + '</span><span class="w">' + dateLabel(up) + " " + up.y + '</span><span class="x">' + trEN(up.title) + (up.detail ? " · " + trEN(up.detail) : "") + '</span><span class="ar">→</span></a>' : "";
+    return '<h1 class="sr">Myriam Boucher</h1><div class="home wrap"><div class="inner">' +
+      '<p class="home-lede">' + L({ fr: "Compositrice musicale et visuelle,<br>professeure et chercheuse.", en: "Musical and visual composer,<br>professor and researcher." }) + '</p>' +
+      '<div class="roles">' +
+      col("01", "hArtist", "img/firmament-1.webp", { fr: "Performances audiovisuelles, vidéomusiques, œuvres in situ et VJing, où le son et l’image forment une seule matière.", en: "Audiovisual performance, videomusic, site-specific works and VJing, where sound and image form a single material." },
+        [["oeuvres", t("works")], ["albums", t("albums")], ["vj", "VJ"], ["dates", t("dates")]]) +
+      col("02", "hScholar", "img/r-son-ecologie-1.webp", { fr: "Recherche-création sur l’écoute, l’immersion et l’écologie sonore, à la Faculté de musique de l’Université de Montréal.", en: "Research-creation on listening, immersion and sound ecology, at the Université de Montréal Faculty of Music." },
+        [["rc-projets", L({ fr: "Projets de recherche-création", en: "Research-creation projects" })], ["rc-enseignement", t("rTeaching")], ["rc-publications", t("rPubs")], ["https://lfo-lab.ca/", "Laboratoire formes·ondes"]]) +
+      "</div>" + nx + "</div></div>";
   }
   function rows(list) {
     return '<div class="rows">' + list.map(function (w, i) {
