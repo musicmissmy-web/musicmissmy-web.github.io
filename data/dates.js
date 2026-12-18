@@ -3238,7 +3238,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Divan Orange, Montréal (CA), avec Sakya",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2014,
@@ -3248,7 +3248,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Casa del Popolo, Montréal (CA), avec BetaFeed",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2014,
@@ -3258,7 +3258,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Lancement de l’album Toro, Quai des Brumes, Montréal (CA)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2013,
@@ -3268,7 +3268,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Casa del Popolo, Montréal (CA), avec Talfast",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2012,
@@ -3278,7 +3278,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "O’Soleil, Saint-Gédéon (CA), avec Projet E.V.E",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2012,
@@ -3288,7 +3288,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Bar à Pitons, Chicoutimi (CA)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2012,
@@ -3298,7 +3298,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Vox Populi, Dolbeau (CA)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2012,
@@ -3308,7 +3308,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "La Voie Maltée, Jonquière (CA)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2012,
@@ -3318,7 +3318,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Café du Fjord, Tadoussac (CA)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2012,
@@ -3328,7 +3328,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Café du Fjord, Tadoussac (CA)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2012,
@@ -3338,7 +3338,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Bistro de l’Anse, L’Anse-Saint-Jean (CA), avec Talfast",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2012,
@@ -3348,7 +3348,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Coop Paradis, Rimouski (CA), avec Talfast",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2012,
@@ -3358,7 +3358,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "La Bottine Gourmande, Sainte-Angèle-de-Mérici (CA)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2012,
@@ -3368,7 +3368,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "L’App’art, Trois-Rivières (CA), avec Cliché",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2012,
@@ -3378,7 +3378,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Le Balthazar, Joliette (CA)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2012,
@@ -3388,7 +3388,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Quai des Brumes, Montréal (CA)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2012,
@@ -3398,7 +3398,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Casa del Popolo, Montréal (CA), avec Bears of Legend",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2012,
@@ -3408,7 +3408,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Festival des musiques de création, Café-Théâtre Côté-Cour, Jonquière (CA), avec Pando",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2012,
@@ -3418,7 +3418,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Casa del Popolo, Montréal (CA)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2012,
@@ -3428,7 +3428,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Divan Orange, Montréal (CA)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2011,
@@ -3438,7 +3438,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Asheville, NC (US)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2011,
@@ -3448,7 +3448,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Bobo Gallery, Asheville, NC (US), avec Shane Perlowin et Jason Schimmel",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2011,
@@ -3458,7 +3458,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Snug Harbor, Charlotte, NC (US), avec Junkomoto",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2011,
@@ -3468,7 +3468,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Connie’s Ric Rac, Philadelphie, PA (US)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2011,
@@ -3478,7 +3478,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Lit Lounge, New York, NY (US), avec Dirty Bird et Joey Molinaro",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2011,
@@ -3488,7 +3488,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Fontanas, New York, NY (US)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2011,
@@ -3498,7 +3498,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Pianos, New York, NY (US)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2011,
@@ -3508,7 +3508,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Lily Pad, Cambridge, MA (US)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2011,
@@ -3518,7 +3518,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Quai des Brumes, Montréal (CA), avec Philippe Mius d’Entremont",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2011,
@@ -3528,7 +3528,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Casa del Popolo, Montréal (CA), avec Talfast",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2011,
@@ -3538,7 +3538,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Quai des Brumes, Montréal (CA), avec Les Nitrates de Madame Mimieux",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2011,
@@ -3548,7 +3548,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "L’Osmose, Saint-Hyacinthe (CA), avec Tartuffe",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2011,
@@ -3558,7 +3558,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Casa del Popolo, Montréal (CA), avec Give Me Something Beautiful",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2011,
@@ -3568,7 +3568,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Lancement de l’album Flying Birds, Divan Orange, Montréal (CA)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2010,
@@ -3578,7 +3578,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Festival Antenne-A, Le Cercle, Québec (CA), avec Millimetrik et Alaclair Ensemble",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2010,
@@ -3588,7 +3588,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Festival Envol et Macadam, Québec (CA)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2010,
@@ -3598,7 +3598,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "FrancoFolies de Montréal (CA), avec Des filles qui ont de la gueule",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2010,
@@ -3608,7 +3608,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Le Cercle, Québec (CA), avec Pawa Up First",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2010,
@@ -3618,7 +3618,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Sala Rossa, Montréal (CA), avec Esker Mica et Man an Ocean",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2010,
@@ -3628,7 +3628,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Festival Voix d’Amériques, Casa del Popolo, Montréal (CA)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2010,
@@ -3638,7 +3638,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Bal du Lézard, Québec (CA)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2009,
@@ -3648,7 +3648,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "The Mansion, Kingston, ON (CA)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2009,
@@ -3658,7 +3658,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Quai des Brumes, Montréal (CA), avec Caledonia",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2009,
@@ -3668,7 +3668,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Quai des Brumes, Montréal (CA)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2009,
@@ -3678,7 +3678,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "People’s Art Festival, Detroit, MI (US)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2009,
@@ -3688,7 +3688,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Phog Lounge, Windsor, ON (CA)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2009,
@@ -3698,7 +3698,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "The Music Gallery, Toronto, ON (CA)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2009,
@@ -3708,7 +3708,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Zira, Saint-Hyacinthe (CA)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2009,
@@ -3718,7 +3718,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Agitée, Québec (CA), avec Caledonia",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2009,
@@ -3728,7 +3728,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Quai des Brumes, Montréal (CA), avec Man an Ocean",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2009,
@@ -3738,7 +3738,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Quai des Brumes, Montréal (CA), avec JMC Project",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2009,
@@ -3748,7 +3748,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Zaricot, Saint-Hyacinthe (CA), avec We Are Wolves",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2009,
@@ -3758,7 +3758,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "The Old Miami, Detroit, MI (US)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2009,
@@ -3768,7 +3768,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "The Smiling Buddha, Toronto, ON (CA)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2009,
@@ -3778,7 +3778,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Quai des Brumes, Montréal (CA), avec Dynamo Coleoptera",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2009,
@@ -3788,7 +3788,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Divan Orange, Montréal (CA)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2009,
@@ -3798,7 +3798,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Lancement de l’album X, Le Cercle, Québec (CA), avec Pax Kingz",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2009,
@@ -3808,7 +3808,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Lancement de l’album X, O Patro Vys, Montréal (CA)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2008,
@@ -3818,7 +3818,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Quai des Brumes, Montréal (CA)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2008,
@@ -3828,7 +3828,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Sala Rossa, Montréal (CA), avec Dynamo Coleoptera et Shapes & Sizes",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2008,
@@ -3838,7 +3838,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Pub Saint-Ciboire, Montréal (CA)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2008,
@@ -3848,7 +3848,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Vitrine SMIM, Café Campus, Montréal (CA)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2008,
@@ -3858,7 +3858,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Divan Orange, Montréal (CA), avec Thomas Carbou",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2008,
@@ -3868,7 +3868,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Casa del Popolo, Montréal (CA), avec Alex Nevsky",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2008,
@@ -3878,7 +3878,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "L’Ostradamus, Québec (CA), avec Alex Nevsky et Maxime Robin",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2008,
@@ -3888,7 +3888,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Lancement du EP, Quai des Brumes, Montréal (CA)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2008,
@@ -3898,7 +3898,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Lancement du EP, Ninkasi, Québec (CA), avec Maxime Robin",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2007,
@@ -3908,7 +3908,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Kola Note, Montréal (CA)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2007,
@@ -3918,7 +3918,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Double-Dose, Montréal (CA), avec Alex Nevsky",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2007,
@@ -3928,7 +3928,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "L’Archie, Montréal (CA)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2007,
@@ -3938,7 +3938,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Ninkasi, Québec (CA)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2007,
@@ -3948,7 +3948,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "L’Alizé, Montréal (CA), avec Maxime Robin",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2007,
@@ -3958,7 +3958,7 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Le Verre Bouteille, Montréal (CA)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 },
 {
 "y": 2007,
@@ -3968,6 +3968,6 @@ window.DATES = [
 "title": "MUSIC FOR MONEY",
 "detail": "Club Lambi, Montréal (CA)",
 "kind": "mfm",
-"slug": null
+"slug": "music-for-money"
 }
 ];

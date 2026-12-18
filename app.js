@@ -164,10 +164,10 @@
     return '<a class="card" href="#' + w.slug + '">' + media(w.cover, w.slug, w.cat, w.title) +
       '<div class="cap"><div><h3>' + esc(w.title) + '</h3><span class="meta">' + L(w.type) + (V[w.slug] ? ' · <span class="hasv">▶ ' + t("video") + "</span>" : "") + '</span></div><span class="tc">' + (w.dur ? tc(w.dur) + " · " : "") + w.year + "</span></div></a>";
   }
-  var AV = ["les-formes-flottantes","marees","the-tuning-of-the-fields","lucioles","littoral","capturer-des-silences","recommencement","fragments-installation","fragments-performance","mirages","mutations","empty-spaces","phases","elements","vertiges","vagues","is-4-is-10","quadr","nuees","storm","sailor-boy-ii","kabir-kouba","state-of-mind","neige","cites"];
+  var AV = ["music-for-money","les-formes-flottantes","marees","the-tuning-of-the-fields","lucioles","littoral","capturer-des-silences","recommencement","fragments-installation","fragments-performance","mirages","mutations","empty-spaces","phases","elements","vertiges","vagues","is-4-is-10","quadr","nuees","storm","sailor-boy-ii","kabir-kouba","state-of-mind","neige","cites"];
   function inGrp(w, g) { return g === "av" ? AV.indexOf(w.slug) >= 0 : (AV.indexOf(w.slug) < 0 || w.slug === "recommencement"); }
   function worksTabs() {
-    var gs = [["av", "gAv"], ["ens", "gEns"], ["vj", "vj"], ["mfm", "gMfm"], ["all", "gAll"]];
+    var gs = [["av", "gAv"], ["ens", "gEns"], ["vj", "vj"], ["all", "gAll"]];
     var tabs = '<div class="tabs" role="tablist" aria-label="' + t("tabs") + '">' + gs.map(function (g) {
       return '<button type="button" role="tab" class="tab" data-grp="' + g[0] + '" aria-selected="' + (state.grp === g[0]) + '">' + t(g[1]) + "</button>";
     }).join("") + "</div>";
@@ -182,7 +182,7 @@
     return '<div class="chips" role="group" aria-label="' + t("index") + '">' + cats.map(function (k) {
       return '<button type="button" class="chip" data-cat="' + k + '" aria-pressed="' + (state.cat === k) + '">' + (k !== "all" ? '<span class="dot c-' + k + '" style="width:7px;height:7px;border-radius:50%;display:inline-block"></span>' : "") + catName(k) + "</button>";
     }).join("") + '</div><ul class="idx">' + list.map(function (w) {
-      return '<li><a href="#' + w.slug + '"><span class="yr">' + w.year + '</span><span class="ti"><span class="dot c-' + w.cat + '" aria-hidden="true"></span>' + esc(w.title) + '</span><span class="ty">' + L(w.type) + '</span><span class="du">' + tc(w.dur) + "</span></a></li>";
+      return '<li><a href="#' + w.slug + '"><span class="yr">' + (w.yl || w.year) + '</span><span class="ti"><span class="dot c-' + w.cat + '" aria-hidden="true"></span>' + esc(w.title) + '</span><span class="ty">' + L(w.type) + '</span><span class="du">' + tc(w.dur) + "</span></a></li>";
     }).join("") + "</ul>";
   }
   function vWorks() {
@@ -294,14 +294,14 @@
     var st = "--y:" + y + "%;--t:" + dur + "s;--g:" + m.toFixed(1) + ";--dl:-" + (k % dur) + "s";
     return '<a class="band' + (i % 2 ? " rev" : "") + (extra || "") + '" href="#' + w.slug + '" style="' + st + '">' +
       '<img src="' + esc(small(p || w.cover)) + '"' + "" + ' alt="" decoding="async">' +
-      '<span class="cap"><span class="ti">' + esc(w.title) + '</span><span class="mt">' + w.year + (w.dur ? " · " + tc(w.dur) : "") + "</span></span></a>";
+      '<span class="cap"><span class="ti">' + esc(w.title) + '</span><span class="mt">' + (w.yl || w.year) + (w.dur ? " · " + tc(w.dur) : "") + "</span></span></a>";
   }
   function frow(w, p, i, meta, href) {
     var b = band(w, p, i).replace('<a class="band', '<span class="band').replace(/ href="[^"]*"/, "").replace(/<\/a>$/, "</span>");
     return '<a class="frow" href="#' + (href || w.slug) + '" style="--g:' + mins(w.dur).toFixed(1) + '"><span class="fl"><span class="ti">' + esc(w.title) + '</span><span class="mt">' + esc(meta) + "</span></span>" + b + "</a>";
   }
   function vHome() {
-    var list = sorted(), R = window.RESEARCH, out = list.map(function (w, i) { return frow(w, null, i, String(w.year)); }), n = list.length;
+    var list = sorted(), R = window.RESEARCH, out = list.map(function (w, i) { return frow(w, null, i, String(w.yl || w.year)); }), n = list.length;
     ["img/vj-1.webp", "img/vj-9.webp", "img/vj-17.webp"].forEach(function (p) { out.push(frow({ slug: "vj", title: "VJ", cover: p, dur: "10:00" }, p, n++, L({ fr: "depuis 2015", en: "since 2015" }))); });
     R.pics.projects.forEach(function (x) { out.push(frow({ slug: "rc-projets", title: L(x.cap), cover: x.src, dur: "10:00" }, x.src, n++, t("research"))); });
     var tl = [[R.teaching[0].t, "img/r-son-ecologie-1.webp"], [R.teaching[1].t, "img/r-seminaire-mvi.webp"], [R.teaching[2].t, "img/r-collectif-pop.webp"], [R.teaching[3].t, "img/r-musique-visuelle-1.webp"], [R.teaching[4].t, "img/forget-2025-2.webp"]];
@@ -310,11 +310,11 @@
   }
   function rows(list) {
     return '<div class="rows">' + list.map(function (w, i) {
-      return '<div class="row"><a class="rl" href="#' + w.slug + '"><span class="ti">' + esc(w.title) + '</span><span class="mt">' + L(w.type) + "</span><span class=\"mt\">" + w.year + (w.dur ? " · " + tc(w.dur) : "") + (V[w.slug] ? ' · ▶' : "") + "</span></a>" + band(w, null, i, " inrow") + "</div>";
+      return '<div class="row"><a class="rl" href="#' + w.slug + '"><span class="ti">' + esc(w.title) + '</span><span class="mt">' + L(w.type) + "</span><span class=\"mt\">" + (w.yl || w.year) + (w.dur ? " · " + tc(w.dur) : "") + (V[w.slug] ? ' · ▶' : "") + "</span></a>" + band(w, null, i, " inrow") + "</div>";
     }).join("") + "</div>";
   }
   function worksTabs() {
-    var gs = [["av", "gAv"], ["ens", "gEns"], ["vj", "vj"], ["mfm", "gMfm"], ["all", "gAll"]];
+    var gs = [["av", "gAv"], ["ens", "gEns"], ["vj", "vj"], ["all", "gAll"]];
     var tabs = '<div class="tabs" role="tablist" aria-label="' + t("tabs") + '">' + gs.map(function (g) {
       return '<button type="button" role="tab" class="tab" data-grp="' + g[0] + '" aria-selected="' + (state.grp === g[0]) + '">' + t(g[1]) + "</button>";
     }).join("") + "</div>";
@@ -329,13 +329,14 @@
     var all = [w.cover].concat(w.imgs || []).filter(function (p, j, a) { return p && a.indexOf(p) === j; });
     var hero = all.length > 1 ? all : [w.cover, w.cover, w.cover];
     var vb = vids(w);
-    return '<section class="wrap"><div class="inner"><div class="work-head"><div><a class="label" href="#oeuvres">← ' + t("back") + '</a><h1>' + esc(w.title) + '</h1><p class="type">' + L(w.type) + '</p></div><div class="tcbox"><div><span class="label">' + t("year") + '</span><strong>' + w.year + '</strong></div>' + (w.dur ? '<div><span class="label">' + t("duration") + '</span><strong>' + tc(w.dur) + "</strong></div>" : "") + "</div></div>" +
+    return '<section class="wrap"><div class="inner"><div class="work-head"><div><a class="label" href="#oeuvres">← ' + t("back") + '</a><h1>' + esc(w.title) + '</h1><p class="type">' + L(w.type) + '</p></div><div class="tcbox"><div><span class="label">' + t("year") + '</span><strong>' + (w.yl || w.year) + '</strong></div>' + (w.dur ? '<div><span class="label">' + t("duration") + '</span><strong>' + tc(w.dur) + "</strong></div>" : "") + "</div></div>" +
       (vb ? '<div class="wvid">' + vb + "</div>" : "") +
       '<div class="work-body"><div class="prose">' + L(w.text) + '</div><aside class="aside"><div><div class="label">' + t("credits") + '</div><div class="credits">' + L(w.credits) + "</div></div>" +
       (w.album ? '<a class="btn" href="' + w.album + '" target="_blank" rel="noopener">♪ ' + t("listen") + "</a>" : "") +
       (pres.length ? '<div><div class="label">' + t("presentations") + '</div><ul class="pres">' + pres.slice(0, 14).map(function (r) { return '<li><span class="d">' + dateLabel(r) + " " + r.y + "</span><span>" + trEN(r.detail || r.title) + "</span></li>"; }).join("") + "</ul>" + (pres.length > 14 ? '<p style="margin-top:10px">' + link("dates", t("allDates") + " →", "mono") + "</p>" : "") + "</div>" : "") +
       "</aside></div>" +
-      (all.length ? '<div class="plates">' + all.map(function (p, j) { return '<figure>' + nat(p, w.title + " " + (j + 1)) + "</figure>"; }).join("") + "</div>" : "") +
+      (w.mfm ? '<div class="albums">' + window.MFM.map(albumCard).join("") + '</div><h2 class="mfmq">' + t("reviews") + "</h2>" + quotes(window.MFM_QUOTES) :
+      (all.length ? '<div class="plates">' + all.map(function (p, j) { return '<figure>' + nat(p, w.title + " " + (j + 1)) + "</figure>"; }).join("") + "</div>" : "")) +
       (w.photo ? '<p class="photo-by">' + t("photos") + " : " + esc(w.photo) + "</p>" : "") +
       '<nav class="pager" aria-label="' + t("works") + '"><a href="#' + prev.slug + '"><span class="label">← ' + t("prev") + '</span><span class="ti">' + esc(prev.title) + '</span></a><a href="#' + next.slug + '"><span class="label">' + t("nextW") + ' →</span><span class="ti">' + esc(next.title) + "</span></a></nav></div></section>";
   }

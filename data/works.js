@@ -501,5 +501,18 @@ window.WORKS = [
     en: "<p><em>Gloria</em>, an immersive opera intertwining electronic music, VJing and vocal performance, is a eulogy of beauty, of the sacred, of creative spirit and of excess. Surrounded by screens placed 360 degrees around the audience, Mykalle Bielinski delivers an entrancing polyphonic vocal performance that blends into the projections around her.</p>"
   },
   credits: { fr: "Texte, mise en scène, musique et interprétation : Mykalle Bielinski<br>Vidéo : Myriam Boucher<br>Dramaturgie : Sophie Devirieux · Scénographie : Odile Gamache · Lumière : Keven Dubois", en: "Text, staging, music and performance: Mykalle Bielinski<br>Video: Myriam Boucher<br>Dramaturgy: Sophie Devirieux · Set: Odile Gamache · Light: Keven Dubois" }
+},
+{
+  slug: "music-for-money", cat: "perf", year: 2014, yl: "2007–2014",
+  title: "Music for Money",
+  type: { fr: "Groupe post-rock instrumental et musique électronique", en: "Instrumental post-rock and electronic music band" },
+  cover: "img/album-mfm-toro.webp", mfm: true,
+  imgs: ["img/album-mfm-flying-birds.webp", "img/album-mfm-x.webp"],
+  text: {
+    fr: "<p>Groupe montréalais de post-rock instrumental et de musique électronique, actif de 2007 à 2014.</p>",
+    en: "<p>Montréal band playing instrumental post-rock and electronic music, active from 2007 to 2014.</p>"
+  },
+  credits: { fr: "Myriam Boucher (claviers, électronique)<br>Pierre-Luc Lecours (guitare, électronique)<br>Jérémie Jones (basse)<br>Dominique Laguë (beatbox, 2007–2009)<br>François Girouard (batterie, 2010–2014)", en: "Myriam Boucher (keyboards, electronics)<br>Pierre-Luc Lecours (guitar, electronics)<br>Jérémie Jones (bass)<br>Dominique Laguë (beatbox, 2007–2009)<br>François Girouard (drums, 2010–2014)" },
+  album: "https://musicformoney.bandcamp.com/album/toro"
 }
 ];
