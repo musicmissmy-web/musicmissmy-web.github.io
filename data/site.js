@@ -131,7 +131,7 @@ window.RESEARCH = {
     { t: "eMusicorps : immersion numérique dans le corps du musicien", r: { fr: "Collaboratrice · PLAN, Collège Montmorency et Université de Montréal", en: "Collaborator · PLAN, Collège Montmorency and Université de Montréal" }, y: "2020–2021", url: "https://polelavalartnumerique.com/projets/emusicorps/" }
   ],
   teaching: [
-    { t: "Son, écologie et environnement", w: { fr: "Faculté de musique, UdeM · depuis 2024", en: "Faculty of Music, UdeM · since 2024" }, url: "https://lfo-lab.ca/son-ecologie-environnement", img: ["img/r-son-ecologie-1.webp"] },
+    { t: "Son, écologie et environnement", w: { fr: "Faculté de musique, UdeM · depuis 2024", en: "Faculty of Music, UdeM · since 2024" }, url: "https://lfo-lab.ca/son-ecologie-environnement", img: ["img/r-son-ecologie-1.webp", "img/r-son-ecologie-2.webp"] },
     { t: "Séminaire de musique visuelle immersive", w: { fr: "UdeM × SAT, avec David Ledoux · depuis 2024", en: "UdeM × SAT, with David Ledoux · since 2024" }, url: "https://lfo-lab.ca/musique-visuelle-immersive", img: ["img/r-seminaire-mvi.webp"] },
     { t: "Collectif pop expérimental", w: { fr: "Avec Nicolas Bernier et Dominic Thibault · hiver 2024", en: "With Nicolas Bernier and Dominic Thibault · winter 2024" }, url: "https://lfo-lab.ca/collectif-pop-experimental", img: ["img/r-collectif-pop.webp"] },
     { t: "Musique visuelle 1 et 2", w: { fr: "Faculté de musique, UdeM · depuis 2021", en: "Faculty of Music, UdeM · since 2021" }, img: ["img/r-musique-visuelle-1.webp", "img/r-musique-visuelle-2.webp"] },
