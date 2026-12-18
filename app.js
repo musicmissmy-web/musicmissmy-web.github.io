@@ -315,7 +315,7 @@
     function strip(x) { return String(x || "").replace(/<[^>]*>/g, ""); }
     function col(n, key, img, txt, links) {
       return '<article class="role-col ' + img + '"><a class="role-img" href="#' + links[0][0] + '" tabindex="-1" aria-hidden="true">' + stp(img, img === "r-prof") + '</a>' +
-        '<h2 class="role-h"><span class="n">' + n + '</span>' + stpMark() + t(key) + '</h2><p class="role-p">' + L(txt) + '</p><ul class="role-l">' +
+        '<h2 class="role-h">' + stpMark() + t(key) + '</h2><p class="role-p">' + L(txt) + '</p><ul class="role-l">' +
         links.map(function (l) { var ext = /^https?:/.test(l[0]); return '<li><a href="' + (ext ? l[0] + '" target="_blank" rel="noopener' : "#" + l[0]) + '"><span>' + l[1] + '</span><span class="ar">' + (ext ? "↗" : "→") + "</span></a></li>"; }).join("") + "</ul></article>";
     }
     var nx = up ? '<a class="home-next" href="#dates"><span class="label">' + t("upcoming") + '</span><span class="w">' + dateLabel(up) + " " + up.y + '</span><span class="x">' + strip(trEN(up.title)) + (up.detail ? " · " + strip(trEN(up.detail)) : "") + '</span><span class="ar">→</span></a>' : "";
