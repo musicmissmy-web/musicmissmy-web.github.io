@@ -196,7 +196,7 @@
     var vb = vids(w);
     return (vb ? '<div class="wrap vwrap"><div class="inner">' + vb + "</div></div>" : '<div class="wrap" style="padding-inline:0">' + media(w.cover, w.slug, w.cat, w.title).replace('class="media"', 'class="media work-hero"') + "</div>") +
       '<section class="wrap"><div class="inner"><div class="work-head"><div><a class="label" href="#oeuvres">← ' + t("back") + '</a><h1 style="margin-top:14px">' + esc(w.title) + '</h1><p class="type"><span class="dot c-' + w.cat + '" style="width:8px;height:8px;border-radius:50%;display:inline-block;margin-right:10px"></span>' + L(w.type) + '</p></div><div class="tcbox"><div><span class="label">' + t("duration") + "</span><strong>" + dur + '</strong></div><div><span class="label">' + t("year") + "</span><strong>" + w.year + "</strong></div></div></div>" +
-      '<div class="work-body"><div class="prose">' + L(w.text) + '</div><aside class="aside"><div><div class="label">' + t("credits") + '</div><div class="credits">' + L(w.credits) + "</div></div>" +
+      '<div class="work-body"><div class="prose">' + L(w.text) + (w.mfm ? '<div class="albums">' + window.MFM.map(albumCard).join("") + "</div>" : "") + '</div><aside class="aside"><div><div class="label">' + t("credits") + '</div><div class="credits">' + L(w.credits) + "</div></div>" +
       (w.album ? '<a class="btn" href="' + w.album + '" target="_blank" rel="noopener">♪ ' + t(w.mfm ? "listenAll" : "listen") + "</a>" : "") +
       (pres.length ? '<div><div class="label">' + t("presentations") + " · " + pres.length + '</div><ul class="pres">' + pres.slice(0, 14).map(function (r) { return '<li><span class="d">' + dateLabel(r) + " " + r.y + "</span><span>" + trEN(r.detail || r.title) + "</span></li>"; }).join("") + "</ul>" + (pres.length > 14 ? '<p style="margin-top:10px">' + link("dates", t("allDates") + " →", "mono") + "</p>" : "") + "</div>" : "") +
       "</aside></div>" +
@@ -331,11 +331,11 @@
     var vb = vids(w);
     return '<section class="wrap"><div class="inner"><div class="work-head"><div><a class="label" href="#oeuvres">← ' + t("back") + '</a><h1>' + esc(w.title) + '</h1><p class="type">' + L(w.type) + '</p></div><div class="tcbox"><div><span class="label">' + t("year") + '</span><strong>' + (w.yl || w.year) + '</strong></div>' + (w.dur ? '<div><span class="label">' + t("duration") + '</span><strong>' + tc(w.dur) + "</strong></div>" : "") + "</div></div>" +
       (vb ? '<div class="wvid">' + vb + "</div>" : "") +
-      '<div class="work-body"><div class="prose">' + L(w.text) + '</div><aside class="aside"><div><div class="label">' + t(w.mfm ? "members" : "credits") + '</div><div class="credits">' + L(w.credits) + "</div></div>" +
+      '<div class="work-body"><div class="prose">' + L(w.text) + (w.mfm ? '<div class="albums">' + window.MFM.map(albumCard).join("") + "</div>" : "") + '</div><aside class="aside"><div><div class="label">' + t(w.mfm ? "members" : "credits") + '</div><div class="credits">' + L(w.credits) + "</div></div>" +
       (w.album ? '<a class="btn" href="' + w.album + '" target="_blank" rel="noopener">♪ ' + t(w.mfm ? "listenAll" : "listen") + "</a>" : "") +
       (pres.length ? '<div><div class="label">' + t("presentations") + '</div><ul class="pres">' + pres.slice(0, 14).map(function (r) { return '<li><span class="d">' + dateLabel(r) + " " + r.y + "</span><span>" + trEN(r.detail || r.title) + "</span></li>"; }).join("") + "</ul>" + (pres.length > 14 ? '<p style="margin-top:10px">' + link("dates", t("allDates") + " →", "mono") + "</p>" : "") + "</div>" : "") +
       "</aside></div>" +
-      (w.mfm ? '<div class="albums">' + window.MFM.map(albumCard).join("") + '</div><h2 class="mfmq">' + t("reviews") + "</h2>" + quotes(window.MFM_QUOTES) :
+      (w.mfm ? '<h2 class="mfmq">' + t("reviews") + "</h2>" + quotes(window.MFM_QUOTES) :
       (all.length ? '<div class="plates">' + all.map(function (p, j) { return '<figure>' + nat(p, w.title + " " + (j + 1)) + "</figure>"; }).join("") + "</div>" : "")) +
       (w.photo ? '<p class="photo-by">' + t("photos") + " : " + esc(w.photo) + "</p>" : "") +
       '<nav class="pager" aria-label="' + t("works") + '"><a href="#' + prev.slug + '"><span class="label">← ' + t("prev") + '</span><span class="ti">' + esc(prev.title) + '</span></a><a href="#' + next.slug + '"><span class="label">' + t("nextW") + ' →</span><span class="ti">' + esc(next.title) + "</span></a></nav></div></section>";
