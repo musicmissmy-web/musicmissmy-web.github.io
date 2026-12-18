@@ -87,7 +87,7 @@ window.VJ = {
 window.ALBUMS = [
   { title: "The Tuning of the Fields", year: "", cover: "img/album-tuning.webp", url: "https://myriamboucher.bandcamp.com/album/the-tuning-of-the-fields", label: "Bandcamp" },
   { title: "Marées", year: "", cover: "img/album-marees.webp", url: "https://myriamboucher.bandcamp.com/album/mar-es", label: "Bandcamp" },
-  { title: "Montréal rivières", year: "2025", cover: "img/album-montreal-rivieres.webp", url: "https://lfo-lab.bandcamp.com/album/montr-al-rivi-res", label: "LFO · Bandcamp" },
+  { title: "Montréal rivières", year: "2025", cover: "img/album-montreal-rivieres.webp", url: "https://lfo-lab.bandcamp.com/album/montr-al-rivi-res", label: "LFO" },
   { title: "Distorted Visions", year: "2024", cover: "img/album-distorted-visions.webp", url: "https://redshiftmusicsociety.bandcamp.com/album/distorted-visions", label: { fr: "projet iso · Redshift Records · Désert blanc", en: "projet iso · Redshift Records · Désert blanc" } }
 ];
 
