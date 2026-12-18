@@ -145,7 +145,7 @@ window.DATES = [
 "m": 12,
 "d": 6,
 "label": "Dec 6",
-"title": "[FEATURED ARTIST] MASTERCLASS - Immersive audiovisual creation",
+"title": "[FEATURED ARTIST] MASTERCLASS - Immersive Audiovisual Creation",
 "detail": "<a href=\"https://www.puntoyrayafestival.com/\" target=\"_blank\" rel=\"noopener\">Punto y Raya</a>, Sofia (BG)",
 "kind": "work",
 "slug": null
