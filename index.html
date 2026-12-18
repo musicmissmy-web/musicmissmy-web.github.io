@@ -421,6 +421,39 @@ footer{border-top:0}
 .still .home *,.still .home{animation:none!important;transition:none!important}
 @media (prefers-reduced-motion:reduce){.home *,.home{animation:none!important;transition:none!important}}
 @media (max-width:760px){.roles{grid-template-columns:1fr}.role-col{padding-right:0}.role-col+.role-col{border-left:0;border-top:1px solid var(--line);padding-left:0;margin-top:24px}.home{padding-top:calc(74px + 36px)}}
+
+/* Lignes de Sur ta peau : deux couleurs, une par rôle */
+.role-col.r-art{--rc:#0000ff}.role-col.r-prof{--rc:#c2507e}
+.role-img{background:color-mix(in srgb,var(--rc) 4%,#fff);transition:background .8s var(--ease)}
+.role-col:hover .role-img{background:color-mix(in srgb,var(--rc) 7%,#fff)}
+.stp{width:100%;height:100%;display:block}
+.stp .ln,.stp .tk{fill:none;stroke:var(--rc);stroke-width:1.6;vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-linejoin:round}
+.stp .ln{stroke-dasharray:1;stroke-dashoffset:1;animation:stpdraw 2.6s var(--ease) .35s forwards}
+.r-prof .stp .ln{animation-delay:.75s}
+.stp .tk,.stp .dt{opacity:0;animation:stpfade .6s var(--ease) 2.9s forwards}
+.r-prof .stp .tk,.r-prof .stp .dt{animation-delay:3.3s}
+.stp .dt{fill:var(--rc)}
+@keyframes stpdraw{to{stroke-dashoffset:0}}@keyframes stpfade{to{opacity:1}}
+.role-h{color:var(--rc)}
+.stp-mark{width:34px;height:8px;overflow:visible;align-self:center}
+.stp-mark path{fill:none;stroke:var(--rc);stroke-width:1.3;vector-effect:non-scaling-stroke;stroke-linecap:round}
+.role-l a:hover,.role-l a:focus-visible,.role-l a:hover .ar,.role-l a:focus-visible .ar{color:var(--rc)}
+.still .stp .ln{stroke-dashoffset:0;animation:none}.still .stp .tk,.still .stp .dt{opacity:1;animation:none}
+@media (prefers-reduced-motion:reduce){.stp .ln{stroke-dashoffset:0;animation:none}.stp .tk,.stp .dt{opacity:1;animation:none}}
+
+/* Deux moitiés inversées : Artiste blanc sur noir, Professeure-chercheuse noir sur blanc */
+.roles{border-top:0;margin-inline:calc(50% - 50vw);gap:0}
+.home .role-col{padding:clamp(32px,4.5vw,72px)!important;border:0!important;margin:0!important;background:var(--bgc);color:var(--fgc)}
+.role-col.r-art{--rc:#fff;--fgc:#fff;--bgc:#111113;--mc:rgba(255,255,255,.6);--lc:rgba(255,255,255,.16)}
+.role-col.r-prof{--rc:#1d1d1f;--fgc:#1d1d1f;--bgc:#fff;--mc:var(--mute);--lc:var(--line);box-shadow:inset 0 1px 0 var(--line),inset 0 -1px 0 var(--line)}
+.home .role-img,.home .role-col:hover .role-img{background:transparent}
+.home .role-p,.home .role-h .n,.home .role-l .ar{color:var(--mc)}
+.home .role-l,.home .role-l li{border-color:var(--lc)}
+.home .role-l a{color:var(--fgc)}
+.home .role-l a:hover,.home .role-l a:focus-visible,.home .role-l a:hover .ar,.home .role-l a:focus-visible .ar{color:var(--fgc)}
+.home .role-l a:hover span:first-child{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.home .stp .ln,.home .stp .tk{stroke-width:1.7}
+@media (max-width:760px){.home .role-col+.role-col{margin-top:0!important}.home .role-col.r-prof{box-shadow:inset 0 -1px 0 var(--line)}}
 </style>
 </head>
 <body>
@@ -444,11 +477,11 @@ footer{border-top:0}
 <main id="app" tabindex="-1"></main>
 <footer class="wrap"><div class="inner" id="foot"></div></footer>
 
-<script src="data/site.js?v=202612182041"></script>
-<script src="data/works.js?v=202612182041"></script>
-<script src="data/dates.js?v=202612182041"></script>
-<script src="data/videos.js?v=202612182041"></script>
-<script src="data/press.js?v=202612182041"></script>
-<script src="app.js?v=202612182041"></script>
+<script src="data/site.js?v=202612182046"></script>
+<script src="data/works.js?v=202612182046"></script>
+<script src="data/dates.js?v=202612182046"></script>
+<script src="data/videos.js?v=202612182046"></script>
+<script src="data/press.js?v=202612182046"></script>
+<script src="app.js?v=202612182046"></script>
 </body>
 </html>

@@ -7,7 +7,7 @@
   /* ---------- Langue ---------- */
   var T = {
     fr: {
-      hArtist: "Artiste", hScholar: "Universitaire", works: "Projets artistiques", vj: "VJ", research: "Recherche", dates: "Dates", bio: "Bio", press: "Presse", read: "Lire l’article", clip: "Coupure", pressIntro: "Articles, critiques et entrevues, du plus récent au plus ancien.", reviews: "Critiques", contact: "Contact",
+      hArtist: "Artiste", hScholar: "Professeure-chercheuse", works: "Projets artistiques", vj: "VJ", research: "Recherche", dates: "Dates", bio: "Bio", press: "Presse", read: "Lire l’article", clip: "Coupure", pressIntro: "Articles, critiques et entrevues, du plus récent au plus ancien.", reviews: "Critiques", contact: "Contact",
       role: "Compositrice sonore et visuelle<br>Professeure en musiques numériques",
       next: "Prochaine date", noNext: "Aucune date annoncée pour l’instant.", allDates: "Toutes les dates",
       selection: "Sélection", seeAll: "Voir tous les projets artistiques", index: "Projets artistiques", gAv: "Musique, vidéo et performance audiovisuelle", gEns: "Musique et vidéo pour ensemble/interprète", gAll: "Toutes, en liste", gMfm: "Music for Money", mfmIntro: "Groupe montréalais de post-rock instrumental, actif de 2007 à 2014.<br>Myriam Boucher (claviers, électronique), Pierre-Luc Lecours (guitare, électronique), Jérémie Jones (basse), Dominique Laguë (beatbox, 2007–2009) et François Girouard (batterie, 2010–2014).", tabs: "Types de projets",
@@ -305,21 +305,26 @@
     var b = band(w, p, i).replace('<a class="band', '<span class="band').replace(/ href="[^"]*"/, "").replace(/<\/a>$/, "</span>");
     return '<a class="frow" href="#' + (href || w.slug) + '" style="--g:' + mins(w.dur).toFixed(1) + '"><span class="fl"><span class="ti">' + esc(w.title) + '</span><span class="mt">' + esc(meta) + "</span></span>" + b + "</a>";
   }
+  var STP_D = "M233 249.1 L241 249.5 L249 250.2 L257 250.8 L265 251.5 L273 252.2 L281 252.9 L289 253.7 L297 254.4 L305 255.2 L313 255.9 L321 256.7 L329 257.4 L337 258.2 L345 259.0 L353 259.8 L361 260.6 L369 261.3 L377 262.0 L385 262.7 L393 263.4 L401 264.1 L409 264.7 L417 265.3 L425 266.0 L433 266.6 L441 267.1 L449 267.7 L457 268.2 L465 268.7 L473 269.1 L481 269.4 L489 269.7 L497 270.1 L505 270.4 L513 270.5 L521 270.5 L529 270.5 L537 270.5 L545 270.5 L553 270.5 L561 270.5 L569 270.5 L577 270.3 L585 269.9 L593 269.5 L601 269.1 L609 268.7 L617 268.3 L625 267.9 L633 267.3 L641 266.7 L649 266.1 L657 265.6 L665 265.0 L673 264.3 L681 263.7 L689 263.1 L697 262.5 L705 261.8 L713 261.2 L721 260.5 L729 259.9 L737 259.3 L745 258.7 L753 258.0 L761 257.3 L769 256.7 L777 256.1 L785 255.5 L793 254.8 L801 254.2 L809 253.6 L817 253.0 L825 252.4 L833 251.9 L841 251.4 L849 250.9 L857 250.6 L865 250.4 L873 250.2 L881 250.2 L889 250.4 L897 250.6 L905 251.1 L913 251.8 L921 252.6 L929 253.6 L937 254.7 L945 255.9 L953 257.3 L961 258.6 L969 260.0 L977 261.4 L985 262.6 L993 263.9 L1001 265.0 L1009 266.0 L1017 266.9 L1025 267.7 L1033 268.2 L1041 268.5 L1049 268.4 L1057 268.1 L1065 267.4 L1073 266.5 L1081 265.4 L1089 264.0 L1097 262.6 L1105 261.5 L1113 260.8 L1121 260.6 L1129 261.4 L1137 262.8", STP_T = "M1177 282.0 L1181 283.0";
+  function stp(cls, flip) {
+    return '<svg class="stp ' + cls + '" viewBox="0 0 1600 972" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><g' + (flip ? ' transform="translate(1600 0) scale(-1 1)"' : "") + '><path class="ln" pathLength="1" d="' + STP_D + '"/><path class="tk" d="' + STP_T + '"/><circle class="dt" cx="1478" cy="745" r="3.2"/></g></svg>';
+  }
+  function stpMark() { return '<svg class="stp-mark" viewBox="230 240 960 50" aria-hidden="true"><path d="' + STP_D + '"/></svg>'; }
   function vHome() {
     var up = upcoming()[0];
     function strip(x) { return String(x || "").replace(/<[^>]*>/g, ""); }
     function col(n, key, img, txt, links) {
-      return '<article class="role-col"><a class="role-img" href="#' + links[0][0] + '" tabindex="-1" aria-hidden="true"><img src="' + esc(img) + '" alt="" decoding="async"></a>' +
-        '<h2 class="role-h"><span class="n">' + n + '</span>' + t(key) + '</h2><p class="role-p">' + L(txt) + '</p><ul class="role-l">' +
+      return '<article class="role-col ' + img + '"><a class="role-img" href="#' + links[0][0] + '" tabindex="-1" aria-hidden="true">' + stp(img, img === "r-prof") + '</a>' +
+        '<h2 class="role-h"><span class="n">' + n + '</span>' + stpMark() + t(key) + '</h2><p class="role-p">' + L(txt) + '</p><ul class="role-l">' +
         links.map(function (l) { var ext = /^https?:/.test(l[0]); return '<li><a href="' + (ext ? l[0] + '" target="_blank" rel="noopener' : "#" + l[0]) + '"><span>' + l[1] + '</span><span class="ar">' + (ext ? "↗" : "→") + "</span></a></li>"; }).join("") + "</ul></article>";
     }
     var nx = up ? '<a class="home-next" href="#dates"><span class="label">' + t("upcoming") + '</span><span class="w">' + dateLabel(up) + " " + up.y + '</span><span class="x">' + strip(trEN(up.title)) + (up.detail ? " · " + strip(trEN(up.detail)) : "") + '</span><span class="ar">→</span></a>' : "";
     return '<h1 class="sr">Myriam Boucher</h1><div class="home wrap"><div class="inner">' +
       '<p class="home-lede">' + L({ fr: "Compositrice musicale et visuelle,<br>professeure et chercheuse.", en: "Musical and visual composer,<br>professor and researcher." }) + '</p>' +
       '<div class="roles">' +
-      col("01", "hArtist", "img/firmament-1.webp", { fr: "Performances audiovisuelles, vidéomusiques, œuvres in situ et VJing, où le son et l’image forment une seule matière.", en: "Audiovisual performance, videomusic, site-specific works and VJing, where sound and image form a single material." },
+      col("01", "hArtist", "r-art", { fr: "Performances audiovisuelles, vidéomusiques, œuvres in situ et VJing, où le son et l’image forment une seule matière.", en: "Audiovisual performance, videomusic, site-specific works and VJing, where sound and image form a single material." },
         [["oeuvres", t("works")], ["albums", t("albums")], ["vj", "VJ"], ["dates", t("dates")]]) +
-      col("02", "hScholar", "img/r-son-ecologie-1.webp", { fr: "Recherche-création sur l’écoute, l’immersion et l’écologie sonore, à la Faculté de musique de l’Université de Montréal.", en: "Research-creation on listening, immersion and sound ecology, at the Université de Montréal Faculty of Music." },
+      col("02", "hScholar", "r-prof", { fr: "Recherche-création sur l’écoute, l’immersion et l’écologie sonore, à la Faculté de musique de l’Université de Montréal.", en: "Research-creation on listening, immersion and sound ecology, at the Université de Montréal Faculty of Music." },
         [["rc-projets", L({ fr: "Projets de recherche-création", en: "Research-creation projects" })], ["rc-enseignement", t("rTeaching")], ["rc-publications", t("rPubs")], ["https://lfo-lab.ca/", "Laboratoire formes·ondes"]]) +
       "</div>" + nx + "</div></div>";
   }
