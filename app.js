@@ -370,6 +370,7 @@
     var kind = w ? "is-work" : (!r || !ROUTES[r] ? "is-home" : "is-page");
     document.body.classList.remove("is-home", "is-work", "is-page");
     document.body.classList.add(kind);
+    document.body.classList.toggle("t-dark", !!w || ["oeuvres", "vj", "albums", "vj-albums", "dates"].indexOf(r) > -1);
     if (kind === "is-page") { var app = document.getElementById("app"); app.insertAdjacentHTML("afterbegin", ribbon(r)); }
     var up = upcoming()[0], nx = document.getElementById("menu-next");
     if (nx) nx.innerHTML = up ? '<span class="label">' + t("next") + "</span><span>" + dateLabel(up) + " " + up.y + "</span><span>" + trEN(up.title) + "</span>" : "";
