@@ -13,6 +13,16 @@ window.DATES = [
 {
 "y": 2026,
 "m": 12,
+"d": 5,
+"label": "Déc 5",
+"title": "CO-CHERCHEUSE, JOURNÉE DE RECHERCHE-CRÉATION TRAMES",
+"detail": "Création son/image, avec Richard Bégin, Nicolas Bernier, André Habib et Frédéric Dallaire-Tremblay, Faculté de musique, Université de Montréal (CA)",
+"kind": "talk",
+"slug": null
+},
+{
+"y": 2026,
+"m": 12,
 "d": 4,
 "label": "Déc 4",
 "title": "ATELIER ET TABLE RONDE",
