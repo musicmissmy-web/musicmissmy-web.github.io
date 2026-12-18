@@ -342,7 +342,7 @@
     if (state.grp === "vj") return tabs + '<div role="tabpanel">' + vjBody() + "</div>";
     if (state.grp === "albums") return tabs + '<div role="tabpanel">' + albumsBody() + "</div>";
     if (state.grp === "mfm") return tabs + '<div role="tabpanel"><p class="mfm">' + t("mfmIntro") + '</p><div class="albums">' + window.MFM.map(albumCard).join("") + '</div><h2 class="mfmq">' + t("reviews") + "</h2>" + quotes(window.MFM_QUOTES) + "</div>";
-    return tabs + '<div role="tabpanel">' + rows(sorted().filter(function (w) { return inGrp(w, state.grp); })) + "</div>";
+    return tabs + '<div role="tabpanel"><div class="sq">' + sorted().filter(function (w) { return inGrp(w, state.grp); }).map(card).join("") + "</div></div>";
   }
   function vWork(w) {
     var list = sorted(), i = list.indexOf(w), prev = list[(i - 1 + list.length) % list.length], next = list[(i + 1) % list.length];

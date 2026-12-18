@@ -488,6 +488,14 @@ html,body{overflow-x:clip}
 .home .r-art .role-h .n{color:var(--mc)}
 
 .is-page main{padding-top:96px}
+
+/* Projets : vignettes carrées */
+.sq{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(36px,4vw,56px) clamp(14px,2vw,28px);margin-top:8px}
+.sq .media{width:100%;aspect-ratio:1;background:#1c1c1f}
+.sq .media img{transition:transform 1.2s var(--ease)}
+.sq .card:hover .media img{transform:scale(1.03)}
+@media (max-width:900px){.sq{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:460px){.sq{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -511,11 +519,11 @@ html,body{overflow-x:clip}
 <main id="app" tabindex="-1"></main>
 <footer class="wrap"><div class="inner" id="foot"></div></footer>
 
-<script src="data/site.js?v=202612182108"></script>
-<script src="data/works.js?v=202612182108"></script>
-<script src="data/dates.js?v=202612182108"></script>
-<script src="data/videos.js?v=202612182108"></script>
-<script src="data/press.js?v=202612182108"></script>
-<script src="app.js?v=202612182108"></script>
+<script src="data/site.js?v=202612182110"></script>
+<script src="data/works.js?v=202612182110"></script>
+<script src="data/dates.js?v=202612182110"></script>
+<script src="data/videos.js?v=202612182110"></script>
+<script src="data/press.js?v=202612182110"></script>
+<script src="app.js?v=202612182110"></script>
 </body>
 </html>
