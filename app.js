@@ -320,11 +320,11 @@
     }
     var nx = up ? '<a class="home-next" href="#dates"><span class="label">' + t("upcoming") + '</span><span class="w">' + dateLabel(up) + " " + up.y + '</span><span class="x">' + strip(trEN(up.title)) + (up.detail ? " · " + strip(trEN(up.detail)) : "") + '</span><span class="ar">→</span></a>' : "";
     return '<h1 class="sr">Myriam Boucher</h1><div class="home wrap"><div class="inner">' +
-      '<p class="home-lede">' + L({ fr: "artiste<br>professeure-chercheuse", en: "artist<br>professor-researcher" }) + '</p>' +
+      
       '<div class="roles">' +
       col("01", "hArtist", "r-art", { fr: "Performances audiovisuelles, vidéomusiques, œuvres in situ et VJing.", en: "Audiovisual performance, videomusic, site-specific works and VJing." },
         [["oeuvres", t("works")], ["albums", t("albums")], ["vj", "VJ"], ["dates", t("dates")]]) +
-      col("02", "hScholar", "r-prof", { fr: "Professeure à la Faculté de musique de l’Université de Montréal.", en: "Professor at the Université de Montréal Faculty of Music." },
+      col("02", "hScholar", "r-prof", { fr: "Faculté de musique de l’Université de Montréal.", en: "Université de Montréal Faculty of Music." },
         [["rc-projets", L({ fr: "Projets de recherche-création", en: "Research-creation projects" })], ["rc-enseignement", t("rTeaching")], ["rc-publications", t("rPubs")], ["https://lfo-lab.ca/", "Laboratoire formes·ondes"]]) +
       "</div>" + nx + "</div></div>";
   }
