@@ -16,7 +16,7 @@
       researchBlurb: "Professeure en musiques numériques à l’Université de Montréal, directrice du Laboratoire formes·ondes.",
       albumsBlurb: "Trois parutions sur Bandcamp, dont Marées et The Tuning of the Fields.",
       albums: "Albums", year: "Année", duration: "Durée", credits: "Crédits", presentations: "Présentations",
-      listen: "Écouter l’album", back: "Index des créations", prev: "Précédente", nextW: "Suivante",
+      listen: "Écouter l’album", back: "Créations", prev: "Précédente", nextW: "Suivante",
       worksIntro: "Ma pratique de composition musicale et visuelle se déploie dans la performance audiovisuelle, la musique électronique et contemporaine, le VJing et la création in situ. J’explore les relations entre le son, l’image et l’espace, en traitant les lieux comme des composantes actives de l’œuvre. La lumière, la matière des surfaces, l’écoute et la spatialisation sont au centre de l’expérience. Chaque performance s’adapte à son contexte et interroge comment le lieu, le corps et notre vécu façonnent notre façon de vivre la musique.",
       vjWith: "A notamment joué avec", photo: "Photo",
       rProjects: "Projets", rTeaching: "Enseignement", rPubs: "Publications", rTalks: "Conférences", rAff: "Affiliations", rForget: "Stage en écologie sonore",
@@ -29,7 +29,7 @@
       copy: "Copier l’adresse", show: "Afficher le courriel", copied: "Adresse copiée", based: "Basée à Montréal (Tiohtià:ke), Québec, Canada.",
       elsewhere: "Ailleurs", quoteBy: "à propos de son travail", minutes: "min", loop: "en boucle",
       rights: "Photos : © les photographes cités et Myriam Boucher.", noImg: "Image à venir", photos: "Photos",
-      watch: "Regarder la vidéo", video: "vidéo", on: "sur", view: "Visionner", stills: "Images des créations"
+      watch: "Regarder la vidéo", video: "vidéo", on: "sur", view: "Visionner", stills: "Images des créations", motionOn: "Mouvement : oui", motionOff: "Mouvement : non", menu: "Menu", close: "Fermer"
     },
     en: {
       works: "Works", vj: "VJ", research: "Research-creation", dates: "Dates", bio: "Bio", press: "Press", read: "Read the article", clip: "Clipping", pressIntro: "Articles, reviews and interviews, newest first.", reviews: "Reviews", contact: "Contact",
@@ -41,7 +41,7 @@
       researchBlurb: "Professor of Digital Music at the Université de Montréal, director of the Laboratoire formes·ondes.",
       albumsBlurb: "Three releases on Bandcamp, including Marées and The Tuning of the Fields.",
       albums: "Albums", year: "Year", duration: "Duration", credits: "Credits", presentations: "Presentations",
-      listen: "Listen to the album", back: "Index of works", prev: "Previous", nextW: "Next",
+      listen: "Listen to the album", back: "Works", prev: "Previous", nextW: "Next",
       worksIntro: "My practice as a musical and visual composer spans audiovisual performance, electronic and contemporary music, VJing and site-specific creation. I explore the relationships between sound, image and space, treating places as active components of the work. Light, the materiality of surfaces, listening and spatialization are central to the experience. Each performance adapts to its context and questions how place, the body and lived experience shape the way we experience music.",
       vjWith: "Has performed with, among others", photo: "Photo",
       rProjects: "Projects", rTeaching: "Teaching", rPubs: "Publications", rTalks: "Talks", rAff: "Affiliations", rForget: "Sound ecology workshop",
@@ -54,7 +54,7 @@
       copy: "Copy address", show: "Show email", copied: "Address copied", based: "Based in Montréal (Tiohtià:ke), Quebec, Canada.",
       elsewhere: "Elsewhere", quoteBy: "on her work", minutes: "min", loop: "loop",
       rights: "Photos: © the credited photographers and Myriam Boucher.", noImg: "Image coming", photos: "Photos",
-      watch: "Watch the video", video: "video", on: "on", view: "Watch", stills: "Images of the works"
+      watch: "Watch the video", video: "video", on: "on", view: "Watch", stills: "Images of the works", motionOn: "Motion: on", motionOff: "Motion: off", menu: "Menu", close: "Close"
     }
   };
   var MO = {
@@ -78,8 +78,10 @@
     name = name.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^A-Za-z0-9._-]+/g, "-");
     return id + "-" + name;
   }
+  var SMALL = {"1is4is10-1.webp":1,"birds-dream-1.webp":1,"birds-dream-2.webp":1,"birds-dream-3.webp":1,"capturer-des-silences-1.webp":1,"cites-1.webp":1,"cites-2.webp":1,"cites-3.webp":1,"cites-4.webp":1,"data-scape-1.webp":1,"desert-blanc-1.webp":1,"desert-blanc-2.webp":1,"desert-blanc-3.webp":1,"elements-1.webp":1,"empty-spaces-1.webp":1,"empty-spaces-2.webp":1,"empty-spaces-3.webp":1,"empty-spaces-4.webp":1,"empty-spaces-5.webp":1,"firmament-1.webp":1,"firmament-2.webp":1,"firmament-3.webp":1,"firmament-4.webp":1,"flore-temporelle-1.webp":1,"flore-temporelle-10.webp":1,"flore-temporelle-11.webp":1,"flore-temporelle-12.webp":1,"flore-temporelle-2.webp":1,"flore-temporelle-3.webp":1,"flore-temporelle-4.webp":1,"flore-temporelle-5.webp":1,"flore-temporelle-6.webp":1,"flore-temporelle-7.webp":1,"flore-temporelle-8.webp":1,"flore-temporelle-9.webp":1,"fragments-installation-1.webp":1,"fragments-installation-2.webp":1,"fragments-installation-3.webp":1,"fragments-performance-1.webp":1,"fragments-performance-2.webp":1,"fragments-performance-3.webp":1,"fragments-performance-4.webp":1,"gloria-1.webp":1,"gloria-2.webp":1,"gloria-3.webp":1,"gloria-4.webp":1,"gloria-5.webp":1,"heros-1.webp":1,"heros-10.webp":1,"heros-2.webp":1,"heros-3.webp":1,"heros-4.webp":1,"heros-5.webp":1,"heros-6.webp":1,"heros-7.webp":1,"heros-8.webp":1,"heros-9.webp":1,"imaginary-landscape-1.webp":1,"kabir-kouba-1.webp":1,"kabir-kouba-2.webp":1,"kabir-kouba-3.webp":1,"kabir-kouba-4.webp":1,"la-nostalgia-del-futuro-1.webp":1,"la-nostalgia-del-futuro-2.webp":1,"la-nostalgia-del-futuro-3.webp":1,"la-petite-sphere-1.webp":1,"la-petite-sphere-2.webp":1,"la-petite-sphere-3.webp":1,"les-formes-flottantes-1.webp":1,"les-formes-flottantes-2.webp":1,"les-formes-flottantes-3.webp":1,"les-formes-flottantes-4.webp":1,"littoral-1.webp":1,"littoral-2.webp":1,"littoral-3.webp":1,"littoral-4.webp":1,"lucioles-1.webp":1,"lucioles-2.webp":1,"lucioles-3.webp":1,"lucioles-4.webp":1,"lucioles-5.webp":1,"marees-1.webp":1,"marees-2.webp":1,"marees-3.webp":1,"marees-4.webp":1,"medusa-selfie-1.webp":1,"medusa-selfie-2.webp":1,"medusa-selfie-3.webp":1,"medusa-selfie-4.webp":1,"medusa-selfie-5.webp":1,"medusa-selfie-6.webp":1,"medusa-selfie-7.webp":1,"medusa-selfie-8.webp":1,"mirage-1.webp":1,"mirages-1.webp":1,"mirages-2.webp":1,"mirages-3.webp":1,"mutations-1.webp":1,"mutations-2.webp":1,"mutations-3.webp":1,"mutations-4.webp":1,"mutations-5.webp":1,"mutations-6.webp":1,"neige-1.webp":1,"neige-2.webp":1,"neige-3.webp":1,"neige-4.webp":1,"nuees-1.webp":1,"nuees-2.webp":1,"nuees-3.webp":1,"phases-1.webp":1,"phases-2.webp":1,"phases-3.webp":1,"phases-4.webp":1,"phases-5.webp":1,"phases-6.webp":1,"phases-7.webp":1,"pierre-et-le-loup-1.webp":1,"pierre-et-le-loup-2.webp":1,"pierre-et-le-loup-3.webp":1,"pierre-et-le-loup-4.webp":1,"pierre-et-le-loup-5.webp":1,"pulse-1.webp":1,"quadr-1.webp":1,"quadr-2.webp":1,"quadr-3.webp":1,"quadr-4.webp":1,"quelque-part-mon-jardin-1.webp":1,"quelque-part-mon-jardin-2.webp":1,"quelque-part-mon-jardin-3.webp":1,"quelque-part-mon-jardin-4.webp":1,"quelque-part-mon-jardin-5.webp":1,"quelque-part-mon-jardin-6.webp":1,"quelque-part-mon-jardin-7.webp":1,"quelque-part-mon-jardin-8.webp":1,"recommencement-1.webp":1,"recommencement-2.webp":1,"recommencement-3.webp":1,"recommencement-4.webp":1,"sailor-boy-ii-1.webp":1,"sailor-boy-ii-2.webp":1,"sailor-boy-ii-3.webp":1,"sailor-boy-ii-4.webp":1,"signature-sonore-de-poitiers-1.webp":1,"signature-sonore-de-poitiers-2.webp":1,"signature-sonore-de-poitiers-3.webp":1,"signature-sonore-de-poitiers-4.webp":1,"signature-sonore-de-poitiers-5.webp":1,"signature-sonore-de-poitiers-6.webp":1,"signature-sonore-de-poitiers-7.webp":1,"state-of-mind-1.webp":1,"state-of-mind-2.webp":1,"state-of-mind-3.webp":1,"state-of-mind-4.webp":1,"state-of-mind-5.webp":1,"state-of-mind-6.webp":1,"storm-1.webp":1,"storm-2.webp":1,"storm-3.webp":1,"storm-4.webp":1,"sur-ta-peau-1.webp":1,"sur-ta-peau-2.webp":1,"sur-ta-peau-3.webp":1,"sur-ta-peau-4.webp":1,"the-tuning-of-the-fields-1.webp":1,"the-tuning-of-the-fields-2.webp":1,"the-tuning-of-the-fields-3.webp":1,"the-tuning-of-the-fields-4.webp":1,"the-tuning-of-the-fields-5.webp":1,"vagues-1.webp":1,"vagues-2.webp":1,"vagues-3.webp":1,"vagues-4.webp":1,"vertiges-1.webp":1,"vertiges-2.webp":1,"vertiges-3.webp":1,"vertiges-4.webp":1,"vertiges-5.webp":1};
   function src(p, w) {
     if (!p) return "";
+    if (p.indexOf("img/") === 0 && SMALL[p.slice(4)]) return "img/s/" + p.slice(4);
     if (p.indexOf("img/") === 0 || p.indexOf("images/") === 0) return p;
     if (C.images === "none") return "";
     if (C.images === "local") return "images/" + localName(p);
@@ -279,6 +281,98 @@
       '<div style="margin-top:28px">' + nat("img/contact-2.webp", "Myriam Boucher") + '<span class="photo-by">' + t("photo") + " : Pierre-Luc Lecours</span>" + "</div></div></div></section>";
   }
 
+  /* ---------- Version expérimentale : strates ---------- */
+  // Chaque œuvre devient une strate horizontale. Sa hauteur suit la durée de l'œuvre,
+  // l'image glisse lentement, d'elle-même, au rythme de cette durée.
+  function mins(d) { if (!d) return 8; var p = d.split(":").map(Number); var s = p.length === 3 ? p[0] * 3600 + p[1] * 60 + p[2] : p[0] * 60 + (p[1] || 0); return Math.max(4, s / 60); }
+  function hsh(s) { var h = 0; for (var i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) | 0; return Math.abs(h); }
+  function small(p) { return src(p); }
+  var BANDY = { "les-formes-flottantes": 100 };
+  function band(w, p, i, extra) {
+    var k = hsh(w.slug + (p || "")), y = (!p && BANDY[w.slug] != null) ? BANDY[w.slug] : 18 + (k % 64), m = mins(w.dur);
+    var dur = Math.round(Math.min(160, Math.max(38, m * 3.2)));
+    var st = "--y:" + y + "%;--t:" + dur + "s;--g:" + m.toFixed(1) + ";--dl:-" + (k % dur) + "s";
+    return '<a class="band' + (i % 2 ? " rev" : "") + (extra || "") + '" href="#' + w.slug + '" style="' + st + '">' +
+      '<img src="' + esc(small(p || w.cover)) + '"' + "" + ' alt="" decoding="async">' +
+      '<span class="cap"><span class="ti">' + esc(w.title) + '</span><span class="mt">' + w.year + (w.dur ? " · " + tc(w.dur) : "") + "</span></span></a>";
+  }
+  function frow(w, p, i, meta, href) {
+    var b = band(w, p, i).replace('<a class="band', '<span class="band').replace(/ href="[^"]*"/, "").replace(/<\/a>$/, "</span>");
+    return '<a class="frow" href="#' + (href || w.slug) + '" style="--g:' + mins(w.dur).toFixed(1) + '"><span class="fl"><span class="ti">' + esc(w.title) + '</span><span class="mt">' + esc(meta) + "</span></span>" + b + "</a>";
+  }
+  function vHome() {
+    var list = sorted(), R = window.RESEARCH, out = list.map(function (w, i) { return frow(w, null, i, String(w.year)); }), n = list.length;
+    ["img/vj-1.webp", "img/vj-9.webp", "img/vj-17.webp"].forEach(function (p) { out.push(frow({ slug: "vj", title: "VJ", cover: p, dur: "10:00" }, p, n++, L({ fr: "depuis 2015", en: "since 2015" }))); });
+    R.pics.projects.forEach(function (x) { out.push(frow({ slug: "rc-projets", title: L(x.cap), cover: x.src, dur: "10:00" }, x.src, n++, t("research"))); });
+    var tl = [[R.teaching[0].t, "img/r-son-ecologie-1.webp"], [R.teaching[1].t, "img/r-seminaire-mvi.webp"], [R.teaching[2].t, "img/r-collectif-pop.webp"], [R.teaching[3].t, "img/r-musique-visuelle-1.webp"], [R.teaching[4].t, "img/forget-2025-2.webp"]];
+    tl.forEach(function (x) { var st = x[1].indexOf("forget") > -1; out.push(frow({ slug: st ? "rc-stage" : "rc-enseignement", title: x[0], cover: x[1], dur: "10:00" }, x[1], n++, t("rTeaching"))); });
+    return '<h1 class="sr">Myriam Boucher</h1><section class="field" aria-label="' + t("works") + '">' + out.join("") + "</section>";
+  }
+  function rows(list) {
+    return '<div class="rows">' + list.map(function (w, i) {
+      return '<div class="row"><a class="rl" href="#' + w.slug + '"><span class="ti">' + esc(w.title) + '</span><span class="mt">' + L(w.type) + "</span><span class=\"mt\">" + w.year + (w.dur ? " · " + tc(w.dur) : "") + (V[w.slug] ? ' · ▶' : "") + "</span></a>" + band(w, null, i, " inrow") + "</div>";
+    }).join("") + "</div>";
+  }
+  function worksTabs() {
+    var gs = [["av", "gAv"], ["ens", "gEns"], ["vj", "vj"], ["mfm", "gMfm"], ["all", "gAll"]];
+    var tabs = '<div class="tabs" role="tablist" aria-label="' + t("tabs") + '">' + gs.map(function (g) {
+      return '<button type="button" role="tab" class="tab" data-grp="' + g[0] + '" aria-selected="' + (state.grp === g[0]) + '">' + t(g[1]) + "</button>";
+    }).join("") + "</div>";
+    if (state.grp === "all") return tabs + '<div role="tabpanel">' + indexBlock() + "</div>";
+    if (state.grp === "vj") return tabs + '<div role="tabpanel">' + vjBody() + "</div>";
+    if (state.grp === "mfm") return tabs + '<div role="tabpanel"><p class="mfm">' + t("mfmIntro") + '</p><div class="albums">' + window.MFM.map(albumCard).join("") + '</div><h2 class="mfmq">' + t("reviews") + "</h2>" + quotes(window.MFM_QUOTES) + "</div>";
+    return tabs + '<div role="tabpanel">' + rows(sorted().filter(function (w) { return inGrp(w, state.grp); })) + "</div>";
+  }
+  function vWork(w) {
+    var list = sorted(), i = list.indexOf(w), prev = list[(i - 1 + list.length) % list.length], next = list[(i + 1) % list.length];
+    var pres = D.filter(function (r) { return r.slug === w.slug; });
+    var all = [w.cover].concat(w.imgs || []).filter(function (p, j, a) { return p && a.indexOf(p) === j; });
+    var hero = all.length > 1 ? all : [w.cover, w.cover, w.cover];
+    var vb = vids(w);
+    return '<section class="wrap"><div class="inner"><div class="work-head"><div><a class="label" href="#oeuvres">← ' + t("back") + '</a><h1>' + esc(w.title) + '</h1><p class="type">' + L(w.type) + '</p></div><div class="tcbox"><div><span class="label">' + t("year") + '</span><strong>' + w.year + '</strong></div>' + (w.dur ? '<div><span class="label">' + t("duration") + '</span><strong>' + tc(w.dur) + "</strong></div>" : "") + "</div></div>" +
+      (vb ? '<div class="wvid">' + vb + "</div>" : "") +
+      '<div class="work-body"><div class="prose">' + L(w.text) + '</div><aside class="aside"><div><div class="label">' + t("credits") + '</div><div class="credits">' + L(w.credits) + "</div></div>" +
+      (w.album ? '<a class="btn" href="' + w.album + '" target="_blank" rel="noopener">♪ ' + t("listen") + "</a>" : "") +
+      (pres.length ? '<div><div class="label">' + t("presentations") + '</div><ul class="pres">' + pres.slice(0, 14).map(function (r) { return '<li><span class="d">' + dateLabel(r) + " " + r.y + "</span><span>" + trEN(r.detail || r.title) + "</span></li>"; }).join("") + "</ul>" + (pres.length > 14 ? '<p style="margin-top:10px">' + link("dates", t("allDates") + " →", "mono") + "</p>" : "") + "</div>" : "") +
+      "</aside></div>" +
+      (all.length ? '<div class="plates">' + all.map(function (p, j) { return '<figure>' + nat(p, w.title + " " + (j + 1)) + "</figure>"; }).join("") + "</div>" : "") +
+      (w.photo ? '<p class="photo-by">' + t("photos") + " : " + esc(w.photo) + "</p>" : "") +
+      '<nav class="pager" aria-label="' + t("works") + '"><a href="#' + prev.slug + '"><span class="label">← ' + t("prev") + '</span><span class="ti">' + esc(prev.title) + '</span></a><a href="#' + next.slug + '"><span class="label">' + t("nextW") + ' →</span><span class="ti">' + esc(next.title) + "</span></a></nav></div></section>";
+  }
+  function ribbon(seed) {
+    var list = sorted(), out = [], k = hsh(seed || "x");
+    for (var j = 0; j < 9; j++) out.push(list[(k + j * 7) % list.length]);
+    return '<div class="ribbon" aria-hidden="true">' + out.map(function (w, j) { return band(w, null, j, " thin"); }).join("") + "</div>";
+  }
+  function decorate(r, w) {
+    var kind = w ? "is-work" : (!r || !ROUTES[r] ? "is-home" : "is-page");
+    document.body.classList.remove("is-home", "is-work", "is-page");
+    document.body.classList.add(kind);
+    if (kind === "is-page") { var app = document.getElementById("app"); app.insertAdjacentHTML("afterbegin", ribbon(r)); }
+    var up = upcoming()[0], nx = document.getElementById("menu-next");
+    if (nx) nx.innerHTML = up ? '<span class="label">' + t("next") + "</span><span>" + dateLabel(up) + " " + up.y + "</span><span>" + trEN(up.title) + "</span>" : "";
+    var mv = document.getElementById("motion");
+    if (mv) mv.textContent = t(document.documentElement.classList.contains("still") ? "motionOff" : "motionOn");
+    closeMenu();
+  }
+  function closeMenu() { var m = document.getElementById("menu"), b = document.getElementById("menu-btn"); if (m) m.hidden = true; if (b) b.setAttribute("aria-expanded", "false"); document.body.classList.remove("menu-open"); }
+  try { if (localStorage.getItem("mb-still") === "1") document.documentElement.classList.add("still"); } catch (e) {}
+  document.addEventListener("click", function (e) {
+    if (e.target.closest("#menu-btn")) { var m = document.getElementById("menu"), open = m.hidden; m.hidden = !open; e.target.closest("#menu-btn").setAttribute("aria-expanded", String(open)); document.body.classList.toggle("menu-open", open); return; }
+    if (e.target.closest("#motion")) { var still = document.documentElement.classList.toggle("still"); try { localStorage.setItem("mb-still", still ? "1" : "0"); } catch (x) {} e.target.closest("#motion").textContent = t(still ? "motionOff" : "motionOn"); }
+  });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeMenu(); });
+  document.addEventListener("click", function (e) { if (e.target.closest("#menu a")) closeMenu(); });
+  function showCap(b) {
+    var fc = document.getElementById("fieldcap"); if (!fc) return;
+    if (!b) { fc.innerHTML = '<span class="mt">' + esc(fc.dataset.d) + "</span>"; return; }
+    var c = b.querySelector(".cap"); if (c) fc.innerHTML = c.innerHTML;
+  }
+  document.addEventListener("mouseover", function (e) { var f = e.target.closest && e.target.closest(".frow"); document.querySelectorAll(".frow.on").forEach(function (x) { if (x !== f) x.classList.remove("on"); }); if (f) f.classList.add("on"); });
+  document.addEventListener("mouseleave", function () { document.querySelectorAll(".frow.on").forEach(function (x) { x.classList.remove("on"); }); });
+  ["mouseover", "focusin"].forEach(function (ev) { document.addEventListener(ev, function (e) { var b = e.target.closest && e.target.closest(".field .band"); if (b) showCap(b); }); });
+  ["mouseout", "focusout"].forEach(function (ev) { document.addEventListener(ev, function (e) { var b = e.target.closest && e.target.closest(".field .band"); if (b && !(e.relatedTarget && e.relatedTarget.closest && e.relatedTarget.closest(".field"))) showCap(null); }); });
+
   /* ---------- Routeur ---------- */
   var ROUTES = { "": vHome, oeuvres: vWorks, vj: vVJ, "recherche-creation": vResearch, dates: vDates, bio: vBio, presse: vPresse, contact: vContact };
   var RC = [["rc-projets", "rProjects"], ["rc-enseignement", "rTeaching"], ["rc-stage", "rForget"], ["rc-publications", "rPubs"], ["rc-conferences", "rTalks"]];
@@ -288,6 +382,7 @@
     var r = current(), app = document.getElementById("app"), w = BY[r];
     var view = w ? function () { return vWork(w); } : (ROUTES[r] || vHome);
     app.innerHTML = view();
+    decorate(r, w);
     document.documentElement.lang = state.lang;
     document.title = (w ? w.title + " · " : (r === "vj" ? "VJ · " : ROUTES[r] && r ? t(NAV.filter(function (n) { return n[0] === r; })[0][1]) + " · " : "")) + "Myriam Boucher";
     document.getElementById("nav").innerHTML = NAV.map(function (n) { var on = r === n[0] || (n[0] === "oeuvres" && (w || r === "vj")); var a = '<a href="#' + n[0] + '"' + (on ? ' aria-current="page"' : "") + ">" + t(n[1]) + "</a>"; return n[0] === "recherche-creation" ? '<span class="dd">' + a + '<span class="sub">' + RC.map(function (x) { return '<a href="#' + x[0] + '">' + t(x[1]) + "</a>"; }).join("") + "</span></span>" : a; }).join("");
