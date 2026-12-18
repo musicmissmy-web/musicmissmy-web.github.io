@@ -91,7 +91,8 @@ window.ALBUMS = [
   { title: "Distorted Visions", year: "2024", cover: "img/album-distorted-visions.webp", url: "https://redshiftmusicsociety.bandcamp.com/album/distorted-visions", label: { fr: "projet iso · Redshift Records · Désert blanc", en: "projet iso · Redshift Records · Désert blanc" } },
   { title: "Rêve", year: "2012", cover: "img/album-reve.webp", url: "", label: "Miss My · 2012" },
   { title: "Casiotone Compilation Ten", year: "2023", cover: "img/album-casiotone-ten.webp", url: "https://www.discogs.com/release/27849888", label: "Ao To Ao · SA-76" },
-  { title: "Golden Classics", year: "2011", cover: "img/album-golden-classics.webp", url: "https://www.discogs.com/release/2781352-Various-Golden-Classics", label: "Chat Blanc Records · Encre blanche" }
+  { title: "Golden Classics", year: "2011", cover: "img/album-golden-classics.webp", url: "https://www.discogs.com/release/2781352-Various-Golden-Classics", label: "Chat Blanc Records · Encre blanche" },
+  { title: "Transports: A Trip On Quebec Supersonic Railroads", year: "2010", cover: "img/album-transports.webp", url: "https://www.discogs.com/release/3175281-Various-Transports-A-Trip-On-Quebec-Supersonic-Railroads", label: "Chez Kito Kat · My · Jackshit" }
 ];
 
 // Music for Money : albums sur Bandcamp (crédits vérifiés sur Bandcamp et Discogs)
