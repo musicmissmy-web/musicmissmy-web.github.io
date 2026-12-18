@@ -505,12 +505,12 @@ window.WORKS = [
 {
   slug: "music-for-money", cat: "perf", year: 2014, yl: "2007–2014",
   title: "Music for Money",
-  type: { fr: "Groupe post-rock instrumental et musique électronique", en: "Instrumental post-rock and electronic music band" },
+  type: { fr: "Groupe post-rock instrumental", en: "Instrumental post-rock band" },
   cover: "img/album-mfm-toro.webp", mfm: true,
   imgs: ["img/album-mfm-flying-birds.webp", "img/album-mfm-x.webp"],
   text: {
-    fr: "<p>Groupe montréalais de post-rock instrumental et de musique électronique, actif de 2007 à 2014.</p>",
-    en: "<p>Montréal band playing instrumental post-rock and electronic music, active from 2007 to 2014.</p>"
+    fr: "<p>Groupe montréalais de post-rock instrumental, actif de 2007 à 2014.</p>",
+    en: "<p>Montréal instrumental post-rock band, active from 2007 to 2014.</p>"
   },
   credits: { fr: "Myriam Boucher (claviers, électronique)<br>Pierre-Luc Lecours (guitare, électronique)<br>Jérémie Jones (basse)<br>Dominique Laguë (beatbox, 2007–2009)<br>François Girouard (batterie, 2010–2014)", en: "Myriam Boucher (keyboards, electronics)<br>Pierre-Luc Lecours (guitar, electronics)<br>Jérémie Jones (bass)<br>Dominique Laguë (beatbox, 2007–2009)<br>François Girouard (drums, 2010–2014)" },
   album: "https://musicformoney.bandcamp.com/album/toro"

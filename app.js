@@ -10,7 +10,7 @@
       works: "Créations", vj: "VJ", research: "Recherche-création", dates: "Dates", bio: "Bio", press: "Presse", read: "Lire l’article", clip: "Coupure", pressIntro: "Articles, critiques et entrevues, du plus récent au plus ancien.", reviews: "Critiques", contact: "Contact",
       role: "Compositrice sonore et visuelle<br>Professeure en musiques numériques",
       next: "Prochaine date", noNext: "Aucune date annoncée pour l’instant.", allDates: "Toutes les dates",
-      selection: "Sélection", seeAll: "Voir toutes les créations", index: "Créations", gAv: "Musique, vidéo et performance audiovisuelle", gEns: "Musique et vidéo pour ensemble/interprète", gAll: "Toutes, en liste", gMfm: "Music for Money", mfmIntro: "Groupe montréalais de post-rock instrumental et de musique électronique, actif de 2007 à 2014.<br>Myriam Boucher (claviers, électronique), Pierre-Luc Lecours (guitare, électronique), Jérémie Jones (basse), Dominique Laguë (beatbox, 2007–2009) et François Girouard (batterie, 2010–2014).", tabs: "Types de projets",
+      selection: "Sélection", seeAll: "Voir toutes les créations", index: "Créations", gAv: "Musique, vidéo et performance audiovisuelle", gEns: "Musique et vidéo pour ensemble/interprète", gAll: "Toutes, en liste", gMfm: "Music for Money", mfmIntro: "Groupe montréalais de post-rock instrumental, actif de 2007 à 2014.<br>Myriam Boucher (claviers, électronique), Pierre-Luc Lecours (guitare, électronique), Jérémie Jones (basse), Dominique Laguë (beatbox, 2007–2009) et François Girouard (batterie, 2010–2014).", tabs: "Types de projets",
       all: "Tout", perf: "Performance A/V", video: "Vidéomusique", install: "Installation", ensemble: "Ensemble & scène",
       other: "Autres pratiques", vjBlurb: "Visuels en direct pour la musique électronique, de la SAT à MUTEK Tokyo.",
       researchBlurb: "Professeure en musiques numériques à l’Université de Montréal, directrice du Laboratoire formes·ondes.",
@@ -35,7 +35,7 @@
       works: "Works", vj: "VJ", research: "Research-creation", dates: "Dates", bio: "Bio", press: "Press", read: "Read the article", clip: "Clipping", pressIntro: "Articles, reviews and interviews, newest first.", reviews: "Reviews", contact: "Contact",
       role: "Sound and visual composer<br>Professor of Digital Music",
       next: "Next date", noNext: "No upcoming dates announced yet.", allDates: "All dates",
-      selection: "Selection", seeAll: "See all works", index: "Works", gAv: "Music, video and audiovisual performance", gEns: "Music and video for ensemble/performer", gAll: "All, as a list", gMfm: "Music for Money", mfmIntro: "Montréal band playing instrumental post-rock and electronic music, active from 2007 to 2014.<br>Myriam Boucher (keyboards, electronics), Pierre-Luc Lecours (guitar, electronics), Jérémie Jones (bass), Dominique Laguë (beatbox, 2007–2009) and François Girouard (drums, 2010–2014).", tabs: "Project types",
+      selection: "Selection", seeAll: "See all works", index: "Works", gAv: "Music, video and audiovisual performance", gEns: "Music and video for ensemble/performer", gAll: "All, as a list", gMfm: "Music for Money", mfmIntro: "Montréal instrumental post-rock band, active from 2007 to 2014.<br>Myriam Boucher (keyboards, electronics), Pierre-Luc Lecours (guitar, electronics), Jérémie Jones (bass), Dominique Laguë (beatbox, 2007–2009) and François Girouard (drums, 2010–2014).", tabs: "Project types",
       all: "All", perf: "A/V performance", video: "Videomusic", install: "Installation", ensemble: "Ensemble & stage",
       other: "Other practices", vjBlurb: "Live visuals for electronic music, from the SAT to MUTEK Tokyo.",
       researchBlurb: "Professor of Digital Music at the Université de Montréal, director of the Laboratoire formes·ondes.",
@@ -294,7 +294,7 @@
     var st = "--y:" + y + "%;--t:" + dur + "s;--g:" + m.toFixed(1) + ";--dl:-" + (k % dur) + "s";
     return '<a class="band' + (i % 2 ? " rev" : "") + (extra || "") + '" href="#' + w.slug + '" style="' + st + '">' +
       '<img src="' + esc(small(p || w.cover)) + '"' + "" + ' alt="" decoding="async">' +
-      '<span class="cap"><span class="ti">' + esc(w.title) + '</span><span class="mt">' + (w.yl || w.year) + (w.dur ? " · " + tc(w.dur) : "") + "</span></span></a>";
+      '<span class="cap"><span class="ti">' + esc(w.title) + '</span><span class="mt">' + [w.yl || w.year, w.dur ? tc(w.dur) : ""].filter(Boolean).join(" · ") + "</span></span></a>";
   }
   function frow(w, p, i, meta, href) {
     var b = band(w, p, i).replace('<a class="band', '<span class="band').replace(/ href="[^"]*"/, "").replace(/<\/a>$/, "</span>");
@@ -310,7 +310,7 @@
   }
   function rows(list) {
     return '<div class="rows">' + list.map(function (w, i) {
-      return '<div class="row"><a class="rl" href="#' + w.slug + '"><span class="ti">' + esc(w.title) + '</span><span class="mt">' + L(w.type) + "</span><span class=\"mt\">" + (w.yl || w.year) + (w.dur ? " · " + tc(w.dur) : "") + (V[w.slug] ? ' · ▶' : "") + "</span></a>" + band(w, null, i, " inrow") + "</div>";
+      return '<div class="row"><a class="rl" href="#' + w.slug + '"><span class="ti">' + esc(w.title) + '</span><span class="mt">' + L(w.type) + "</span><span class=\"mt\">" + [w.yl || w.year, w.dur ? tc(w.dur) : ""].filter(Boolean).join(" · ") + (V[w.slug] ? ' · ▶' : "") + "</span></a>" + band(w, null, i, " inrow") + "</div>";
     }).join("") + "</div>";
   }
   function worksTabs() {
