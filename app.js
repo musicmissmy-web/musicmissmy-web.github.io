@@ -320,7 +320,7 @@
     }
     var nx = up ? '<a class="home-next" href="#dates"><span class="label">' + t("upcoming") + '</span><span class="w">' + dateLabel(up) + " " + up.y + '</span><span class="x">' + strip(trEN(up.title)) + (up.detail ? " · " + strip(trEN(up.detail)) : "") + '</span><span class="ar">→</span></a>' : "";
     return '<h1 class="sr">Myriam Boucher</h1><div class="home wrap"><div class="inner">' +
-      '<p class="home-lede">' + L({ fr: "Compositrice musicale et visuelle,<br>professeure et chercheuse.", en: "Musical and visual composer,<br>professor and researcher." }) + '</p>' +
+      '<p class="home-lede">' + L({ fr: "compositrice musicale et visuelle<br>professeure-chercheuse", en: "musical and visual composer<br>professor-researcher" }) + '</p>' +
       '<div class="roles">' +
       col("01", "hArtist", "r-art", { fr: "Performances audiovisuelles, vidéomusiques, œuvres in situ et VJing, où le son et l’image forment une seule matière.", en: "Audiovisual performance, videomusic, site-specific works and VJing, where sound and image form a single material." },
         [["oeuvres", t("works")], ["albums", t("albums")], ["vj", "VJ"], ["dates", t("dates")]]) +
