@@ -512,7 +512,7 @@ window.WORKS = [
     fr: "<p>Groupe montréalais de post-rock instrumental, actif de 2007 à 2014.</p>",
     en: "<p>Montréal instrumental post-rock band, active from 2007 to 2014.</p>"
   },
-  credits: { fr: "Myriam Boucher (claviers, électronique)<br>Pierre-Luc Lecours (guitare, électronique)<br>Jérémie Jones (basse)<br>Dominique Laguë (beatbox, 2007–2009)<br>François Girouard (batterie, 2010–2014)", en: "Myriam Boucher (keyboards, electronics)<br>Pierre-Luc Lecours (guitar, electronics)<br>Jérémie Jones (bass)<br>Dominique Laguë (beatbox, 2007–2009)<br>François Girouard (drums, 2010–2014)" },
+  credits: { fr: "Myriam Boucher (piano, synthétiseurs, électronique)<br>Pierre-Luc Lecours (guitare, électronique)<br>Jérémie Jones (basse)<br>Dominique Laguë (beatbox, 2007–2009)<br>François Girouard (batterie, 2010–2014)", en: "Myriam Boucher (piano, synthesizers, electronics)<br>Pierre-Luc Lecours (guitar, electronics)<br>Jérémie Jones (bass)<br>Dominique Laguë (beatbox, 2007–2009)<br>François Girouard (drums, 2010–2014)" },
   album: "https://musicformoney.bandcamp.com"
 }
 ];
