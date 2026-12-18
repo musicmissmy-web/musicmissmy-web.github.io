@@ -307,12 +307,13 @@
   }
   function vHome() {
     var up = upcoming()[0];
+    function strip(x) { return String(x || "").replace(/<[^>]*>/g, ""); }
     function col(n, key, img, txt, links) {
       return '<article class="role-col"><a class="role-img" href="#' + links[0][0] + '" tabindex="-1" aria-hidden="true"><img src="' + esc(img) + '" alt="" decoding="async"></a>' +
         '<h2 class="role-h"><span class="n">' + n + '</span>' + t(key) + '</h2><p class="role-p">' + L(txt) + '</p><ul class="role-l">' +
         links.map(function (l) { var ext = /^https?:/.test(l[0]); return '<li><a href="' + (ext ? l[0] + '" target="_blank" rel="noopener' : "#" + l[0]) + '"><span>' + l[1] + '</span><span class="ar">' + (ext ? "↗" : "→") + "</span></a></li>"; }).join("") + "</ul></article>";
     }
-    var nx = up ? '<a class="home-next" href="#dates"><span class="label">' + t("upcoming") + '</span><span class="w">' + dateLabel(up) + " " + up.y + '</span><span class="x">' + trEN(up.title) + (up.detail ? " · " + trEN(up.detail) : "") + '</span><span class="ar">→</span></a>' : "";
+    var nx = up ? '<a class="home-next" href="#dates"><span class="label">' + t("upcoming") + '</span><span class="w">' + dateLabel(up) + " " + up.y + '</span><span class="x">' + strip(trEN(up.title)) + (up.detail ? " · " + strip(trEN(up.detail)) : "") + '</span><span class="ar">→</span></a>' : "";
     return '<h1 class="sr">Myriam Boucher</h1><div class="home wrap"><div class="inner">' +
       '<p class="home-lede">' + L({ fr: "Compositrice musicale et visuelle,<br>professeure et chercheuse.", en: "Musical and visual composer,<br>professor and researcher." }) + '</p>' +
       '<div class="roles">' +
