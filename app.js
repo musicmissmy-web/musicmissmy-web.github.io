@@ -32,7 +32,7 @@
       watch: "Regarder la vidéo", video: "vidéo", on: "sur", view: "Visionner", stills: "Images des créations", motionOn: "Mouvement : oui", motionOff: "Mouvement : non", menu: "Menu", close: "Fermer"
     },
     en: {
-      hArtist: "Artist", hScholar: "Scholar", works: "Artistic projects", vj: "VJ", research: "Research", dates: "Dates", bio: "Bio", press: "Press", read: "Read the article", clip: "Clipping", pressIntro: "Articles, reviews and interviews, newest first.", reviews: "Reviews", contact: "Contact",
+      hArtist: "Artist", hScholar: "Professor-researcher", works: "Artistic projects", vj: "VJ", research: "Research", dates: "Dates", bio: "Bio", press: "Press", read: "Read the article", clip: "Clipping", pressIntro: "Articles, reviews and interviews, newest first.", reviews: "Reviews", contact: "Contact",
       role: "Sound and visual composer<br>Professor of Digital Music",
       next: "Next date", noNext: "No upcoming dates announced yet.", allDates: "All dates",
       selection: "Selection", seeAll: "See all artistic projects", index: "Artistic projects", gAv: "Music, video and audiovisual performance", gEns: "Music and video for ensemble/performer", gAll: "All, as a list", gMfm: "Music for Money", mfmIntro: "Montréal instrumental post-rock band, active from 2007 to 2014.<br>Myriam Boucher (keyboards, electronics), Pierre-Luc Lecours (guitar, electronics), Jérémie Jones (bass), Dominique Laguë (beatbox, 2007–2009) and François Girouard (drums, 2010–2014).", tabs: "Project types",
@@ -320,9 +320,9 @@
     }
     var nx = up ? '<a class="home-next" href="#dates"><span class="label">' + t("upcoming") + '</span><span class="w">' + dateLabel(up) + " " + up.y + '</span><span class="x">' + strip(trEN(up.title)) + (up.detail ? " · " + strip(trEN(up.detail)) : "") + '</span><span class="ar">→</span></a>' : "";
     return '<h1 class="sr">Myriam Boucher</h1><div class="home wrap"><div class="inner">' +
-      '<p class="home-lede">' + L({ fr: "compositrice musicale et visuelle<br>professeure-chercheuse", en: "musical and visual composer<br>professor-researcher" }) + '</p>' +
+      '<p class="home-lede">' + L({ fr: "artiste<br>professeure-chercheuse", en: "artist<br>professor-researcher" }) + '</p>' +
       '<div class="roles">' +
-      col("01", "hArtist", "r-art", { fr: "Performances audiovisuelles, vidéomusiques, œuvres in situ et VJing, où le son et l’image forment une seule matière.", en: "Audiovisual performance, videomusic, site-specific works and VJing, where sound and image form a single material." },
+      col("01", "hArtist", "r-art", { fr: "Performances audiovisuelles, vidéomusiques, œuvres in situ et VJing.", en: "Audiovisual performance, videomusic, site-specific works and VJing." },
         [["oeuvres", t("works")], ["albums", t("albums")], ["vj", "VJ"], ["dates", t("dates")]]) +
       col("02", "hScholar", "r-prof", { fr: "Recherche-création sur l’écoute, l’immersion et l’écologie sonore, à la Faculté de musique de l’Université de Montréal.", en: "Research-creation on listening, immersion and sound ecology, at the Université de Montréal Faculty of Music." },
         [["rc-projets", L({ fr: "Projets de recherche-création", en: "Research-creation projects" })], ["rc-enseignement", t("rTeaching")], ["rc-publications", t("rPubs")], ["https://lfo-lab.ca/", "Laboratoire formes·ondes"]]) +
