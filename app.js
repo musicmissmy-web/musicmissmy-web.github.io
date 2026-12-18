@@ -324,7 +324,7 @@
       '<div class="roles">' +
       col("01", "hArtist", "r-art", { fr: "Performances audiovisuelles, vidéomusiques, œuvres in situ et VJing.", en: "Audiovisual performance, videomusic, site-specific works and VJing." },
         [["oeuvres", t("works")], ["albums", t("albums")], ["vj", "VJ"], ["dates", t("dates")]]) +
-      col("02", "hScholar", "r-prof", { fr: "Professeure à la Faculté de musique de l’Université de Montréal et directrice du Laboratoire formes·ondes.", en: "Professor at the Université de Montréal Faculty of Music and director of the Laboratoire formes·ondes." },
+      col("02", "hScholar", "r-prof", { fr: "Professeure à la Faculté de musique de l’Université de Montréal.", en: "Professor at the Université de Montréal Faculty of Music." },
         [["rc-projets", L({ fr: "Projets de recherche-création", en: "Research-creation projects" })], ["rc-enseignement", t("rTeaching")], ["rc-publications", t("rPubs")], ["https://lfo-lab.ca/", "Laboratoire formes·ondes"]]) +
       "</div>" + nx + "</div></div>";
   }
@@ -372,7 +372,7 @@
     document.body.classList.add(kind);
     document.body.classList.toggle("t-dark", !!w || ["oeuvres", "vj", "albums", "vj-albums"].indexOf(r) > -1);
     document.body.classList.toggle("t-blue", r === "bio");
-    if (kind === "is-page") { var app = document.getElementById("app"); app.insertAdjacentHTML("afterbegin", ribbon(r)); }
+    
     var up = upcoming()[0], nx = document.getElementById("menu-next");
     if (nx) nx.innerHTML = up ? '<span class="label">' + t("next") + "</span><span>" + dateLabel(up) + " " + up.y + "</span><span>" + trEN(up.title) + "</span>" : "";
     var mv = document.getElementById("motion");
