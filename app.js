@@ -167,12 +167,13 @@
   var AV = ["music-for-money","les-formes-flottantes","marees","the-tuning-of-the-fields","lucioles","littoral","capturer-des-silences","recommencement","fragments-installation","fragments-performance","mirages","mutations","empty-spaces","phases","elements","vertiges","vagues","is-4-is-10","quadr","nuees","storm","sailor-boy-ii","kabir-kouba","state-of-mind","neige","cites"];
   function inGrp(w, g) { return g === "av" ? AV.indexOf(w.slug) >= 0 : (AV.indexOf(w.slug) < 0 || w.slug === "recommencement"); }
   function worksTabs() {
-    var gs = [["av", "gAv"], ["ens", "gEns"], ["vj", "vj"], ["all", "gAll"]];
+    var gs = [["av", "gAv"], ["ens", "gEns"], ["vj", "vj"], ["albums", "albums"], ["all", "gAll"]];
     var tabs = '<div class="tabs" role="tablist" aria-label="' + t("tabs") + '">' + gs.map(function (g) {
       return '<button type="button" role="tab" class="tab" data-grp="' + g[0] + '" aria-selected="' + (state.grp === g[0]) + '">' + t(g[1]) + "</button>";
     }).join("") + "</div>";
     if (state.grp === "all") return tabs + '<div role="tabpanel">' + indexBlock() + "</div>";
     if (state.grp === "vj") return tabs + '<div role="tabpanel">' + vjBody() + "</div>";
+    if (state.grp === "albums") return tabs + '<div role="tabpanel">' + albumsBody() + "</div>";
     if (state.grp === "mfm") return tabs + '<div role="tabpanel"><p class="mfm">' + t("mfmIntro") + '</p><div class="albums">' + window.MFM.map(albumCard).join("") + '</div><h2 class="mfmq">' + t("reviews") + "</h2>" + quotes(window.MFM_QUOTES) + "</div>";
     return tabs + '<div role="tabpanel" class="feat">' + sorted().filter(function (w) { return inGrp(w, state.grp); }).map(card).join("") + "</div>";
   }
@@ -212,7 +213,11 @@
       ALBUMS.concat(window.MFM.map(function (a) { return { title: a.title, cover: a.cover, url: a.url, label: "Music for Money · " + a.year }; })).map(albumCard).join("") + "</div></div>";
   }
   function vVJ() { state.grp = "vj"; return vWorks(); }
-  function albumCard(a) { var o = a.url ? '<a class="card" href="' + a.url + '" target="_blank" rel="noopener">' : '<div class="card">'; return o + media(a.cover, a.title, "video", a.title) + '<div class="cap"><h3>' + esc(a.title) + '</h3><span class="tc">' + esc(a.label || a.year) + "</span></div>" + (a.url ? "</a>" : "</div>"); }
+  function vAlbums() { state.grp = "albums"; return vWorks(); }
+  function albumsBody() {
+    return '<div class="albums">' + ALBUMS.concat(window.MFM.map(function (a) { return { title: a.title, cover: a.cover, url: a.url, label: "Music for Money · " + a.year }; })).map(albumCard).join("") + "</div>";
+  }
+  function albumCard(a) { var o = a.url ? '<a class="card" href="' + a.url + '" target="_blank" rel="noopener">' : '<div class="card">'; return o + media(a.cover, a.title, "video", a.title) + '<div class="cap"><h3>' + esc(a.title) + '</h3><span class="tc">' + esc(a.label ? (typeof a.label === "string" ? a.label : L(a.label)) : a.year) + "</span></div>" + (a.url ? "</a>" : "</div>"); }
   function strip(list, cols) {
     return '<div class="strip" style="--cols:' + (cols || 4) + '">' + list.map(function (x) { return "<figure>" + media(x.src, "", "", L(x.cap)) + '<figcaption>' + L(x.cap) + "</figcaption></figure>"; }).join("") + "</div>";
   }
@@ -314,12 +319,13 @@
     }).join("") + "</div>";
   }
   function worksTabs() {
-    var gs = [["av", "gAv"], ["ens", "gEns"], ["vj", "vj"], ["all", "gAll"]];
+    var gs = [["av", "gAv"], ["ens", "gEns"], ["vj", "vj"], ["albums", "albums"], ["all", "gAll"]];
     var tabs = '<div class="tabs" role="tablist" aria-label="' + t("tabs") + '">' + gs.map(function (g) {
       return '<button type="button" role="tab" class="tab" data-grp="' + g[0] + '" aria-selected="' + (state.grp === g[0]) + '">' + t(g[1]) + "</button>";
     }).join("") + "</div>";
     if (state.grp === "all") return tabs + '<div role="tabpanel">' + indexBlock() + "</div>";
     if (state.grp === "vj") return tabs + '<div role="tabpanel">' + vjBody() + "</div>";
+    if (state.grp === "albums") return tabs + '<div role="tabpanel">' + albumsBody() + "</div>";
     if (state.grp === "mfm") return tabs + '<div role="tabpanel"><p class="mfm">' + t("mfmIntro") + '</p><div class="albums">' + window.MFM.map(albumCard).join("") + '</div><h2 class="mfmq">' + t("reviews") + "</h2>" + quotes(window.MFM_QUOTES) + "</div>";
     return tabs + '<div role="tabpanel">' + rows(sorted().filter(function (w) { return inGrp(w, state.grp); })) + "</div>";
   }
@@ -375,7 +381,7 @@
   ["mouseout", "focusout"].forEach(function (ev) { document.addEventListener(ev, function (e) { var b = e.target.closest && e.target.closest(".field .band"); if (b && !(e.relatedTarget && e.relatedTarget.closest && e.relatedTarget.closest(".field"))) showCap(null); }); });
 
   /* ---------- Routeur ---------- */
-  var ROUTES = { "": vHome, oeuvres: vWorks, vj: vVJ, "recherche-creation": vResearch, dates: vDates, bio: vBio, presse: vPresse, contact: vContact };
+  var ROUTES = { "": vHome, oeuvres: vWorks, vj: vVJ, albums: vAlbums, "recherche-creation": vResearch, dates: vDates, bio: vBio, presse: vPresse, contact: vContact };
   var RC = [["rc-projets", "rProjects"], ["rc-enseignement", "rTeaching"], ["rc-stage", "rForget"], ["rc-publications", "rPubs"], ["rc-conferences", "rTalks"]];
   var NAV = [["oeuvres", "works"], ["recherche-creation", "research"], ["dates", "dates"], ["bio", "bio"], ["presse", "press"], ["contact", "contact"]];
   function current() { var h = (location.hash || "").replace(/^#/, ""); if (h === "vj-albums") return "vj"; if (h === "recherche" || /^rc-/.test(h)) return "recherche-creation"; if (OLD[h]) return OLD[h]; return h; }
@@ -385,8 +391,8 @@
     app.innerHTML = view();
     decorate(r, w);
     document.documentElement.lang = state.lang;
-    document.title = (w ? w.title + " · " : (r === "vj" ? "VJ · " : ROUTES[r] && r ? t(NAV.filter(function (n) { return n[0] === r; })[0][1]) + " · " : "")) + "Myriam Boucher";
-    document.getElementById("nav").innerHTML = NAV.map(function (n) { var on = r === n[0] || (n[0] === "oeuvres" && (w || r === "vj")); var a = '<a href="#' + n[0] + '"' + (on ? ' aria-current="page"' : "") + ">" + t(n[1]) + "</a>"; return n[0] === "recherche-creation" ? '<span class="dd">' + a + '<span class="sub">' + RC.map(function (x) { return '<a href="#' + x[0] + '">' + t(x[1]) + "</a>"; }).join("") + "</span></span>" : a; }).join("");
+    document.title = (w ? w.title + " · " : (r === "vj" ? "VJ · " : r === "albums" ? t("albums") + " · " : ROUTES[r] && r ? t(NAV.filter(function (n) { return n[0] === r; })[0][1]) + " · " : "")) + "Myriam Boucher";
+    document.getElementById("nav").innerHTML = NAV.map(function (n) { var on = r === n[0] || (n[0] === "oeuvres" && (w || r === "vj" || r === "albums")); var a = '<a href="#' + n[0] + '"' + (on ? ' aria-current="page"' : "") + ">" + t(n[1]) + "</a>"; if (n[0] === "oeuvres") return '<span class="dd">' + a + '<span class="sub"><a href="#albums">' + t("albums") + "</a></span></span>"; return n[0] === "recherche-creation" ? '<span class="dd">' + a + '<span class="sub">' + RC.map(function (x) { return '<a href="#' + x[0] + '">' + t(x[1]) + "</a>"; }).join("") + "</span></span>" : a; }).join("");
     ["fr", "en"].forEach(function (l) { document.getElementById("lang-" + l).setAttribute("aria-pressed", state.lang === l); });
     document.getElementById("foot").innerHTML = '<span>© ' + new Date().getFullYear() + " Myriam Boucher</span><nav>" + NAV.map(function (n) { return '<a href="#' + n[0] + '">' + t(n[1]) + "</a>"; }).join("") + '</nav><span style="width:100%;font-size:var(--s1)">' + t("rights") + "</span>";
     if (!keepScroll) { var hid = location.hash.slice(1); if (hid === "vj-albums" || /^rc-/.test(hid)) { var el = document.getElementById(hid); if (el) el.scrollIntoView(); else window.scrollTo(0, 0); } else window.scrollTo(0, 0); var ae = document.activeElement; if (ae && ae.closest && ae.closest(".dd")) ae.blur(); }
@@ -397,7 +403,7 @@
     var b = e.target.closest("[data-lang]");
     if (b) { state.lang = b.dataset.lang; try { localStorage.setItem("mb-lang", state.lang); } catch (x) {} render(true); return; }
     var g = e.target.closest(".tab[data-grp]");
-    if (g) { state.grp = g.dataset.grp; if (/^#vj/.test(location.hash)) { try { history.replaceState(null, "", "#oeuvres"); } catch (x) { location.hash = "#oeuvres"; } } var y0 = window.scrollY; render(true); window.scrollTo(0, y0); return; }
+    if (g) { state.grp = g.dataset.grp; if (/^#(vj|albums)/.test(location.hash)) { try { history.replaceState(null, "", "#oeuvres"); } catch (x) { location.hash = "#oeuvres"; } } var y0 = window.scrollY; render(true); window.scrollTo(0, y0); return; }
     var c = e.target.closest(".chip[data-cat]");
     if (c) { state.cat = c.dataset.cat; var y = window.scrollY; render(true); window.scrollTo(0, y); return; }
     var d = e.target.closest(".chip[data-dk]");
