@@ -16,7 +16,7 @@
       researchBlurb: "Professeure en musiques numériques à l’Université de Montréal, directrice du Laboratoire formes·ondes.",
       albumsBlurb: "Trois parutions sur Bandcamp, dont Marées et The Tuning of the Fields.",
       albums: "Albums", year: "Année", duration: "Durée", credits: "Crédits", members: "Membres", presentations: "Présentations",
-      listen: "Écouter l’album", back: "Créations", prev: "Précédente", nextW: "Suivante",
+      listen: "Écouter l’album", listenAll: "Écouter les albums", back: "Créations", prev: "Précédente", nextW: "Suivante",
       worksIntro: "Ma pratique de composition musicale et visuelle se déploie dans la performance audiovisuelle, la musique électronique et contemporaine, le VJing et la création in situ. J’explore les relations entre le son, l’image et l’espace, en traitant les lieux comme des composantes actives de l’œuvre. La lumière, la matière des surfaces, l’écoute et la spatialisation sont au centre de l’expérience. Chaque performance s’adapte à son contexte et interroge comment le lieu, le corps et notre vécu façonnent notre façon de vivre la musique.",
       vjWith: "A notamment joué avec", photo: "Photo",
       rProjects: "Projets", rTeaching: "Enseignement", rPubs: "Publications", rTalks: "Conférences", rAff: "Affiliations", rForget: "Stage en écologie sonore",
@@ -41,7 +41,7 @@
       researchBlurb: "Professor of Digital Music at the Université de Montréal, director of the Laboratoire formes·ondes.",
       albumsBlurb: "Three releases on Bandcamp, including Marées and The Tuning of the Fields.",
       albums: "Albums", year: "Year", duration: "Duration", credits: "Credits", members: "Members", presentations: "Presentations",
-      listen: "Listen to the album", back: "Works", prev: "Previous", nextW: "Next",
+      listen: "Listen to the album", listenAll: "Listen to the albums", back: "Works", prev: "Previous", nextW: "Next",
       worksIntro: "My practice as a musical and visual composer spans audiovisual performance, electronic and contemporary music, VJing and site-specific creation. I explore the relationships between sound, image and space, treating places as active components of the work. Light, the materiality of surfaces, listening and spatialization are central to the experience. Each performance adapts to its context and questions how place, the body and lived experience shape the way we experience music.",
       vjWith: "Has performed with, among others", photo: "Photo",
       rProjects: "Projects", rTeaching: "Teaching", rPubs: "Publications", rTalks: "Talks", rAff: "Affiliations", rForget: "Sound ecology workshop",
@@ -197,7 +197,7 @@
     return (vb ? '<div class="wrap vwrap"><div class="inner">' + vb + "</div></div>" : '<div class="wrap" style="padding-inline:0">' + media(w.cover, w.slug, w.cat, w.title).replace('class="media"', 'class="media work-hero"') + "</div>") +
       '<section class="wrap"><div class="inner"><div class="work-head"><div><a class="label" href="#oeuvres">← ' + t("back") + '</a><h1 style="margin-top:14px">' + esc(w.title) + '</h1><p class="type"><span class="dot c-' + w.cat + '" style="width:8px;height:8px;border-radius:50%;display:inline-block;margin-right:10px"></span>' + L(w.type) + '</p></div><div class="tcbox"><div><span class="label">' + t("duration") + "</span><strong>" + dur + '</strong></div><div><span class="label">' + t("year") + "</span><strong>" + w.year + "</strong></div></div></div>" +
       '<div class="work-body"><div class="prose">' + L(w.text) + '</div><aside class="aside"><div><div class="label">' + t("credits") + '</div><div class="credits">' + L(w.credits) + "</div></div>" +
-      (w.album ? '<a class="btn" href="' + w.album + '" target="_blank" rel="noopener">♪ ' + t("listen") + "</a>" : "") +
+      (w.album ? '<a class="btn" href="' + w.album + '" target="_blank" rel="noopener">♪ ' + t(w.mfm ? "listenAll" : "listen") + "</a>" : "") +
       (pres.length ? '<div><div class="label">' + t("presentations") + " · " + pres.length + '</div><ul class="pres">' + pres.slice(0, 14).map(function (r) { return '<li><span class="d">' + dateLabel(r) + " " + r.y + "</span><span>" + trEN(r.detail || r.title) + "</span></li>"; }).join("") + "</ul>" + (pres.length > 14 ? '<p style="margin-top:10px">' + link("dates", t("allDates") + " →", "mono") + "</p>" : "") + "</div>" : "") +
       "</aside></div>" +
       (imgs.length ? '<div class="gallery">' + imgs.map(function (p, j) { return media(p, w.slug + j, w.cat, w.title + " " + (j + 1)); }).join("") + "</div>" : "") +
@@ -332,7 +332,7 @@
     return '<section class="wrap"><div class="inner"><div class="work-head"><div><a class="label" href="#oeuvres">← ' + t("back") + '</a><h1>' + esc(w.title) + '</h1><p class="type">' + L(w.type) + '</p></div><div class="tcbox"><div><span class="label">' + t("year") + '</span><strong>' + (w.yl || w.year) + '</strong></div>' + (w.dur ? '<div><span class="label">' + t("duration") + '</span><strong>' + tc(w.dur) + "</strong></div>" : "") + "</div></div>" +
       (vb ? '<div class="wvid">' + vb + "</div>" : "") +
       '<div class="work-body"><div class="prose">' + L(w.text) + '</div><aside class="aside"><div><div class="label">' + t(w.mfm ? "members" : "credits") + '</div><div class="credits">' + L(w.credits) + "</div></div>" +
-      (w.album ? '<a class="btn" href="' + w.album + '" target="_blank" rel="noopener">♪ ' + t("listen") + "</a>" : "") +
+      (w.album ? '<a class="btn" href="' + w.album + '" target="_blank" rel="noopener">♪ ' + t(w.mfm ? "listenAll" : "listen") + "</a>" : "") +
       (pres.length ? '<div><div class="label">' + t("presentations") + '</div><ul class="pres">' + pres.slice(0, 14).map(function (r) { return '<li><span class="d">' + dateLabel(r) + " " + r.y + "</span><span>" + trEN(r.detail || r.title) + "</span></li>"; }).join("") + "</ul>" + (pres.length > 14 ? '<p style="margin-top:10px">' + link("dates", t("allDates") + " →", "mono") + "</p>" : "") + "</div>" : "") +
       "</aside></div>" +
       (w.mfm ? '<div class="albums">' + window.MFM.map(albumCard).join("") + '</div><h2 class="mfmq">' + t("reviews") + "</h2>" + quotes(window.MFM_QUOTES) :
