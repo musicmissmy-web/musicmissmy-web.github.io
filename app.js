@@ -249,7 +249,7 @@
     function row(r) {
       var k = { work: t("kWork"), vj: t("kVj"), talk: t("kTalk"), mfm: t("kMfm") }[r.kind];
       var title = r.slug ? '<a href="#' + r.slug + '">' + trEN(r.title) + "</a>" : trEN(r.title);
-      return '<div class="drow' + (when(r) >= now ? " up" : "") + '"><span class="dl">' + dateLabel(r) + '</span><span class="k ' + r.kind + '">' + k + '</span><span class="tx"><span class="tt">' + title + '</span>' + (r.detail ? ' <span class="dd">· ' + trEN(r.detail) + "</span>" : "") + "</span></div>";
+      return '<div class="drow ' + r.kind + (when(r) >= now ? " up" : "") + '"><span class="dl">' + dateLabel(r) + '</span><span class="k ' + r.kind + '">' + k + '</span><span class="tx"><span class="tt">' + title + '</span>' + (r.detail ? ' <span class="dd">· ' + trEN(r.detail) + "</span>" : "") + "</span></div>";
     }
     return '<section class="phead wrap"><div class="inner"><span class="label">2007 — ' + new Date().getFullYear() + '</span><h1 style="margin-top:12px">' + t("dates") + "</h1></div></section>" +
       '<section class="wrap"><div class="inner"><div class="chips" style="margin-top:28px" role="group" aria-label="' + t("dates") + '">' + ks.map(function (k) { return '<button type="button" class="chip" data-dk="' + k[0] + '" aria-pressed="' + (state.dk === k[0]) + '">' + k[1] + "</button>"; }).join("") + "</div>" +
@@ -370,7 +370,8 @@
     var kind = w ? "is-work" : (!r || !ROUTES[r] ? "is-home" : "is-page");
     document.body.classList.remove("is-home", "is-work", "is-page");
     document.body.classList.add(kind);
-    document.body.classList.toggle("t-dark", !!w || ["oeuvres", "vj", "albums", "vj-albums", "dates"].indexOf(r) > -1);
+    document.body.classList.toggle("t-dark", !!w || ["oeuvres", "vj", "albums", "vj-albums"].indexOf(r) > -1);
+    document.body.classList.toggle("t-blue", r === "bio");
     if (kind === "is-page") { var app = document.getElementById("app"); app.insertAdjacentHTML("afterbegin", ribbon(r)); }
     var up = upcoming()[0], nx = document.getElementById("menu-next");
     if (nx) nx.innerHTML = up ? '<span class="label">' + t("next") + "</span><span>" + dateLabel(up) + " " + up.y + "</span><span>" + trEN(up.title) + "</span>" : "";
