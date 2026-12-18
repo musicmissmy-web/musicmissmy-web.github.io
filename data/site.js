@@ -100,7 +100,7 @@ window.MFM = [
   { title: "Toro", year: "2014", cover: "img/album-mfm-toro.webp", url: "https://musicformoney.bandcamp.com/album/toro" },
   { title: "Flying Birds", year: "2011", cover: "img/album-mfm-flying-birds.webp", url: "https://musicformoney.bandcamp.com/album/flying-birds" },
   { title: "X", year: "2009", cover: "img/album-mfm-x.webp", url: "https://musicformoney.bandcamp.com/album/x" },
-  { title: "EP", year: "2007", cover: "", url: "" }
+  { title: "EP", year: "2007", cover: "img/album-mfm-ep.webp", url: "" }
 ];
 
 window.RESEARCH = {
@@ -118,7 +118,7 @@ window.RESEARCH = {
       { h: { fr: "#1", en: "#1" }, c: { fr: "<a href='https://forum.mutek.org/fr/performances/2024/atelier-espaces-connectes-explorer-le-futur-des-performances-collaboratives-demo' target='_blank' rel='noopener'>Explorer le futur des performances connectées à travers l’hybridation des espaces</a>, co-chercheuse avec le Metalab de la SAT et Moment Factory, MUTEK Forum 2024", en: "<a href='https://forum.mutek.org/fr/performances/2024/atelier-espaces-connectes-explorer-le-futur-des-performances-collaboratives-demo' target='_blank' rel='noopener'>Exploring the future of connected performance through hybrid spaces</a>, co-researcher with the SAT Metalab and Moment Factory, MUTEK Forum 2024" } },
       { h: { fr: "#2", en: "#2" }, c: { fr: "Résidence et performance, MMR, <a href='https://www.cirmmt.org/en/events/live-cirmmt/24-oct-2025' target='_blank' rel='noopener'>live@CIRMMT</a>, octobre 2025", en: "Residency and performance, MMR, <a href='https://www.cirmmt.org/en/events/live-cirmmt/24-oct-2025' target='_blank' rel='noopener'>live@CIRMMT</a>, October 2025" } },
       { h: { fr: "#3", en: "#3" }, c: { fr: "Espace formes·ondes, Faculté de musique, UdeM", en: "Espace formes·ondes, Faculty of Music, UdeM" } }
-    ] },
+    ], pics: ["img/r-ec3-1.webp", "img/r-ec3-2.webp", "img/r-ec3-3.webp", "img/r-ec3-4.webp", "img/r-ec3-5.webp", "img/r-ec3-6.webp", "img/r-ec3-7.webp"] },
     { t: "Jeu formes•ondes : soirées de jam mensuelles", r: { fr: "La Cale, Montréal · <a href='https://jeuformesondes.bandcamp.com/album/jf-o-1' target='_blank' rel='noopener'>mix tapes sur Bandcamp</a>", en: "La Cale, Montréal · <a href='https://jeuformesondes.bandcamp.com/album/jf-o-1' target='_blank' rel='noopener'>mix tapes on Bandcamp</a>" }, y: "", url: "https://lfo-lab.ca/activites/2026/9/8/jeu-formes-ondes-jam" },
     { t: "Tasiujaq 93 : interpréter la distance et le changement", r: { fr: "Co-chercheuse · Chaire CREAT, avec Olivier Beauchet, Jean-Michaël Lavoie, Simon Chioini et Antonin Gougeon-Moisan", en: "Co-researcher · CREAT Chair, with Olivier Beauchet, Jean-Michaël Lavoie, Simon Chioini and Antonin Gougeon-Moisan" }, y: "2025", url: "https://chairecreat.ca/projet/tasiujaq-93-une-symphonie-arctique/" },
     { t: "Mosaïque : synthèse concaténative par corpus", r: { fr: "Chercheuse associée · FRQSC, chercheur principal Dominic Thibault", en: "Associate researcher · FRQSC, PI Dominic Thibault" }, y: "2022–2026", url: "https://lfo-lab.ca/mosaique" },
