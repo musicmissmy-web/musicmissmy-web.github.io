@@ -60,11 +60,11 @@ window.BIO = {
       },
       "Drawing on non-representational theories and posthumanist thought, she approaches the work as an event that takes shape in experience. She composes with what surrounds her, from gathered bodies to the acoustics of a room, from the light of a place to the flow of a river, attentive to their materials and rhythms. Her multisensory music opens a space of intimacy that transforms how we perceive and how we are together.",
       {
-          "q": "La talentueuse artiste propose toujours des performances qui se refusent à la catégorisation.",
+          "q": "The talented artist always offers performances that defy categorization.",
           "by": "",
           "out": "Le canal auditif",
           "y": "2021",
-          "l": "fr"
+          "l": "en"
       },
       "Presented at more than a hundred events, from MUTEK (Montréal, Mexico City, Barcelona, Tokyo, Dubai) to Kontakte (Berlin), the Musée d’art moderne et contemporain de Strasbourg and Sonica (Glasgow), her works have won awards in five countries. She has received many commissions, notably from the Orchestre symphonique de Montréal, ECM+, Ars Nova, the Nouvel Ensemble Moderne and collectif9. As a VJ, she has accompanied artists such as Shackleton, POLE, Ayesha and DJ Lag.",
       "Associate Professor at the Université de Montréal Faculty of Music, she teaches audiovisual composition and directs the Laboratoire formes·ondes. Her research-creation focuses on audiovisual perception, immersion and sound ecology, at the heart of the project Son, écologie et environnement, supported by the FRQSC. With Jean Piché, she proposed a typology of sound/image relationships in videomusic, and her writing appears in Organised Sound and with Routledge and Palgrave Macmillan."
