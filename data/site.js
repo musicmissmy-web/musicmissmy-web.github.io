@@ -28,15 +28,47 @@ window.BIO = {
     en: "Musical and visual composer. Audiovisual performance, electronic and contemporary music, VJing, site-specific creation. Professor of Digital Music at the Université de Montréal."
   },
   fr: [
-    "Myriam Boucher est compositrice musicale et visuelle, dont la pratique se déploie principalement dans la performance audiovisuelle, la musique électronique et contemporaine, le VJing et la création in situ. Son travail explore les dynamiques relationnelles entre son, image et espace, en investissant les lieux comme agents actifs de la composition. À travers des dispositifs immersifs et divers environnements audiovisuels, elle développe une approche écologique et sensible de la perception, où l’écoute, la lumière, la matérialité des surfaces et la spatialisation deviennent des composantes essentielles de l’expérience. Ses performances se construisent selon les contextes (clubs, salles de concert, musées, espaces publics) et interrogent la manière dont l’architecture, les volumes et les flux influencent la réception multi et intersensorielle. Elle conçoit la musique comme une pratique transformatrice, capable de reconfigurer notre relation aux lieux que nous habitons et au collectif.",
-    "Parmi ses commandes figurent l’Orchestre symphonique de Montréal (OSM), l’Ensemble contemporain de Montréal (ECM+), Ars Nova, le Nouvel Ensemble Moderne (NEM), Totem Électrique, le Duo D’Entre-Deux, Magnitude6, collectif9, New Music Concerts, 5ilience et Architek Percussion. En tant que VJ, elle a performé avec plusieurs artistes et DJ internationaux comme Shackleton (GB), Mind Against (IT), POLE (DE), Ayesha (US), Automatisme (CA), Equiknoxx (JM) et DJ Lag (ZA). Son travail a été présenté dans plus d’une centaine d’évènements et de festivals internationaux, dont MUTEK (CA, AE, ES, JP, MX), Kontakte (DE), Igloofest (CA), les Rendez-vous du cinéma québécois (CA), Sonica Glasgow (UK), le Musée d’art moderne et contemporain de Strasbourg (FR) et Akousma (CA).",
-    "Cette pratique se prolonge dans son travail de professeure en musiques numériques à l’Université de Montréal, où ses projets de recherche-création portent sur la perception et les pratiques audiovisuelles. Son travail est notamment publié chez Routledge et Palgrave Macmillan."
-  ],
+      "Compositrice, musicienne et artiste visuelle, Myriam Boucher crée des vidéomusiques, des performances audiovisuelles et des œuvres in situ qui interrogent nos relations au monde, humain et plus qu’humain, à travers le ressenti et la mémoire.",
+      "Claviériste autodidacte, elle est passée du piano classique au post-rock avant d’embrasser l’électroacoustique. Elle travaille la matière, la texture et le fluide, dans des formes en mouvement et en perpétuelle transformation. En performance, elle joue le son et l’image en direct, comme les deux voix d’un même instrument.",
+      {
+          "q": "Her work, evocative in its dynamism, brings its audience close to something akin to feeling multiple emotions all at once.",
+          "by": "Taliesin Herb",
+          "out": "The Link",
+          "y": "2016",
+          "l": "en"
+      },
+      "Nourrie par les théories non représentationnelles et la pensée posthumaniste, elle envisage l’œuvre comme un évènement qui prend forme dans l’expérience. Elle compose avec ce qui l’entoure, des corps rassemblés à l’acoustique d’une salle, de la lumière d’un lieu au débit d’une rivière, avec une attention à leurs matières et à leurs rythmes. Sa musique multisensorielle ouvre un espace d’intimité qui transforme notre façon de percevoir et d’être ensemble.",
+      {
+          "q": "La talentueuse artiste propose toujours des performances qui se refusent à la catégorisation.",
+          "by": "",
+          "out": "Le canal auditif",
+          "y": "2021",
+          "l": "fr"
+      },
+      "Présentées dans plus d’une centaine d’évènements, de MUTEK (Montréal, Mexico, Barcelone, Tokyo, Dubaï) à Kontakte (Berlin), au Musée d’art moderne et contemporain de Strasbourg et à Sonica (Glasgow), ses œuvres ont été primées dans cinq pays. Elle a reçu de nombreuses commandes, notamment de l’Orchestre symphonique de Montréal, de l’ECM+, d’Ars Nova, du Nouvel Ensemble Moderne et de collectif9. Comme VJ, elle a accompagné des artistes comme Shackleton, POLE, Ayesha et DJ Lag.",
+      "Professeure agrégée à la Faculté de musique de l’Université de Montréal, elle y enseigne la composition audiovisuelle et dirige le Laboratoire formes·ondes. Sa recherche-création porte sur la perception audiovisuelle, l’immersion et l’écologie sonore, au cœur du projet Son, écologie et environnement soutenu par le FRQSC. Avec Jean Piché, elle a proposé une typologie des relations son/image en vidéomusique, et ses écrits paraissent dans Organised Sound ainsi que chez Routledge et Palgrave Macmillan."
+    ],
   en: [
-    "Myriam Boucher is a musical and visual composer whose practice unfolds primarily through audiovisual performance, electronic and contemporary music, VJing, and site-specific creation. Her work explores the relational dynamics between sound, image, and space, engaging sites as active agents in the compositional process. Through immersive setups and diverse audiovisual environments, she develops an ecological and perceptual approach in which listening, light, the materiality of surfaces and spatialization become essential components of the experience. Her performances are shaped by their contexts (clubs, concert halls, museums, public spaces) and examine how architecture, volume, and flows influence multisensory and intersensory reception. She conceives music as a transformative practice, capable of reconfiguring our relationship to the places we inhabit and to the collective.",
-    "Her commissions include the Orchestre symphonique de Montréal (OSM), the Ensemble contemporain de Montréal (ECM+), Ars Nova, the Nouvel Ensemble Moderne (NEM), Totem Électrique, Duo D’Entre-Deux, Magnitude6, collectif9, New Music Concerts, 5ilience, and Architek Percussion. As a VJ, she has performed with international artists and DJs such as Shackleton (GB), Mind Against (IT), POLE (DE), Ayesha (US), Automatisme (CA), Equiknoxx (JM), and DJ Lag (ZA). Her work has been presented at over one hundred international events and festivals, including MUTEK (CA, AE, ES, JP, MX), Kontakte (DE), Igloofest (CA), the Rendez-vous du cinéma québécois (CA), Sonica Glasgow (UK), the Musée d’art moderne et contemporain de Strasbourg (FR), and Akousma (CA).",
-    "This practice extends into her role as Professor of Digital Music at the Université de Montréal, where her research-creation projects focus on audiovisual perception and practices. Her work is published by Routledge and Palgrave Macmillan."
-  ],
+      "A composer, musician and visual artist, Myriam Boucher creates videomusic, audiovisual performances and site-specific works that question our relationships with the world, human and more-than-human, through feeling and memory.",
+      "A self-taught keyboardist, she moved from classical piano to post-rock before embracing electroacoustic music. She works with matter, texture and fluidity, in forms that are always moving and constantly transforming. In performance, she plays sound and image live, like the two voices of a single instrument.",
+      {
+          "q": "Her work, evocative in its dynamism, brings its audience close to something akin to feeling multiple emotions all at once.",
+          "by": "Taliesin Herb",
+          "out": "The Link",
+          "y": "2016",
+          "l": "en"
+      },
+      "Drawing on non-representational theories and posthumanist thought, she approaches the work as an event that takes shape in experience. She composes with what surrounds her, from gathered bodies to the acoustics of a room, from the light of a place to the flow of a river, attentive to their materials and rhythms. Her multisensory music opens a space of intimacy that transforms how we perceive and how we are together.",
+      {
+          "q": "La talentueuse artiste propose toujours des performances qui se refusent à la catégorisation.",
+          "by": "",
+          "out": "Le canal auditif",
+          "y": "2021",
+          "l": "fr"
+      },
+      "Presented at more than a hundred events, from MUTEK (Montréal, Mexico City, Barcelona, Tokyo, Dubai) to Kontakte (Berlin), the Musée d’art moderne et contemporain de Strasbourg and Sonica (Glasgow), her works have won awards in five countries. She has received many commissions, notably from the Orchestre symphonique de Montréal, ECM+, Ars Nova, the Nouvel Ensemble Moderne and collectif9. As a VJ, she has accompanied artists such as Shackleton, POLE, Ayesha and DJ Lag.",
+      "Associate Professor at the Université de Montréal Faculty of Music, she teaches audiovisual composition and directs the Laboratoire formes·ondes. Her research-creation focuses on audiovisual perception, immersion and sound ecology, at the heart of the project Son, écologie et environnement, supported by the FRQSC. With Jean Piché, she proposed a typology of sound/image relationships in videomusic, and her writing appears in Organised Sound and with Routledge and Palgrave Macmillan."
+    ],
   awards: [
     { fr: "1er prix, JTTP Competition, CMMAS (2017) · Nuées", en: "First Prize, JTTP Competition, CMMAS (2017) · Nuées" },
     { fr: "Meilleur court métrage expérimental, LUFF Lausanne (2017) · Nuées", en: "Best Experimental Short, LUFF Lausanne (2017) · Nuées" },

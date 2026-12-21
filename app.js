@@ -277,7 +277,7 @@
   }
   function vBio() {
     return '<section class="phead wrap"><div class="inner"><h1>' + t("bioTitle") + "</h1></div></section>" +
-      '<section class="wrap"><div class="inner bio"><div style="display:grid;gap:12px;align-content:start">' + media(BIO.portrait, "portrait", "perf", "Myriam Boucher") + (BIO.portraitBy ? '<span class="photo-by">' + t("photo") + " : " + esc(BIO.portraitBy) + "</span>" : "") + '</div><div style="display:grid;gap:40px"><div class="prose">' + BIO[state.lang].map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") + '</div></div></div></section>';
+      '<section class="wrap"><div class="inner bio"><div style="display:grid;gap:12px;align-content:start">' + media(BIO.portrait, "portrait", "perf", "Myriam Boucher") + (BIO.portraitBy ? '<span class="photo-by">' + t("photo") + " : " + esc(BIO.portraitBy) + "</span>" : "") + '</div><div style="display:grid;gap:40px"><div class="prose">' + BIO[state.lang].map(function (p) { return typeof p === "string" ? "<p>" + esc(p) + "</p>" : quotes([p]); }).join("") + '</div></div></div></section>';
   }
   function mail() { return (C.em || "").split("").reverse().join(""); }
   function vContact() {
