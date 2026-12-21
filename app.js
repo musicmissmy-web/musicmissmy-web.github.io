@@ -373,6 +373,8 @@
     document.body.classList.add(kind);
     document.body.classList.toggle("t-dark", !!w || ["oeuvres", "vj", "albums", "vj-albums"].indexOf(r) > -1);
     document.body.classList.toggle("t-blue", r === "bio");
+    document.body.classList.toggle("t-orange", r === "presse");
+    document.body.classList.toggle("t-pink", r === "contact");
     
     var up = upcoming()[0], nx = document.getElementById("menu-next");
     if (nx) nx.innerHTML = up ? '<span class="label">' + t("next") + "</span><span>" + dateLabel(up) + " " + up.y + "</span><span>" + trEN(up.title) + "</span>" : "";
