@@ -29,7 +29,7 @@
       copy: "Copier l’adresse", show: "Afficher le courriel", copied: "Adresse copiée", based: "Basée à Montréal (Tiohtià:ke), Québec, Canada.",
       elsewhere: "Ailleurs", quoteBy: "à propos de son travail", minutes: "min", loop: "en boucle",
       rights: "Photos : © les photographes cités et Myriam Boucher.", noImg: "Image à venir", photos: "Photos",
-      watch: "Regarder la vidéo", video: "vidéo", on: "sur", view: "Visionner", stills: "Images des créations", motionOn: "Mouvement : oui", motionOff: "Mouvement : non", menu: "Menu", close: "Fermer"
+      watch: "Regarder la vidéo", video: "vidéo", on: "sur", view: "Visionner", stills: "Images des créations", menu: "Menu", close: "Fermer"
     },
     en: {
       hArtist: "Artist", hScholar: "Professor-researcher", works: "Artistic projects", vj: "VJ", research: "Research", dates: "Dates", bio: "Bio", press: "Press", read: "Read the article", clip: "Clipping", pressIntro: "Articles, reviews and interviews, newest first.", reviews: "Reviews", contact: "Contact",
@@ -54,7 +54,7 @@
       copy: "Copy address", show: "Show email", copied: "Address copied", based: "Based in Montréal (Tiohtià:ke), Quebec, Canada.",
       elsewhere: "Elsewhere", quoteBy: "on her work", minutes: "min", loop: "loop",
       rights: "Photos: © the credited photographers and Myriam Boucher.", noImg: "Image coming", photos: "Photos",
-      watch: "Watch the video", video: "video", on: "on", view: "Watch", stills: "Images of the works", motionOn: "Motion: on", motionOff: "Motion: off", menu: "Menu", close: "Close"
+      watch: "Watch the video", video: "video", on: "on", view: "Watch", stills: "Images of the works", menu: "Menu", close: "Close"
     }
   };
   var MO = {
@@ -378,15 +378,11 @@
     
     var up = upcoming()[0], nx = document.getElementById("menu-next");
     if (nx) nx.innerHTML = up ? '<span class="label">' + t("next") + "</span><span>" + dateLabel(up) + " " + up.y + "</span><span>" + trEN(up.title) + "</span>" : "";
-    var mv = document.getElementById("motion");
-    if (mv) mv.textContent = t(document.documentElement.classList.contains("still") ? "motionOff" : "motionOn");
     closeMenu();
   }
   function closeMenu() { var m = document.getElementById("menu"), b = document.getElementById("menu-btn"); if (m) m.hidden = true; if (b) b.setAttribute("aria-expanded", "false"); document.body.classList.remove("menu-open"); }
-  try { if (localStorage.getItem("mb-still") === "1") document.documentElement.classList.add("still"); } catch (e) {}
   document.addEventListener("click", function (e) {
     if (e.target.closest("#menu-btn")) { var m = document.getElementById("menu"), open = m.hidden; m.hidden = !open; e.target.closest("#menu-btn").setAttribute("aria-expanded", String(open)); document.body.classList.toggle("menu-open", open); return; }
-    if (e.target.closest("#motion")) { var still = document.documentElement.classList.toggle("still"); try { localStorage.setItem("mb-still", still ? "1" : "0"); } catch (x) {} e.target.closest("#motion").textContent = t(still ? "motionOff" : "motionOn"); }
   });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeMenu(); });
   document.addEventListener("click", function (e) { if (e.target.closest("#menu a")) closeMenu(); });
